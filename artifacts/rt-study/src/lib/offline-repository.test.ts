@@ -21,7 +21,7 @@ const drainOutbox = async () => {
 const topics = await offlineRepository.listTopics();
 const questions = await offlineRepository.listQuestions();
 assert.equal(topics.length, 10);
-assert.equal(questions.length, 685);
+assert.equal(questions.length, 1085);
 assert.equal((await offlineRepository.listQuestions({ topicId: 4 })).every((q) => q.topicId === 4), true);
 
 const session = await offlineRepository.createSession({ mode: "topic", topicId: 4, questionCount: 2 });

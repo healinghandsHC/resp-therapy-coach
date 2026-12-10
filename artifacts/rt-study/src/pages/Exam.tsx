@@ -27,7 +27,7 @@ export function Exam() {
     }
   }, [totalAvailable]);
 
-  const sliderMax = totalAvailable > 0 ? totalAvailable : 685;
+  const sliderMax = totalAvailable > 0 ? totalAvailable : 1085;
   const effectiveCount = totalAvailable > 0 ? Math.min(questionCount, totalAvailable) : questionCount;
   const exceedsPool = totalAvailable > 0 && questionCount > totalAvailable;
   const isAllSelected = totalAvailable > 0 && questionCount >= totalAvailable;

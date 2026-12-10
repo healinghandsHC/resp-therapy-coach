@@ -7855,7 +7855,7 @@ const SEED_QUESTIONS: SeedQuestion[] = [
     "difficulty": "hard"
   },
   {
-    "topicId": 9,
+    "topicId": 11,
     "text": "The barking cough and inspiratory stridor in croup is caused by:",
     "options": [
       "Supraglottic swelling (epiglottis)",
@@ -7959,7 +7959,7 @@ const SEED_QUESTIONS: SeedQuestion[] = [
     "difficulty": "medium"
   },
   {
-    "topicId": 9,
+    "topicId": 11,
     "text": "Infant respiratory rate and tidal volume differ from adults in that infants have:",
     "options": [
       "Slower respiratory rate (8–12/min) and larger tidal volumes",
@@ -7972,7 +7972,7 @@ const SEED_QUESTIONS: SeedQuestion[] = [
     "difficulty": "easy"
   },
   {
-    "topicId": 9,
+    "topicId": 11,
     "text": "RSV (Respiratory Syncytial Virus) bronchiolitis in infants presents with:",
     "options": [
       "Stridor and croup",
@@ -7985,7 +7985,7 @@ const SEED_QUESTIONS: SeedQuestion[] = [
     "difficulty": "medium"
   },
   {
-    "topicId": 9,
+    "topicId": 11,
     "text": "Croup (laryngotracheobronchitis) is most commonly caused by:",
     "options": [
       "Streptococcal bacteria",
@@ -7998,7 +7998,7 @@ const SEED_QUESTIONS: SeedQuestion[] = [
     "difficulty": "medium"
   },
   {
-    "topicId": 9,
+    "topicId": 11,
     "text": "Pediatric endotracheal tube size can be estimated using the Broselow tape or the formula:",
     "options": [
       "Age + 10 / 4",
@@ -8011,7 +8011,7 @@ const SEED_QUESTIONS: SeedQuestion[] = [
     "difficulty": "medium"
   },
   {
-    "topicId": 9,
+    "topicId": 11,
     "text": "Epiglottitis (acute supraglottitis) in children is a medical emergency because:",
     "options": [
       "It causes lower airway obstruction",
@@ -8115,7 +8115,7 @@ const SEED_QUESTIONS: SeedQuestion[] = [
     "difficulty": "easy"
   },
   {
-    "topicId": 9,
+    "topicId": 11,
     "text": "In pediatric patients, the most common cause of cardiac arrest is:",
     "options": [
       "Primary cardiac dysrhythmia (like adults)",
@@ -8919,6 +8919,5206 @@ const SEED_QUESTIONS: SeedQuestion[] = [
     "correctIndex": 1,
     "explanation": "Normal ABG at sea level: pH 7.35–7.45 (mean 7.40), PaCO2 35–45 mmHg (mean 40), PaO2 80–100 mmHg, HCO3⁻ 22–26 mEq/L (mean 24), BE −2 to +2 mEq/L, SaO2 > 95%. PaO2 normally decreases with age: predicted PaO2 = 104 − (0.27 × age) mmHg. At high altitude: lower PaO2 (reduced PiO2), hyperventilation lowers PaCO2 (respiratory alkalosis), compensated metabolic acidosis (HCO3⁻ decreases). SpO2 does not substitute for PaO2 in assessing gas exchange adequacy.",
     "difficulty": "easy"
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "A preterm infant with radiographic RDS failing CPAP at FiO2 above 0.30 meets criteria for early rescue surfactant. Delaying treatment while escalating CPAP alone worsens atelectasis and oxygen requirement.",
+    "options": [
+      "Administer surfactant by a minimally invasive or intubation technique, then return to CPAP if stable",
+      "Increase CPAP to 10 cm H2O and recheck in 6 hours without surfactant",
+      "Start inhaled nitric oxide for presumed pulmonary hypertension",
+      "Give IV antibiotics alone and withhold respiratory escalation"
+    ],
+    "text": "A 28-week, 1,200 g infant is on CPAP 6 cm H2O at 1 hour of age. FiO2 has risen from 0.30 to 0.65 to keep SpO2 88%, Silverman score is 7, and chest X-ray shows diffuse ground-glass opacities with air bronchograms. What is the most appropriate next step?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Poractant alfa is dosed at 200 mg/kg for the initial dose, so 0.9 kg requires 180 mg. Repeat doses, if needed, are 100 mg/kg.",
+    "options": [
+      "90 mg (100 mg/kg)",
+      "180 mg (200 mg/kg)",
+      "45 mg (50 mg/kg)",
+      "270 mg (300 mg/kg)"
+    ],
+    "text": "A 26-week infant is to receive poractant alfa as an initial rescue dose for RDS. The infant weighs 900 g. Which total initial dose is correct for this preparation?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Early rescue surfactant, ideally within 2 hours when a preterm infant on CPAP requires FiO2 greater than 0.30, improves outcomes compared with late rescue. Waiting for culture results or prolonged ventilation delays effective therapy.",
+    "options": [
+      "Only after 48 hours of mechanical ventilation",
+      "Only if the blood culture is positive",
+      "Within the first 2 hours of life",
+      "At 24 hours regardless of FiO2 trend"
+    ],
+    "text": "A 29-week infant on CPAP 6 cm H2O requires FiO2 0.35 at 90 minutes of age and has increasing retractions. Blood culture has been drawn. When should early rescue surfactant ideally be given?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "LISA/MIST uses a thin catheter in a spontaneously breathing infant on CPAP, avoiding intubation and positive-pressure ventilation and reducing the risk of ventilator-associated lung injury and BPD. CPAP and monitoring continue afterward.",
+    "options": [
+      "It eliminates the need for CPAP after the dose",
+      "It guarantees only one surfactant dose will be needed",
+      "It removes the need to monitor for reflux of surfactant",
+      "It delivers surfactant through a thin catheter while avoiding endotracheal intubation and mechanical ventilation"
+    ],
+    "text": "A unit adopts the LISA method for a spontaneously breathing 27-week infant on CPAP who needs surfactant. Compared with intubation solely for surfactant, what is the principal advantage of LISA?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "TTN results from delayed resorption of fetal lung fluid, classically after elective cesarean without labor. The fluid in the fissure and mild, early tachypnea in a term infant are characteristic.",
+    "options": [
+      "Delayed clearance of fetal lung fluid due to absent labor-related catecholamine surge",
+      "Primary surfactant inactivation by meconium",
+      "Surfactant protein B deficiency",
+      "Congenital diaphragmatic hernia with lung hypoplasia"
+    ],
+    "text": "A 39-week, 3,400 g infant delivered by elective cesarean without labor develops a respiratory rate of 68/min at 2 hours. Chest X-ray shows perihilar streaking and fluid in the minor fissure, and SpO2 is 94% in room air. What mechanism best explains this presentation?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "TTN is self-limited and managed supportively with CPAP and monitoring as lung fluid clears over 1-3 days. Surfactant, invasive ventilation, and routine diuretics are not indicated for uncomplicated TTN.",
+    "options": [
+      "Give surfactant for presumed RDS",
+      "Continue supportive CPAP and observation while TTN resolves over 24-72 hours",
+      "Intubate and use high-frequency ventilation",
+      "Give routine IV furosemide to clear lung fluid"
+    ],
+    "text": "A 37-week infant with TTN is on CPAP 5 cm H2O, FiO2 0.25, with a respiratory rate of 72/min at 6 hours. ABG: pH 7.32, PaCO2 48 mm Hg, PaO2 68 mm Hg. The course is gradually improving. What management is most appropriate?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Routine tracheal suctioning is no longer recommended for non-vigorous infants born through meconium; it delays ventilation. A heart rate of 80/min with poor tone requires prompt positive-pressure ventilation.",
+    "options": [
+      "Perform routine endotracheal suctioning before any ventilation",
+      "Suction the trachea repeatedly until clear, even if ventilation is delayed several minutes",
+      "Begin positive-pressure ventilation without routine tracheal suctioning",
+      "Start chest compressions as the first intervention"
+    ],
+    "text": "A 41-week infant is born through thick meconium-stained fluid and is limp with a heart rate of 80/min. According to current neonatal resuscitation guidance, what should be done first?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "In MAS, particulate meconium causes partial ball-valve obstruction: air enters but cannot fully exit, producing hyperinflation and a high risk of pneumothorax. Ventilator strategies must allow adequate expiratory time.",
+    "options": [
+      "Pneumothorax is unlikely because compliance is uniformly low",
+      "Only pleural effusion, from fluid overload",
+      "Hypoglycemia, with no air-leak risk",
+      "Air leak such as pneumothorax, from ball-valve obstruction and uneven ventilation causing air trapping"
+    ],
+    "text": "A term infant with meconium aspiration syndrome has a chest X-ray showing patchy infiltrates, coarse opacities, and hyperinflation with flattened diaphragms. Which complication is this infant at particular risk for, and why?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "The low pH with high PaCO2 and near-normal bicarbonate is acute respiratory acidosis, and PaO2 is low despite FiO2 0.50. This signals CPAP failure in RDS and the need for surfactant and increased ventilatory support.",
+    "options": [
+      "Acute respiratory acidosis with hypoxemia indicating CPAP failure; escalate to surfactant and ventilatory support",
+      "Fully compensated metabolic alkalosis; no change needed",
+      "Normal gas for a preterm infant; wean FiO2",
+      "Primary metabolic acidosis requiring a bicarbonate bolus as the first step"
+    ],
+    "text": "A 30-week infant with RDS on CPAP 6 cm H2O, FiO2 0.50, has this ABG: pH 7.18, PaCO2 68 mm Hg, PaO2 48 mm Hg, HCO3- 25 mEq/L. How should this gas be interpreted and acted on?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Gentle ventilation with volume targeting at 4-6 mL/kg and PEEP 5-6 cm H2O maintains functional residual capacity while limiting volutrauma in the surfactant-deficient lung. Large tidal volumes and absent PEEP promote lung injury and atelectasis.",
+    "options": [
+      "Volume-targeted ventilation with tidal volumes of 10-12 mL/kg",
+      "Volume-targeted ventilation with tidal volumes of 4-6 mL/kg and PEEP 5-6 cm H2O",
+      "No PEEP to avoid air trapping",
+      "Peak pressures of 35 cm H2O to ensure chest rise"
+    ],
+    "text": "A 25-week, 750 g infant is intubated in the delivery room for RDS. To reduce lung injury while providing support, which initial approach is most appropriate?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Many infants require a second (and occasionally third) surfactant dose when RDS persists with a significant oxygen requirement after the first dose. Repeat dosing is standard before pursuing therapies for other diagnoses.",
+    "options": [
+      "Declare surfactant failure and start inhaled nitric oxide",
+      "Switch immediately to high-dose postnatal steroids",
+      "Consider a second surfactant dose, as repeat dosing is indicated for ongoing RDS with persistent oxygen need",
+      "Extubate/remove support and observe for 24 hours"
+    ],
+    "text": "Two hours after a first surfactant dose, a 28-week infant with RDS still requires FiO2 0.55 on CPAP, has persistent retractions, and a repeat X-ray still shows ground-glass change. What is the best next step?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "INSURE stands for INtubate, SURfactant, Extubate: brief intubation to instill surfactant followed by prompt extubation to CPAP. It aims to gain surfactant benefit while minimizing duration of mechanical ventilation.",
+    "options": [
+      "Intubate, give inhaled nitric oxide, then extubate to room air",
+      "Increase CPAP, start antibiotics, reassess in 24 hours, then extubate",
+      "Instill antibiotics via endotracheal tube, then ventilate for 72 hours",
+      "Intubate, administer surfactant, then extubate promptly to CPAP"
+    ],
+    "text": "A clinician uses the INSURE approach in a 30-week infant with RDS. Which sequence correctly describes INSURE?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "explanation": "TTN peaks early and improves over 24-72 hours with low oxygen needs. Deterioration after the first day with rising FiO2 and ground-glass opacities points instead to RDS, pneumonia, or another cause requiring re-evaluation.",
+    "options": [
+      "TTN typically worsens steadily after 24 hours and needs FiO2 0.60",
+      "TTN should be improving by 24-48 hours; worsening oxygen need and ground-glass change suggest RDS or another pathology",
+      "TTN always requires surfactant after 24 hours",
+      "A respiratory rate of 80/min is impossible in TTN"
+    ],
+    "text": "A 34-week infant develops tachypnea at 1 hour. At 30 hours the respiratory rate remains 80/min, FiO2 need has risen to 0.60, and X-ray shows diffuse ground-glass opacities rather than clearing. Why does this course argue against simple TTN?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Marked tachypnea impairs coordinated suck-swallow-breathing and raises aspiration risk, so oral feeds are held during severe TTN. IV fluids or gavage feeding maintain nutrition until the respiratory rate falls.",
+    "options": [
+      "Feed a full bottle quickly to test tolerance",
+      "Withhold oral feeds while tachypnea is severe and provide IV fluids or gavage feeds because of aspiration risk",
+      "Feed only if the infant is also on antibiotics",
+      "Restrict all nutrition for 72 hours"
+    ],
+    "text": "A term infant with TTN has a respiratory rate of 90/min and poor feeding. The team considers oral feeds. What is the safest plan?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "A pre/postductal saturation gap with right-to-left ductal shunting in MAS indicates PPHN. Inhaled nitric oxide is the targeted pulmonary vasodilator for term infants with PPHN and severe hypoxemia.",
+    "options": [
+      "TTN; CPAP alone will resolve the shunt",
+      "Transposition of the great arteries; prostaglandin is the definitive therapy",
+      "Persistent pulmonary hypertension of the newborn; inhaled nitric oxide is indicated",
+      "RDS; a single surfactant dose is the only needed therapy"
+    ],
+    "text": "A 42-week, post-term infant with MAS develops severe hypoxemia. Preductal SpO2 is 78% and postductal is 64% on FiO2 1.0, and echocardiography shows right-to-left ductal shunting with a structurally normal heart. What diagnosis and targeted therapy does this indicate?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Air trapping in MAS worsens when expiratory time is too short. Lowering the rate and shortening inspiratory time lengthens exhalation, reducing gas trapping and intrinsic PEEP.",
+    "options": [
+      "Increase the rate to 80/min",
+      "Lengthen inspiratory time to 0.8 s",
+      "Remove PEEP entirely and increase FiO2",
+      "Decrease the rate and shorten inspiratory time to prolong expiratory time"
+    ],
+    "text": "A ventilated term infant with MAS has worsening air trapping. Settings: rate 60/min, inspiratory time 0.5 s, PEEP 4 cm H2O. ABG shows PaCO2 72 mm Hg with pH 7.21. Which ventilator change best addresses the air trapping?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Surfactant rapidly improves compliance, so unchanged settings deliver excessive tidal volumes. Pressures or volume targets must be weaned promptly to avoid volutrauma, air leak, and hypocarbia.",
+    "options": [
+      "Reduce ventilator pressures/volume targets promptly because improved compliance risks volutrauma and hypocarbia",
+      "Increase FiO2 to compensate",
+      "Give a second surfactant dose immediately",
+      "Sedate and paralyze the infant"
+    ],
+    "text": "A 27-week infant receives surfactant for RDS. Thirty minutes later compliance improves markedly, but ventilator settings are unchanged, and the infant develops a large tidal volume and a falling PaCO2 to 28 mm Hg. What should be done immediately?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "RDS shows low volumes, ground-glass opacification, and air bronchograms with a progressive oxygen requirement in a preterm infant. Tachypnea, retractions, and cesarean delivery occur in both conditions and do not discriminate.",
+    "options": [
+      "Tachypnea is present",
+      "Chest X-ray shows low lung volumes with diffuse ground-glass opacities and air bronchograms, with a rising FiO2 need",
+      "The infant was delivered by cesarean",
+      "Mild intercostal retractions are noted"
+    ],
+    "text": "Which finding most reliably distinguishes RDS from TTN in a 32-week infant at 4 hours of age?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Preterm infants on oxygen are generally targeted to SpO2 90-95% to limit both hypoxemia-related harm and hyperoxia-related retinopathy and lung injury. Saturations of 100% and prolonged FiO2 1.0 are avoided.",
+    "options": [
+      "100% at all times",
+      "75-85%",
+      "90-95%",
+      "85-89% with FiO2 1.0 maintained regardless"
+    ],
+    "text": "A 29-week infant with RDS is on CPAP. The team targets oxygen saturation to balance retinopathy of prematurity and mortality risks. Which SpO2 target range is most appropriate for this preterm infant on supplemental oxygen?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Antenatal corticosteroids accelerate fetal lung maturation and surfactant production, reducing the incidence and severity of RDS. Magnesium is used for neuroprotection, not lung maturation, and surfactant cannot be given to the mother.",
+    "options": [
+      "Antenatal magnesium sulfate given for fetal lung maturation",
+      "A single dose of surfactant given to the mother",
+      "Prophylactic neonatal antibiotics given before birth",
+      "A course of antenatal corticosteroids such as betamethasone"
+    ],
+    "text": "A mother at 29 weeks is in preterm labor and delivery is expected within 24 hours. Which antenatal intervention reduces the severity of neonatal RDS?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "An oxygenation index above 25-30 despite maximal conventional support indicates severe respiratory failure in MAS. High-frequency ventilation, inhaled nitric oxide for PPHN, and ECMO evaluation are the appropriate escalations.",
+    "options": [
+      "Trial of high-frequency oscillatory ventilation and evaluation for inhaled nitric oxide/ECMO if refractory",
+      "Wean to CPAP immediately",
+      "Give IV furosemide as the sole intervention",
+      "Repeat chest physiotherapy only"
+    ],
+    "text": "A term infant with MAS is on conventional ventilation at FiO2 1.0 with mean airway pressure 14 cm H2O, yet PaO2 remains 42 mm Hg and oxygenation index is calculated at 32. What is the most appropriate escalation?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Beractant is dosed at 4 mL/kg, so a 1.5 kg infant receives 6 mL, instilled through the endotracheal tube in aliquots. Surfactant is never given intravenously, by gavage, or as a standard nebulized dose.",
+    "options": [
+      "1.5 mL as a single IV bolus",
+      "6 mL instilled into the endotracheal tube in aliquots with position changes/oxygenation monitoring",
+      "6 mL nebulized over 2 hours",
+      "15 mL given by gavage feeding tube"
+    ],
+    "text": "Surfactant is being prepared for a 1,500 g infant using beractant (100 mg phospholipid/kg, 4 mL/kg). What volume should be drawn up, and how is it typically administered?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "explanation": "TTN causes respiratory signs only and steadily improves; fever or hypothermia, lethargy, and a worsening course beyond 48 hours suggest infection or another diagnosis. The other findings are typical of TTN.",
+    "options": [
+      "Respiratory rate of 65/min at 3 hours",
+      "Mild nasal flaring that is improving",
+      "Temperature instability with lethargy and a rising FiO2 need beyond 48 hours",
+      "Fluid in the minor fissure on X-ray"
+    ],
+    "text": "A 38-week infant with TTN is being monitored. Which finding would be atypical for TTN and should prompt evaluation for sepsis/pneumonia or RDS?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "In MAS the problem is surfactant inactivation and dysfunction from meconium, bile salts, and inflammation rather than primary developmental deficiency. Exogenous surfactant can improve compliance and oxygenation, though evidence for mortality benefit is limited.",
+    "options": [
+      "It sterilizes meconium in the airway",
+      "It dissolves particulate meconium plugs mechanically",
+      "It sedates the infant and lowers oxygen consumption",
+      "Meconium inactivates endogenous surfactant, so exogenous surfactant can restore surface activity and improve compliance"
+    ],
+    "text": "A term infant with MAS receives surfactant. What is the physiologic rationale for surfactant in MAS, which differs from its use in preterm RDS?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "The Silverman-Anderson score grades retractions and work of breathing; a rising score toward 8-10 indicates severe distress and impending failure. Escalation, not removal of support, is required.",
+    "options": [
+      "Worsening work of breathing and impending respiratory failure requiring escalation of support",
+      "Normal transition after birth",
+      "Improvement, because a higher score means stronger breathing",
+      "A need to remove CPAP so the infant can rest"
+    ],
+    "text": "A 26-week infant with RDS has a Silverman score that rises from 4 to 8 over 2 hours, with seesaw respirations and marked xiphoid retraction. What does this change signify?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Caffeine citrate stimulates respiratory drive, reduces apnea of prematurity, and improves extubation success in preterm infants. It does not replace surfactant or act as a pulmonary vasodilator.",
+    "options": [
+      "It replaces surfactant production",
+      "It stimulates central respiratory drive, reducing apnea of prematurity and aiding CPAP success/extubation",
+      "It acts as a pulmonary vasodilator like nitric oxide",
+      "It is contraindicated in all preterm infants"
+    ],
+    "text": "A preterm infant with RDS is on CPAP 6 cm H2O. A capillary gas shows pH 7.29, PCO2 55 mm Hg, and the infant requires FiO2 0.40. The team debates caffeine citrate. In a preterm infant like this, what is caffeine's respiratory role?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Sudden deterioration with unilateral absent breath sounds, mediastinal shift, and hypotension in MAS is a tension pneumothorax until proven otherwise. Immediate needle decompression, then a chest drain, is lifesaving.",
+    "options": [
+      "Increase ventilator rate and observe",
+      "Give another surfactant dose",
+      "Needle decompression of the right chest for tension pneumothorax, followed by chest tube placement",
+      "Start oral feeds to calm the infant"
+    ],
+    "text": "An infant with MAS suddenly desaturates to 55%, has absent breath sounds on the right, a shifted mediastinum on portable X-ray, and hypotension. What is the immediate priority?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "explanation": "A stable preterm infant in room air on CPAP with minimal work of breathing should be weaned gradually, not escalated. Prophylactic surfactant, intubation, and hyperoxia are all inappropriate.",
+    "options": [
+      "Give prophylactic surfactant now regardless of status",
+      "Intubate for 24 hours of rest",
+      "Increase FiO2 to keep SpO2 100%",
+      "Continue CPAP and begin gradual weaning as work of breathing remains low"
+    ],
+    "text": "A 31-week infant with RDS is stable on CPAP 5 cm H2O, FiO2 0.21, at 48 hours, with a Silverman score of 1 and normal gases. What is the best plan?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Vigorous infants born through meconium-stained fluid need only routine care and observation for respiratory symptoms. Tracheal suctioning is not indicated, though monitoring continues because MAS can still develop.",
+    "options": [
+      "Routine care and monitoring without tracheal suctioning, since the infant is vigorous",
+      "Mandatory intubation and tracheal suctioning for all meconium births",
+      "Deep pharyngeal suctioning for 10 minutes",
+      "Withhold all monitoring because meconium is always benign"
+    ],
+    "text": "A 40-week infant born through meconium-stained fluid was vigorous at birth with good tone and heart rate 150/min, crying. What management is appropriate regarding the airway?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "The gas shows respiratory acidosis from inadequate minute ventilation. Increasing tidal volume (within lung-protective limits) or rate raises CO2 clearance; FiO2 changes address oxygenation, not ventilation.",
+    "options": [
+      "Decrease the respiratory rate",
+      "Increase tidal volume/pressure or rate to increase minute ventilation",
+      "Decrease PEEP to 0",
+      "Increase FiO2 to 1.0 as the primary change"
+    ],
+    "text": "A 28-week infant with RDS on mechanical ventilation has this ABG: pH 7.24, PaCO2 62 mm Hg, PaO2 58 mm Hg on FiO2 0.45. Chest rise is poor. Which ventilator adjustment best improves ventilation (CO2 removal)?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Late-preterm infants can develop true surfactant-deficiency RDS, especially after cesarean, with a progressive course and ground-glass X-ray unlike self-limited TTN. CPAP plus surfactant when FiO2 exceeds about 0.30 is appropriate.",
+    "options": [
+      "TTN; no treatment beyond observation is ever needed",
+      "MAS; immediate ECMO is required",
+      "RDS in a late-preterm infant; CPAP with surfactant if FiO2 threshold is met",
+      "PPHN; inhaled nitric oxide as the first and only step"
+    ],
+    "text": "A late-preterm 35-week infant develops tachypnea and grunting at 2 hours after cesarean delivery. FiO2 need climbs to 0.50 by 10 hours and X-ray shows ground-glass change with low volumes. Which diagnosis and treatment pairing is most likely correct?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Transient bradycardia and desaturation from airway obstruction/reflux during instillation are managed by pausing, ventilating, and stabilizing before resuming in smaller aliquots. Epinephrine and extubation are not first steps for this transient event.",
+    "options": [
+      "Push the remaining dose faster",
+      "Remove the endotracheal tube immediately and abandon the dose",
+      "Give IV epinephrine before any ventilation",
+      "Pause instillation, provide positive-pressure ventilation/oxygen until heart rate and saturation recover, then resume in aliquots"
+    ],
+    "text": "During surfactant instillation via endotracheal tube, an infant becomes bradycardic to 70/min with SpO2 falling to 60% and surfactant refluxing into the tube. What is the correct response?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Dilute surfactant lavage aims to wash out meconium and replace inactivated surfactant, but trial evidence is insufficient to make it routine care. It remains a selected-center adjunct rather than standard therapy.",
+    "options": [
+      "Whole-body cooling to 33.5 C for MAS",
+      "Dilute surfactant bronchoalveolar lavage, used in selected centers but not established as routine standard care",
+      "Exchange transfusion",
+      "Hyperbaric oxygen therapy"
+    ],
+    "text": "A 41-week infant with MAS has thick, particulate meconium below the cords noted at intubation for respiratory failure, and oxygenation is poor despite surfactant. Which adjunct has been used specifically to wash out meconium, and what is its status?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Current practice favors early CPAP with selective rescue surfactant over routine intubation and prophylactic surfactant, even in very preterm infants who breathe spontaneously. This reduces mechanical ventilation exposure.",
+    "options": [
+      "Routine intubation and prophylactic surfactant for every infant regardless of breathing effort",
+      "Room air resuscitation with no CPAP to avoid lung injury",
+      "Early CPAP from birth with selective early rescue surfactant if FiO2 requirement rises",
+      "Delayed cord clamping is contraindicated and must be avoided"
+    ],
+    "text": "A 24-week, 650 g infant is at highest risk for severe RDS. Which prophylactic strategy in the delivery room best reflects current practice for such an extremely preterm infant?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "A hemodynamically significant PDA floods the pulmonary circulation, causing edema and falling compliance that mimic worsening RDS. Recognizing it prevents misattributing deterioration solely to surfactant failure.",
+    "options": [
+      "It causes surfactant to be absorbed systemically",
+      "It directly obstructs the trachea",
+      "It has no effect on the lungs",
+      "Pulmonary overcirculation and edema reduce compliance and increase oxygen/ventilator needs"
+    ],
+    "text": "An infant with RDS improves after surfactant, then at 18 hours develops a new oxygen requirement, a systolic murmur, bounding pulses, and a widened pulse pressure. Echocardiography confirms a large patent ductus arteriosus with left-to-right shunt. How does the PDA worsen the respiratory picture?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Prolonged tachypnea limits feeding while increasing energy expenditure, predisposing to hypoglycemia. A glucose of 38 mg/dL in a symptomatic newborn needs prompt dextrose support and monitoring.",
+    "options": [
+      "Hypoglycemia from poor intake and increased work of breathing; provide IV dextrose/feeding support and recheck glucose",
+      "Hyperglycemia requiring insulin",
+      "Hypocalcemia requiring no treatment",
+      "Polycythemia requiring partial exchange"
+    ],
+    "text": "A 36-week infant with TTN remains tachypneic at 80/min at 20 hours but needs no oxygen, feeds poorly, and blood glucose is 38 mg/dL. What complication of TTN must be addressed?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Abrupt nitric oxide withdrawal can cause rebound pulmonary vasoconstriction and severe hypoxemia. FiO2 is weaned first and nitric oxide is tapered stepwise to a low dose before discontinuation.",
+    "options": [
+      "Stop nitric oxide abruptly from 20 ppm to avoid methemoglobinemia",
+      "Wean FiO2 first to 0.60 or below and reduce nitric oxide gradually to about 1 ppm before discontinuing to avoid rebound pulmonary hypertension",
+      "Increase nitric oxide to 40 ppm before stopping",
+      "Stop ventilation at the same time as nitric oxide"
+    ],
+    "text": "A term infant with MAS and PPHN is on inhaled nitric oxide 20 ppm and FiO2 1.0. After initial improvement, the team plans to wean. Which weaning precaution is essential with nitric oxide?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "By Laplace's law, smaller alveoli need higher distending pressure when surface tension is high. Surfactant lowers surface tension, especially at low lung volumes, stabilizing alveoli and preserving functional residual capacity.",
+    "options": [
+      "It increases alveolar surface tension at end-expiration",
+      "It thickens the alveolar-capillary membrane to prevent edema",
+      "By Laplace's law, lowering surface tension reduces the pressure needed to keep small alveoli open and prevents end-expiratory collapse",
+      "It paralyzes respiratory muscles to reduce oxygen demand"
+    ],
+    "text": "A 30-week infant with RDS has a lecithin/sphingomyelin ratio history aside, the team reviews why surfactant deficiency causes collapse. Which physical principle explains surfactant's main action at the alveolus?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "The low bicarbonate and pH with a near-normal PaCO2 indicate a primary metabolic, lactic acidosis from asphyxial insult and poor perfusion. Management must address perfusion and oxygenation, not ventilation alone.",
+    "options": [
+      "Pure respiratory acidosis from hypoventilation",
+      "Compensated respiratory alkalosis",
+      "No acid-base abnormality",
+      "Metabolic (lactic) acidosis from perinatal asphyxia/tissue hypoperfusion, accompanying the hypoxemia of MAS"
+    ],
+    "text": "A ventilated infant with MAS has an ABG: pH 7.12, PaCO2 38 mm Hg, PaO2 45 mm Hg, HCO3- 12 mEq/L, lactate elevated, with poor perfusion after a difficult delivery. What acid-base disorder dominates and what does it imply?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Mild residual hypercarbia with low FiO2, improving work of breathing, and target saturations on CPAP represent a good post-surfactant course. Permissive hypercapnia in this range is acceptable while avoiding reintubation.",
+    "options": [
+      "Satisfactory post-surfactant course on CPAP; continue monitoring and avoid unnecessary reintubation",
+      "Treatment failure requiring immediate second dose and intubation regardless of trend",
+      "Over-sedation is the likely problem",
+      "The infant should be placed in room air without CPAP now"
+    ],
+    "text": "A 27-week infant received surfactant 3 hours ago and is now on CPAP 6 cm H2O, FiO2 0.28, SpO2 92%, Silverman score 3, gas pH 7.31/PaCO2 52. What is the best assessment?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Fetal hyperinsulinemia in infants of diabetic mothers antagonizes cortisol-driven surfactant maturation, delaying phospholipid production. RDS can therefore occur at later gestational ages and be more severe than expected.",
+    "options": [
+      "Fetal hyperglycemia directly destroys type I pneumocytes",
+      "Maternal diabetes causes meconium passage in preterm infants",
+      "Fetal hyperinsulinemia delays surfactant maturation, so lung maturity lags behind gestational age",
+      "Diabetes prevents antenatal steroids from working at all"
+    ],
+    "text": "A 29-week infant of a diabetic mother has RDS that is more severe than expected for gestational age. What explains the added risk from maternal diabetes?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Maintaining systemic blood pressure above pulmonary pressure reduces right-to-left shunting in PPHN complicating MAS. Judicious volume and inotropes are key supportive measures pending ECMO.",
+    "options": [
+      "Restrict all fluids and avoid inotropes",
+      "Give high-dose diuretics",
+      "Stop inhaled nitric oxide because blood pressure is low",
+      "Volume support as appropriate and inotropic support such as dopamine to maintain systemic pressure and reduce right-to-left shunting"
+    ],
+    "text": "A term infant with severe MAS is being transported to an ECMO center. Blood pressure is 38/22 mm Hg with poor perfusion, worsening hypoxemia on maximal support. Which intervention supports the circulation while ECMO is arranged?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Refractory apnea plus severe respiratory acidosis on CPAP defines CPAP failure. Intubation and mechanical ventilation (with surfactant if not already given) are required.",
+    "options": [
+      "Intubation and mechanical ventilation for CPAP failure with respiratory acidosis and refractory apnea",
+      "Increase CPAP FiO2 only and continue observing",
+      "Remove CPAP to reduce work of breathing",
+      "Give a fluid bolus as the sole treatment"
+    ],
+    "text": "A 33-week infant on CPAP for RDS has recurrent apnea with bradycardia and desaturation despite caffeine, and a gas shows pH 7.19, PaCO2 74 mm Hg. What is the appropriate escalation?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Because TTN, pneumonia, and early-onset sepsis overlap clinically, empiric antibiotics are commonly started pending cultures. With negative cultures and a classic resolving TTN course, stopping them is appropriate stewardship.",
+    "options": [
+      "Antibiotics cure TTN, so a short course is sufficient",
+      "TTN can mimic early sepsis/pneumonia, so empiric antibiotics are given until cultures are negative and the course confirms TTN, then they are stopped",
+      "Antibiotics must always continue for 7 days in TTN",
+      "Stopping antibiotics is an error in every case"
+    ],
+    "text": "An infant with TTN is on CPAP and the parents ask why antibiotics were started at admission but are now being stopped at 36 hours. Cultures are negative and the infant is improving. What is the correct rationale?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "On HFOV, CO2 elimination is governed mainly by amplitude and frequency: increasing amplitude or lowering frequency increases the very small tidal volumes and improves ventilation. Mean airway pressure primarily drives oxygenation.",
+    "options": [
+      "Increase mean airway pressure further",
+      "Decrease the frequency only, with no other change",
+      "Increase amplitude (delta P) and/or lower frequency to increase tidal volume delivery",
+      "Decrease FiO2"
+    ],
+    "text": "A 40-week infant with MAS is on high-frequency oscillatory ventilation. Mean airway pressure is 18 cm H2O, amplitude is adjusted for chest wiggle to the mid-thigh, and PaCO2 is 68 mm Hg with pH 7.22. Which HFOV adjustment primarily improves CO2 elimination?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Low oxygen need, acceptable pH and PaCO2, low ventilator settings, and vigorous spontaneous effort (supported by caffeine) predict successful extubation to CPAP. The other options describe an infant who still needs full support.",
+    "options": [
+      "FiO2 0.70, pH 7.18, PaCO2 70 mm Hg, minimal spontaneous effort",
+      "High ventilator rate requirement with frequent apnea",
+      "Need for paralysis to maintain synchrony",
+      "FiO2 0.25, pH 7.34, PaCO2 48 mm Hg, strong spontaneous breathing on low settings, with caffeine on board"
+    ],
+    "text": "A preterm infant with RDS is being assessed for extubation after surfactant and 24 hours of ventilation. Which set of findings best supports extubation to CPAP?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Echocardiography confirms a hemodynamically significant PDA and its shunt, a common reason for apparent surfactant non-response in preterm RDS. Treating the ductal physiology differs from simply repeating surfactant.",
+    "options": [
+      "Echocardiography to confirm ductal size and shunt direction",
+      "A trial of inhaled nitric oxide without imaging",
+      "Immediate second surfactant dose with no evaluation",
+      "Lumbar puncture to rule out meningitis as the cause of the murmur"
+    ],
+    "text": "A 28-week infant with RDS develops a harsh systolic murmur and worsening gases on day 3, and the team suspects a hemodynamically significant PDA is undermining surfactant response. Before attributing all deterioration to failed surfactant, what is the key diagnostic step?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Inhaled nitric oxide can oxidize hemoglobin to methemoglobin, so methemoglobin levels are monitored during therapy, especially at higher doses or with prolonged use. Dose reduction is needed if methemoglobin rises significantly.",
+    "options": [
+      "Carboxyhemoglobinemia",
+      "Methemoglobinemia",
+      "Hyperbilirubinemia",
+      "Polycythemia"
+    ],
+    "text": "A term infant with MAS has been on inhaled nitric oxide with a good response. A blood gas shows PaO2 rising appropriately, but the team checks a co-oximetry level because nitric oxide therapy requires monitoring for which toxicity?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "TTN characteristically improves steadily over 24-72 hours with supportive care alone. A falling FiO2 and respiratory rate confirm the TTN trajectory and argue against surfactant, whereas deterioration would prompt re-evaluation.",
+    "options": [
+      "FiO2 need keeps rising past 48 hours",
+      "Development of a lobar consolidation with fever",
+      "Steady fall in FiO2 and respiratory rate over the next 12-24 hours without surfactant",
+      "A Silverman score rising to 9"
+    ],
+    "text": "A 39-week infant with TTN at 8 hours requires FiO2 0.35 on CPAP 5 cm H2O to keep SpO2 above 92%, higher than typical for TTN. The team considers whether this could be mild surfactant dysfunction. Which course would most support TTN over a need for surfactant?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Severe RDS on lung ultrasound shows confluent B-lines producing bilateral white lung, pleural line abnormalities, and absent spared areas, correlating with surfactant need. Predominant A-lines indicate normally aerated lung.",
+    "options": [
+      "A-lines with normal lung sliding throughout",
+      "A single small pleural effusion only",
+      "Isolated B-lines in one field with otherwise normal aeration",
+      "Diffuse bilateral white lung with thickened, irregular pleural line and no spared areas"
+    ],
+    "text": "A 26-week infant with RDS is on CPAP 6 cm H2O. To decide on surfactant using a lung ultrasound-based approach, which ultrasound pattern supports significant RDS requiring treatment?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "BPD is classically defined by a need for supplemental oxygen for at least 28 days and is graded by respiratory support at 36 weeks postmenstrual age in infants born before 32 weeks. Persistent oxygen need at that point, with chronic radiographic changes, is BPD, not acute RDS or TTN.",
+    "options": [
+      "Bronchopulmonary dysplasia, defined by oxygen need at 36 weeks postmenstrual age",
+      "Transient tachypnea of the newborn that failed to resolve",
+      "Meconium aspiration syndrome with persistent pulmonary hypertension",
+      "Respiratory distress syndrome persisting without any chronic change"
+    ],
+    "text": "A former 26-week infant is now 36 weeks postmenstrual age and still requires 0.30 FiO2 by nasal cannula to keep SpO2 90-95%. Chest imaging shows coarse interstitial markings. Which classification best describes this infant's condition?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Volume-targeted ventilation with modest tidal volumes and permissive hypercapnia reduces volutrauma and is associated with less BPD than pressure-limited ventilation with large volumes. Hyperoxia and hypocapnia both increase lung and brain injury risk.",
+    "options": [
+      "High tidal volumes of 8-10 mL/kg to keep PaCO2 below 35 mm Hg",
+      "Volume-targeted ventilation with tidal volumes about 4-6 mL/kg and permissive hypercapnia",
+      "Prolonged high FiO2 to keep SpO2 98-100% at all times",
+      "Routine paralysis and deep sedation for the first 2 weeks"
+    ],
+    "text": "A ventilated 25-week infant on day 3 has worsening oxygenation. The team wants the strategy most likely to reduce BPD. Which ventilator approach is best supported?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Early CPAP with selective early surfactant (including less-invasive techniques) reduces exposure to mechanical ventilation and lowers BPD compared with routine intubation and prolonged ventilation. Avoiding intubation when possible is a core BPD-prevention strategy.",
+    "options": [
+      "Keeping the infant intubated for 14 days regardless of gases",
+      "High-flow oxygen by hood without positive pressure",
+      "Early nasal CPAP with early rescue surfactant if needed",
+      "Routine post-extubation aminophylline infusion for all infants"
+    ],
+    "text": "A 27-week infant is extubated on day 2. Which intervention most reduces extubation failure and may reduce BPD by avoiding prolonged intubation?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Vitamin A supplementation in extremely low birth weight infants produces a modest reduction in the combined outcome of death or BPD. It requires repeated intramuscular injections, which limits its routine use, and it does not cure established BPD.",
+    "options": [
+      "It eliminates the need for oxygen in most infants",
+      "It is given orally daily and has no injection burden",
+      "It cures established severe BPD within days",
+      "Intramuscular vitamin A modestly reduces BPD or death in extremely low birth weight infants but requires repeated injections"
+    ],
+    "text": "Parents of a 24-week infant ask about vitamin A. What is the most accurate counseling point regarding its use for BPD?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Furosemide can transiently improve lung compliance but causes potassium and chloride loss, contraction metabolic alkalosis, and with chronic use nephrocalcinosis and ototoxicity risk. Electrolyte and acid-base monitoring is essential; diuretics do not improve long-term BPD outcomes.",
+    "options": [
+      "Electrolytes, especially potassium and chloride, and for metabolic alkalosis and nephrocalcinosis with chronic use",
+      "Only daily bilirubin levels",
+      "Serial head circumference alone",
+      "Blood glucose every 5 minutes for hypoglycemia"
+    ],
+    "text": "A 30-week infant with evolving BPD has fluid overload, poor weight gain pattern from edema, and increased oxygen need. A loop diuretic is started. Which monitoring is most important?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Early routine systemic dexamethasone facilitates extubation but is associated with increased cerebral palsy and other harms including hyperglycemia, hypertension, infection, and spontaneous intestinal perforation, especially with concurrent indomethacin. Use is reserved for selected high-risk infants, usually later and at lower doses.",
+    "options": [
+      "It causes immediate surfactant inactivation",
+      "Early high-dose systemic steroids increase risk of cerebral palsy and adverse neurodevelopment, plus hyperglycemia, hypertension, and GI perforation",
+      "It permanently prevents extubation",
+      "It has no effect on blood glucose or blood pressure"
+    ],
+    "text": "A team considers systemic postnatal dexamethasone on day 5 for a 25-week ventilator-dependent infant solely to prevent BPD. What is the principal concern with early routine use?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Chronic loop and thiazide diuretics waste chloride and potassium, producing hypochloremic metabolic alkalosis. The alkalosis reduces ventilatory drive and promotes compensatory hypoventilation and CO2 retention, often requiring chloride and potassium replacement.",
+    "options": [
+      "Diuretics directly paralyzing the diaphragm",
+      "Excess chloride causing metabolic acidosis and hyperventilation",
+      "Diuretic-induced hypochloremic metabolic alkalosis blunting respiratory drive and causing CO2 retention",
+      "Potassium excess causing respiratory alkalosis"
+    ],
+    "text": "An infant with established BPD is on chronic diuretic therapy with furosemide and a thiazide. Labs show Na 132, K 3.0, Cl 88, HCO3 34. The infant is hypoventilating on current settings. What best explains the gas problem?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "BPD risk rises sharply with decreasing gestational age and birth weight. Prolonged mechanical ventilation, oxygen exposure, PDA, infection/inflammation, and poor growth further disrupt alveolarization in the extremely preterm lung.",
+    "options": [
+      "39-week, 3400 g infant after cesarean delivery",
+      "35-week, 2200 g infant on room air by day 2",
+      "37-week infant with transient tachypnea resolving in 24 hours",
+      "23-week, 550 g infant requiring prolonged ventilation and oxygen, with a patent ductus arteriosus and sepsis"
+    ],
+    "text": "Which infant is at highest risk for BPD?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Severe BPD can cause pulmonary vascular disease and pulmonary hypertension, which worsen with hypoxemia, infection, and poor growth. These infants need ongoing oxygen as prescribed, cardiology follow-up, and close growth and developmental monitoring.",
+    "options": [
+      "Pulmonary hypertension is a recognized complication of severe BPD requiring cardiology follow-up, oxygen to avoid hypoxic pulmonary vasoconstriction, and growth monitoring",
+      "No follow-up is needed if feeding well",
+      "Supplemental oxygen should be stopped abruptly to stimulate the lungs",
+      "The infant should receive live vaccines early regardless of age to prevent BPD"
+    ],
+    "text": "A BPD infant at discharge has chronic hypoxemia and echocardiographic signs of pulmonary hypertension with right ventricular hypertrophy. Which long-term issue must be addressed in planning?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Both hyperoxia (contributing to BPD and retinopathy) and prolonged hypoxemia (associated with death and neurodevelopmental harm) are dangerous in preterm infants. Most NICUs target roughly 90-95% and avoid wide swings.",
+    "options": [
+      "Maintain SpO2 98-100% continuously",
+      "Avoid both hyperoxia and hypoxemia, generally targeting about 90-95% per unit protocol",
+      "Allow SpO2 70-80% to minimize oxygen exposure",
+      "Titrate oxygen only by skin color, not oximetry"
+    ],
+    "text": "A 28-week infant receives antenatal steroids, CPAP, and surfactant. To reduce BPD, what oxygen saturation target strategy is most appropriate in the NICU?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Early inhaled budesonide reduced BPD in a large trial of extremely preterm infants, but follow-up raised concern about a possible mortality increase. Decisions require individualized risk-benefit discussion and are not routine for all infants.",
+    "options": [
+      "Inhaled steroids are proven to improve survival without any concerns",
+      "Inhaled steroids replace surfactant in acute RDS",
+      "Inhaled budesonide has been shown to reduce BPD in some trials but a possible increase in mortality requires caution and specialist judgment",
+      "Inhaled steroids should be given only after discharge"
+    ],
+    "text": "A ventilator-dependent 26-week infant at 3 weeks has high BPD risk and remains intubated despite low-dose hydrocortisone discussion. Parents ask about inhaled steroids. What is most accurate?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Severe BPD often has obstructive, heterogeneous physiology with malacia. Adequate PEEP stents collapsible airways, and slower rates with longer expiratory time prevent air trapping, unlike the fast, low-PEEP approach used for acute RDS.",
+    "options": [
+      "Remove all PEEP to reduce air trapping",
+      "Increase rate to 80/min with very short expiratory time",
+      "Switch to room air to strengthen respiratory muscles",
+      "Use adequate PEEP/mean airway pressure to stent airways open and allow longer expiratory time for obstructive physiology"
+    ],
+    "text": "An infant with severe BPD has tracheobronchomalacia, recurrent atelectasis, and CO2 retention despite optimized settings. Which ventilator adjustment best addresses large-airway collapse?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Postnatal growth failure worsens BPD because alveolar and vascular growth depend on adequate calories, protein, and micronutrients. Infants with BPD also have higher energy expenditure from increased work of breathing.",
+    "options": [
+      "Poor growth impairs alveolarization and respiratory muscle strength, while adequate protein and calories support lung repair",
+      "Extra calories decrease lung growth",
+      "Nutrition has no relationship to lung development after birth",
+      "High protein intake causes BPD directly"
+    ],
+    "text": "A 29-week infant with evolving BPD is fluid restricted and has poor postnatal growth. Why is nutrition a respiratory therapy issue in BPD?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "BPD leaves simplified alveoli, dysmorphic vasculature, and hyperreactive small airways, so reserve is low. Viral infections such as RSV commonly cause severe exacerbations and rehospitalization in the first years of life.",
+    "options": [
+      "BPD infants have extra alveoli and larger airways",
+      "Reduced alveolar number, airway hyperreactivity, and limited respiratory reserve make viral lower respiratory infections more severe",
+      "BPD protects against RSV",
+      "Their pulmonary hypertension prevents hypoxemia"
+    ],
+    "text": "A former 27-week infant with BPD is readmitted at 4 months corrected age with RSV bronchiolitis and severe hypoxemia. Compared with a term infant, why is decompensation more likely?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "In the CAP trial and subsequent analyses, caffeine reduced BPD, shortened positive-pressure support, and improved extubation success. Early initiation, within the first days of life, is associated with greater benefit.",
+    "options": [
+      "It increases duration of ventilation",
+      "It replaces the need for surfactant in all cases",
+      "Early caffeine is associated with reduced BPD and earlier successful extubation",
+      "It eliminates patent ductus arteriosus"
+    ],
+    "text": "Caffeine citrate is being considered for a 26-week infant on day 1 who is intubated. Beyond apnea, what outcome benefit supports early caffeine?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Chronically ventilated infants with heterogeneous BPD lungs are at risk for air leak, including pneumothorax, which presents with acute deterioration, asymmetric breath sounds, and possible hypotension. Immediate assessment and decompression if tension physiology is present are required.",
+    "options": [
+      "Transient tachypnea",
+      "Simple feeding intolerance",
+      "Physiologic jaundice",
+      "Pneumothorax from air leak in diseased, heterogeneous lungs"
+    ],
+    "text": "An infant with BPD develops acute worsening: unilateral hyperinflation, decreased breath sounds on the right, and hypotension. What is the most likely acute complication in a chronically ventilated BPD infant?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Home oxygen for BPD requires caregiver training in equipment, oximetry targets, infection precautions, emergency response, and close multidisciplinary follow-up. Abrupt unsupervised changes or no follow-up are unsafe.",
+    "options": [
+      "Teaching caregivers oxygen use, pulse oximetry, emergency plan, and arranging follow-up and home nursing/equipment",
+      "Stopping all monitoring at discharge because oxygen is low flow",
+      "Advising parents to increase oxygen for any crying without assessment",
+      "Scheduling no follow-up until 2 years of age"
+    ],
+    "text": "A multidisciplinary team plans discharge for severe BPD on home oxygen. Which element is essential for safety?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Apnea of prematurity is a developmental disorder of respiratory control in infants under 37 weeks, typically presenting after the first day with central or mixed apnea lasting 20 seconds or accompanied by bradycardia/desaturation. Other pathologic causes must still be excluded.",
+    "options": [
+      "Meconium aspiration",
+      "Apnea of prematurity due to immature respiratory control",
+      "Congenital diaphragmatic hernia",
+      "Laryngomalacia causing only obstructive apnea with stridor while awake"
+    ],
+    "text": "A 30-week infant has repeated 20-second pauses in breathing with bradycardia to 70 and desaturation, occurring in clusters during sleep. Central causes and sepsis workup are negative. What is the most likely diagnosis?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Caffeine citrate is loaded at 20 mg/kg IV or orally, followed by 5-10 mg/kg once daily (doses expressed as caffeine citrate; caffeine base is half). The long half-life in preterm infants permits once-daily dosing.",
+    "options": [
+      "Loading dose 5 mg/kg, then 2.5 mg/kg daily",
+      "Loading dose 100 mg/kg, then 50 mg/kg every 6 hours",
+      "Loading dose 20 mg/kg caffeine citrate, then maintenance 5-10 mg/kg once daily",
+      "No loading dose; 1 mg/kg once weekly"
+    ],
+    "text": "What is the correct caffeine citrate dosing for apnea of prematurity in a 1200 g infant?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Excess caffeine causes tachycardia, irritability/jitteriness, poor feeding, and hyperglycemia. Management is to hold the drug, notify the provider, monitor cardiorespiratory status and glucose, and measure a caffeine level when toxicity is suspected.",
+    "options": [
+      "Normal caffeine effect; double the dose again",
+      "Hypoglycemia only; give insulin",
+      "Sepsis is impossible to consider in this setting",
+      "Caffeine toxicity; hold caffeine, notify the provider, monitor heart rate and glucose, and check a level if indicated"
+    ],
+    "text": "A nurse notes tachycardia, jitteriness, and feeding intolerance in an infant whose caffeine dose was accidentally doubled for several days. What should be suspected and done?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Apnea in a preterm infant is not always developmental. Refractory or atypical apnea warrants evaluation for infection, anemia, metabolic disturbances, seizures, airway obstruction, and neurologic causes rather than attributing everything to prematurity.",
+    "options": [
+      "Evaluate for other causes such as infection, anemia, hypoglycemia, seizures, reflux with obstruction, and intracranial pathology",
+      "Assume all apnea is prematurity until discharge",
+      "Stop all monitoring to see if events resolve",
+      "Start antibiotics without any assessment"
+    ],
+    "text": "A 32-week infant has apnea that persists despite therapeutic caffeine and correct positioning. Which evaluation is most appropriate before simply increasing caffeine indefinitely?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Apnea unresponsive to stimulation with bradycardia requires immediate positive-pressure ventilation and escalation. Caffeine is preventive therapy, not acute resuscitation for a prolonged apneic/bradycardic event.",
+    "options": [
+      "Wait another 2 minutes to see if it self-resolves",
+      "Provide positive-pressure ventilation with appropriate oxygen and call for help",
+      "Give oral caffeine and leave the bedside",
+      "Place the infant prone and increase room temperature"
+    ],
+    "text": "During an apneic episode, a 29-week infant is limp, apneic for 25 seconds, heart rate 65, and unresponsive to gentle tactile stimulation. What is the correct immediate action?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Caffeine is a methylxanthine that antagonizes adenosine receptors, increasing medullary respiratory center output, improving chemosensitivity to CO2, and enhancing diaphragmatic function. It is a stimulant, not a sedative.",
+    "options": [
+      "It sedates the infant and reduces oxygen consumption",
+      "It paralyzes the chest wall to reduce work of breathing",
+      "Adenosine receptor antagonism increases central respiratory drive, CO2 sensitivity, and diaphragmatic contractility",
+      "It acts as a surfactant substitute in the alveoli"
+    ],
+    "text": "Which mechanism best explains caffeine's benefit in apnea of prematurity?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Apnea of prematurity usually resolves by 34-36 weeks postmenstrual age, when caffeine is commonly stopped. Infants are then observed for several event-free days because caffeine's long half-life can mask recurrence.",
+    "options": [
+      "At 28 weeks postmenstrual age regardless of events",
+      "Never; all infants continue for 2 years",
+      "Only after the first outpatient visit at 6 months",
+      "Usually around 34-36 weeks postmenstrual age once apnea has resolved, with observation for recurrence before discharge"
+    ],
+    "text": "A preterm infant on caffeine is approaching discharge at 36 weeks. Events have stopped. When is caffeine typically discontinued?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Preterm infants have poor head control and a compliant airway; flexion causes obstructive apnea. Neutral airway positioning and avoiding prolonged semi-upright car-seat sleep for preterm infants reduce obstruction.",
+    "options": [
+      "Reposition to a neutral/sniffing airway position and ensure airway patency, with monitoring in a supine flat position when possible",
+      "Increase caffeine dose as the only action",
+      "Place in a car seat for all sleep to keep the head flexed",
+      "Give a sedative to reduce movement"
+    ],
+    "text": "An infant has obstructive apnea with chest movement but no airflow, associated with neck flexion in a car seat. What is the best immediate intervention?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Periodic breathing is a normal preterm pattern of brief pauses without physiologic compromise. Pathologic apnea is 20 seconds or longer, or shorter when accompanied by bradycardia, desaturation/cyanosis, or altered tone and requires intervention.",
+    "options": [
+      "Brief 5-10 second pauses in a repeating pattern without bradycardia or color change",
+      "Apnea lasting 20 seconds or more, or shorter apnea with bradycardia, cyanosis, or hypotonia",
+      "Occasional sigh breaths during active sleep",
+      "Respiratory rate varying between 40 and 60 without events"
+    ],
+    "text": "Which finding distinguishes pathologic apnea from periodic breathing in a preterm infant?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "NIPPV can reduce apnea compared with CPAP alone in some infants, and severe refractory apnea with bradycardia may require intubation and ventilation. Simply removing distending pressure worsens atelectasis and apnea.",
+    "options": [
+      "Oxygen hood with no pressure",
+      "Removing CPAP to reduce stimulation",
+      "Nasal intermittent positive-pressure ventilation or intubation with mechanical ventilation if events remain severe",
+      "Oral sucrose before sleep"
+    ],
+    "text": "A 28-week infant on nasal CPAP continues to have frequent apnea despite caffeine. Escalation to which support is most appropriate for refractory central apnea?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Compared with theophylline/aminophylline, caffeine has a wider therapeutic index, longer half-life, more reliable enteral absorption, and less need for routine serum monitoring, making it the preferred methylxanthine.",
+    "options": [
+      "Caffeine has a narrower therapeutic index and requires frequent levels",
+      "Theophylline never causes tachycardia or feeding intolerance",
+      "Caffeine must be given every 2 hours",
+      "Caffeine has a wider therapeutic margin, longer half-life with once-daily dosing, and fewer routine level checks and adverse effects"
+    ],
+    "text": "Theophylline is proposed instead of caffeine. Why is caffeine generally preferred in modern NICUs?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "New or worsening apnea after a stable period, especially with temperature instability and poor perfusion, is a classic presentation of neonatal sepsis. It requires urgent workup and empiric treatment, not reassurance.",
+    "options": [
+      "Urgent evaluation for sepsis/meningitis and other acute causes, with cultures and empiric therapy as indicated",
+      "Reassurance that this is normal prematurity",
+      "Discharge planning that day",
+      "Stopping caffeine to unmask more events"
+    ],
+    "text": "A preterm infant develops new-onset apnea at 10 days of age after being event-free, with temperature instability and poor perfusion. What must be prioritized?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Apnea of prematurity generally resolves and home monitors do not prevent SIDS. Safe sleep (supine, firm flat surface, no soft bedding) remains essential; monitors are reserved for specific indications such as ongoing documented events or home oxygen/ventilation.",
+    "options": [
+      "Home monitors prevent SIDS and replace safe sleep",
+      "Home cardiorespiratory monitors have not been shown to prevent SIDS; safe supine sleep and follow-up remain essential, and monitors are for selected documented events",
+      "Monitors are required for all term infants",
+      "Prone sleeping is safer if a monitor is used"
+    ],
+    "text": "Parents ask if home apnea monitoring will prevent SIDS for their ex-preterm infant who had apnea of prematurity. What is the most accurate response?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Anemia reduces oxygen delivery and is associated with increased apnea in preterm infants. Correcting significant anemia according to clinical status and unit transfusion thresholds can reduce events in selected infants.",
+    "options": [
+      "Anemia increases caffeine metabolism to toxic levels in all cases",
+      "Anemia causes apnea only through fever",
+      "Reduced oxygen-carrying capacity worsens tissue hypoxemia and can increase apneic episodes; evaluation for transfusion per NICU thresholds may be needed",
+      "Low hematocrit improves respiratory drive"
+    ],
+    "text": "An anemic preterm infant (hematocrit markedly low) has increased apnea. How can anemia contribute?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Effective ventilation is the priority in neonatal resuscitation. If heart rate remains below 60 despite effective PPV (with an advanced airway when indicated), start coordinated chest compressions and increase oxygen to 100% during compressions.",
+    "options": [
+      "Give epinephrine immediately before correcting ventilation",
+      "Stop PPV and observe for 1 minute",
+      "Give naloxone through the umbilical vein",
+      "Ensure effective ventilation with corrective steps (MR SOPA), consider intubation/laryngeal mask, and start chest compressions coordinated with ventilation if heart rate remains below 60"
+    ],
+    "text": "A term newborn is limp and apneic at birth after shoulder dystocia. After initial steps and 30 seconds of effective PPV, heart rate is 50. What is the next step per NRP?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Neonatal resuscitation uses a 3:1 ratio: 90 compressions plus 30 ventilations = 120 events per minute, coordinated so compressions and breaths do not occur simultaneously. Ventilation remains essential because neonatal arrest is usually asphyxial.",
+    "options": [
+      "3:1, giving 90 compressions and 30 breaths per minute (120 events/min)",
+      "15:2, aiming for 100 compressions alone per minute",
+      "30:2 as in adult BLS",
+      "Continuous compressions without ventilations"
+    ],
+    "text": "During NRP, chest compressions are indicated. What is the correct compression-to-ventilation ratio and target rate?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "NRP recommends PPV at 40-60 breaths per minute, watching for chest rise and heart rate response. A rising heart rate is the best indicator that ventilation is effective.",
+    "options": [
+      "10-15 breaths/min",
+      "40-60 breaths/min",
+      "20-25 breaths/min",
+      "80-100 breaths/min"
+    ],
+    "text": "A newborn requires PPV at birth. What ventilation rate should be used?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "For infants under 35 weeks, NRP recommends starting PPV/CPAP with 21-30% oxygen and titrating to the preductal saturation target range by minute of life, using a pulse oximeter on the right hand. Term infants start at 21%.",
+    "options": [
+      "1.00 for all preterm infants",
+      "0.10 to avoid oxygen toxicity",
+      "0.21-0.30, titrated to preductal SpO2 targets",
+      "FiO2 does not matter if pressures are high"
+    ],
+    "text": "A 29-week infant is delivered and needs resuscitation. What initial FiO2 is recommended for PPV in an infant under 35 weeks?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "NRP preductal SpO2 targets are approximately 60-65% at 1 min, 65-70% at 2 min, 70-75% at 3 min, 75-80% at 4 min, 80-85% at 5 min, and 85-95% at 10 min. Expecting 95% at 3 minutes leads to excess oxygen.",
+    "options": [
+      "55-60%",
+      "80-85%",
+      "95-100%",
+      "70-75%"
+    ],
+    "text": "At 3 minutes of life, a resuscitated newborn's preductal SpO2 is being assessed. What is the approximate NRP target range at 3 minutes?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "MR SOPA corrective steps are Mask adjustment, Reposition the head, Suction, Open the mouth, Pressure increase, and Alternative airway (endotracheal tube or laryngeal mask). Correcting ventilation takes priority before compressions or medications.",
+    "options": [
+      "Mask adjustment, Reposition head, Suction mouth/nose, Open mouth, increase Pressure, consider Alternative airway",
+      "Give epinephrine, then adjust mask",
+      "Start compressions before fixing the mask seal",
+      "Increase FiO2 to 100% and continue unchanged"
+    ],
+    "text": "PPV is not producing chest rise. Using MR SOPA, which sequence is correct?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "If heart rate remains below 60 despite effective ventilation and compressions, give epinephrine 0.01-0.03 mg/kg IV/IO (preferably umbilical venous), i.e., 0.1-0.3 mL/kg of the 0.1 mg/mL (1 mg/10 mL) concentration, repeated every 3-5 minutes if needed.",
+    "options": [
+      "Epinephrine 1 mg/kg IV push",
+      "Epinephrine 0.01-0.03 mg/kg IV/IO via umbilical venous catheter (0.1-0.3 mL/kg of 0.1 mg/mL solution)",
+      "Atropine 0.1 mg/kg IV as first-line",
+      "Sodium bicarbonate 4 mEq/kg as first-line"
+    ],
+    "text": "A newborn remains bradycardic at 45 bpm despite effective ventilation with an endotracheal tube, coordinated compressions, and 100% oxygen for about 60 seconds of compressions. What drug, dose, and preferred route are indicated?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "The endotracheal dose is higher, 0.05-0.1 mg/kg, but absorption is inconsistent and efficacy is uncertain. Vascular access (UVC or IO) for IV epinephrine should be pursued without delay.",
+    "options": [
+      "0.01 mg/kg, equally reliable as IV",
+      "2 mg/kg endotracheally, preferred over IV",
+      "0.05-0.1 mg/kg endotracheally (0.5-1 mL/kg of 0.1 mg/mL), but absorption is unreliable and IV/IO access should not be delayed",
+      "Endotracheal epinephrine is the preferred route for all resuscitations"
+    ],
+    "text": "Endotracheal epinephrine is considered while vascular access is being obtained. What dose is used and what is its limitation?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Vigorous infants born through meconium receive routine newborn care; routine intubation for tracheal suctioning is not recommended even for nonvigorous infants. For a nonvigorous infant, begin resuscitation steps and PPV if needed without delaying for suctioning.",
+    "options": [
+      "Routine intubation and tracheal suctioning for all meconium",
+      "Immediate chest compressions",
+      "Laryngoscopy and suction before drying",
+      "Routine care with the mother, clearing secretions only if needed; no routine tracheal suctioning"
+    ],
+    "text": "A vigorous term infant is born through meconium-stained fluid, breathing well with good tone and heart rate over 100. What does current NRP recommend?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "For nonvigorous meconium infants, NRP emphasizes starting resuscitation and PPV without delay; routine laryngoscopy/tracheal suction is not recommended. Suction only if an obstruction is suspected after PPV begins.",
+    "options": [
+      "Begin initial steps and PPV promptly if apnea/bradycardia persists; do not delay ventilation for routine suctioning",
+      "Perform prolonged tracheal suctioning before any ventilation",
+      "Give epinephrine first",
+      "Place the infant skin-to-skin and reassess in 10 minutes"
+    ],
+    "text": "A nonvigorous term infant born through meconium is apneic with heart rate 80. What is the priority?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "A size 1 laryngeal mask is recommended as an alternative airway for infants at least 34 weeks gestation and over 2000 g when mask ventilation is ineffective and intubation fails or is not feasible. It is not sized for smaller preterm infants.",
+    "options": [
+      "Any 800 g preterm infant",
+      "Infants at least 34 weeks and over 2000 g when face-mask ventilation fails and intubation is unsuccessful or not feasible",
+      "Only term infants over 4000 g",
+      "It is never acceptable in newborn resuscitation"
+    ],
+    "text": "During delivery room intubation attempts, an appropriately sized laryngeal mask is considered. For which infant is a laryngeal mask an acceptable alternative airway in NRP?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Exhaled CO2 detection is the recommended primary confirmation of endotracheal tube placement, supported by chest rise, equal breath sounds, and a rising heart rate. Absent CO2 in a low-perfusion state must be interpreted cautiously, but a chest film is not awaited before ventilating.",
+    "options": [
+      "Chest x-ray before any ventilation through the tube",
+      "Listening only over the stomach",
+      "Exhaled CO2 detection (colorimetric or capnography), with rising heart rate and chest rise",
+      "Checking oxygen saturation alone after 5 minutes"
+    ],
+    "text": "After endotracheal intubation during resuscitation, which confirmation method is primary for tube placement (in addition to clinical signs)?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "In diaphragmatic hernia, mask ventilation inflates the herniated stomach/bowel and worsens lung compression. Prompt intubation, gentle ventilation, and gastric decompression are recommended.",
+    "options": [
+      "Prolonged face-mask PPV to inflate the stomach",
+      "Give CPAP by mask for 10 minutes first",
+      "No ventilation until surgical repair",
+      "Avoid mask ventilation; intubate promptly and ventilate via endotracheal tube, with a large-bore gastric tube to decompress the stomach"
+    ],
+    "text": "A newborn with a known congenital diaphragmatic hernia is apneic at birth. What airway/ventilation approach is correct?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Respiratory depression from maternal opioids is treated by supporting ventilation. Naloxone is not part of delivery-room NRP resuscitation because evidence is insufficient and it can precipitate withdrawal in infants of opioid-dependent mothers.",
+    "options": [
+      "Ventilation with PPV is the priority; naloxone is not recommended in delivery room resuscitation",
+      "Give naloxone first and withhold PPV",
+      "Give naloxone through the endotracheal tube before assessing heart rate",
+      "Naloxone replaces chest compressions if bradycardia persists"
+    ],
+    "text": "A delivery team anticipates a depressed newborn after maternal opioid exposure. The infant is apneic with heart rate 70. What is the correct NRP approach regarding naloxone?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "The two-thumb encircling-hands technique on the lower third (just below the nipple line) of the sternum is preferred, compressing about one-third of the anterior-posterior diameter and allowing full recoil. It generates better perfusion than the two-finger technique.",
+    "options": [
+      "Over the upper sternum with one finger",
+      "Two-thumb encircling technique over the lower third of the sternum, compressing about one-third of the AP chest diameter",
+      "Over the left ribs with the heel of the hand",
+      "Abdominal thrusts below the xiphoid"
+    ],
+    "text": "During chest compressions, where and how should compressions be performed?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Suspected hypovolemia/blood loss unresponsive to resuscitation is treated with 10 mL/kg isotonic crystalloid IV/IO over 5-10 minutes, and emergency O-negative (or type-specific) blood when acute blood loss is likely. Excessively rapid or large volumes can be harmful, especially in preterm infants.",
+    "options": [
+      "Rapid 100 mL/kg saline bolus in 1 minute",
+      "Oral glucose gel",
+      "Volume expansion with 10 mL/kg normal saline (or O-negative blood if blood loss/anemia is suspected) IV over 5-10 minutes",
+      "Immediate sodium bicarbonate without ventilation"
+    ],
+    "text": "A newborn delivered after placental abruption is pale, poorly perfused, and remains bradycardic despite ventilation, compressions, and epinephrine. What additional therapy should be considered?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Spontaneously breathing preterm infants with respiratory distress should receive delivery-room CPAP rather than routine intubation, with preductal oximetry and oxygen titrated to minute-specific targets. PPV is added for apnea, gasping, or heart rate below 100.",
+    "options": [
+      "Intubate immediately regardless of effort",
+      "No monitoring for the first hour",
+      "100% oxygen by mask held above the face",
+      "CPAP in the delivery room with pulse oximetry and titrated oxygen, escalating to PPV if apnea or bradycardia develops"
+    ],
+    "text": "A preterm infant at 30 weeks is breathing spontaneously with labored respirations and heart rate 130 immediately after birth. What support is most appropriate?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "explanation": "A rising heart rate is the most sensitive and earliest indicator of effective ventilation in NRP, assessed by auscultation, ECG, or pulse oximetry. ECG is the fastest reliable method for continuous heart rate during resuscitation.",
+    "options": [
+      "An increase in heart rate",
+      "Pink color of the trunk",
+      "Return of spontaneous respirations within 5 seconds",
+      "A normal blood gas"
+    ],
+    "text": "What is the most reliable early sign that PPV is effective during neonatal resuscitation?",
+    "topicId": 9
+  },
+  {
+    "topicId": 9,
+    "text": "A 25-week infant is delivered limp and apneic. The team dries, warms, positions, and begins PPV within the first minute, but the heart rate remains 80 after 30 seconds of PPV with good chest rise. What is the best next action?",
+    "options": [
+      "Start chest compressions immediately because the heart rate is below 100",
+      "Continue effective PPV, ensure the airway steps are correct, attach ECG monitoring, and reassess — compressions are reserved for heart rate below 60 despite effective ventilation",
+      "Give endotracheal epinephrine now as the first drug step",
+      "Stop PPV and place the infant on CPAP only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Compressions are indicated only when heart rate remains below 60 despite effective ventilation. A heart rate of 80 with good chest rise calls for continued effective PPV, ECG heart-rate monitoring, and corrective ventilation steps if chest rise deteriorates.",
+    "difficulty": "hard"
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "OI = (MAP x FiO2 x 100) / PaO2 = (14 x 1.0 x 100) / 50 = 28. An OI of 25-40 is severe, and sustained OI above 40 is a classic ECMO threshold.",
+    "options": [
+      "28; severe hypoxemia approaching ECMO evaluation range",
+      "14; mild disease, wean FiO2",
+      "7; normal oxygenation",
+      "36; calculated using PaO2 in the numerator"
+    ],
+    "text": "A term infant with PPHN is on FiO2 1.0, mean airway pressure 14 cmH2O, and postductal PaO2 50 mmHg. What is the oxygenation index, and what does it indicate?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "The right hand is preductal and the foot is postductal. A preductal-postductal gap over 10% indicates deoxygenated blood entering the descending aorta through the ductus due to PPHN.",
+    "options": [
+      "Left-to-right shunting at the foramen ovale",
+      "Right-to-left shunting through the ductus arteriosus from elevated pulmonary vascular resistance",
+      "A faulty foot probe because preductal saturation is always lower",
+      "Right-to-left shunting through a ventricular septal defect only"
+    ],
+    "text": "A newborn has right-hand SpO2 93% and foot SpO2 79% on FiO2 0.80. What mechanism best explains this 14% difference?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Inhaled nitric oxide is started at 20 ppm for term and near-term infants with PPHN. Higher doses do not improve oxygenation and increase methemoglobin and nitrogen dioxide formation.",
+    "options": [
+      "5 ppm",
+      "40 ppm",
+      "20 ppm",
+      "80 ppm"
+    ],
+    "text": "A term infant with echocardiogram-confirmed PPHN remains hypoxemic despite optimized ventilation and surfactant. What is the standard starting dose of inhaled nitric oxide?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Methemoglobin normally stays below about 2.5% on iNO; 5.2% is elevated and warrants dose reduction and rechecking. Abrupt discontinuation risks rebound pulmonary hypertension.",
+    "options": [
+      "Increase iNO to 40 ppm",
+      "Stop iNO abruptly with no monitoring",
+      "Continue 20 ppm unchanged because methemoglobin is irrelevant",
+      "Reduce the iNO dose and recheck methemoglobin while monitoring oxygenation"
+    ],
+    "text": "An infant on iNO 20 ppm for 18 hours has a methemoglobin level of 5.2%. PaO2 has improved from 48 to 78 mmHg. What is the most appropriate action?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "A sustained OI above 40 despite maximal therapy including HFOV and iNO is a classic criterion for ECMO evaluation. Further weaning or extubation would worsen hypoxemia.",
+    "options": [
+      "Urgent ECMO evaluation",
+      "Wean iNO to 5 ppm",
+      "Extubate to nasal CPAP",
+      "Increase ventilator rate to induce a respiratory alkalosis of pH 7.60"
+    ],
+    "text": "Despite HFOV and iNO 20 ppm, a term infant with PPHN has OI values of 43, 45, and 44 over 4 hours with PaO2 52 mmHg on FiO2 1.0. What is the next step?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Aggressive hyperventilation is no longer recommended in PPHN. Severe hypocapnia decreases cerebral blood flow and is linked to neurologic injury, and alkalosis and high intrathoracic pressures can impair systemic hemodynamics.",
+    "options": [
+      "Alkalosis raises pulmonary vascular resistance",
+      "Marked hypocapnia reduces cerebral blood flow and alkalosis can reduce cardiac output and coronary perfusion",
+      "PaCO2 below 35 has no physiologic effects",
+      "Hyperventilation always causes hypercapnia"
+    ],
+    "text": "A ventilated infant with PPHN has pH 7.48, PaCO2 29 mmHg, and worsening hypotension after hyperventilation was used to lower pulmonary vascular resistance. Why is this strategy now avoided?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Septal flattening, RV dilation, and right-to-left ductal shunting with normal anatomy are classic echo findings of PPHN. Echo also excludes structural congenital heart disease, which can mimic PPHN.",
+    "options": [
+      "Transposition of the great arteries",
+      "Tetralogy of Fallot",
+      "PPHN with suprasystemic pulmonary pressures",
+      "Total anomalous pulmonary venous return"
+    ],
+    "text": "An echocardiogram in a hypoxemic term newborn shows a flattened interventricular septum, right ventricular dilation, and right-to-left ductal shunting with a structurally normal heart. This most supports:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Abrupt iNO withdrawal can cause rebound pulmonary hypertension with acute hypoxemia and hypotension. Restart iNO promptly, then wean gradually in small steps once stable.",
+    "options": [
+      "Methemoglobinemia; give methylene blue and keep iNO off",
+      "Nitrogen dioxide toxicity; increase FiO2 to 1.0 permanently",
+      "Surfactant inactivation; give another surfactant dose first",
+      "Rebound pulmonary hypertension; restart iNO immediately at the prior effective dose"
+    ],
+    "text": "After 3 days on iNO 20 ppm, an infant's dose is accidentally stopped during transport. Within minutes SpO2 falls from 94% to 76% and blood pressure drops. What phenomenon is this, and what should be done first?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "FiO2 is generally reduced first to about 0.40-0.60 with good oxygenation, then iNO is weaned gradually, often to 1 ppm before discontinuation, to avoid rebound pulmonary hypertension.",
+    "options": [
+      "Reduce FiO2 first to 0.40 or below, then wean iNO stepwise to 1 ppm before stopping",
+      "Stop iNO first, then reduce FiO2 an hour later",
+      "Reduce iNO from 20 ppm directly to 0 in one step",
+      "Wean iNO only after extubation"
+    ],
+    "text": "A PPHN infant on iNO is being weaned. FiO2 is 0.60, preductal SpO2 95%, PaO2 82 mmHg, and the infant has been stable 6 hours. What is the safest weaning sequence?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "iNO is approved for term and near-term infants over 34 weeks with hypoxic respiratory failure associated with PPHN. Routine use in preterm infants with RDS does not improve outcomes.",
+    "options": [
+      "A 28-week preterm infant with RDS and no echo evidence of PPHN, as routine therapy",
+      "A 39-week infant with hypoxic respiratory failure and echo-confirmed PPHN unresponsive to optimized ventilation",
+      "Any infant with transient tachypnea and SpO2 96% on room air",
+      "A 30-week infant solely to prevent bronchopulmonary dysplasia"
+    ],
+    "text": "Which infant is the appropriate candidate for iNO therapy based on gestational age and indication?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Meconium inactivates surfactant and causes atelectasis, worsening hypoxemia and pulmonary hypertension. Surfactant and adequate lung recruitment improve compliance and V/Q matching alongside iNO.",
+    "options": [
+      "Fluid restriction to dry weight minus 20%",
+      "Deliberate hypothermia to 33.5 C",
+      "Surfactant administration and lung recruitment to correct atelectasis and V/Q mismatch",
+      "Stopping all sedation"
+    ],
+    "text": "A newborn with meconium aspiration syndrome develops PPHN. ABG on FiO2 1.0: pH 7.31, PaCO2 52, PaO2 46, HCO3 25. In addition to iNO, which intervention most directly addresses a reversible contributor to the elevated pulmonary vascular resistance?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "NO2 forms when NO mixes with oxygen and is a pulmonary irritant; levels should generally stay below about 3 ppm. Elevated NO2 requires checking the delivery system and settings rather than ignoring it.",
+    "options": [
+      "No concern; NO2 is harmless at any level",
+      "NO2 improves oxygenation; increase iNO",
+      "NO2 is only a problem above 50 ppm",
+      "NO2 is toxic to airways; check the delivery system, calibration, and FiO2, and reduce exposure per protocol"
+    ],
+    "text": "During iNO therapy the ventilator circuit analyzer alarms: nitrogen dioxide (NO2) is 4 ppm while iNO is set at 20 ppm. What is the concern and correct response?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Keeping systemic pressure up reduces right-to-left shunting and improves coronary and systemic perfusion. Hypotension worsens the shunt and oxygenation in PPHN.",
+    "options": [
+      "Maintain systemic blood pressure at or above pulmonary pressure with volume and vasoactive support as needed",
+      "Lower systemic pressure to reduce afterload on the right ventricle",
+      "Give a large fluid bolus repeatedly regardless of response",
+      "Avoid all vasoactive drugs in PPHN"
+    ],
+    "text": "A PPHN infant has mean arterial pressure 32 mmHg with estimated pulmonary artery pressure near systemic levels, and oxygenation worsens with each blood pressure dip. Which hemodynamic strategy best supports oxygenation?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Both atelectasis and overdistension raise pulmonary vascular resistance. HFOV can recruit and stabilize lung volume at an optimal MAP without large tidal volume swings when conventional ventilation is failing.",
+    "options": [
+      "Increase PIP to 36 to force larger tidal volumes",
+      "Transition to HFOV to recruit lung and deliver ventilation at a more constant mean airway pressure",
+      "Decrease PEEP to 0",
+      "Switch to room air to test the shunt"
+    ],
+    "text": "An infant with PPHN on conventional ventilation has PIP 28/PEEP 5, rate 60, and ABG pH 7.28, PaCO2 58, PaO2 49 on FiO2 1.0, with poor chest rise and air leak around the ETT excluded. Lung overdistension on X-ray is worsening pulmonary vascular resistance. The best next step is:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Acidemia is a potent pulmonary vasoconstrictor and worsens PPHN. Correcting ventilation and perfusion to normalize pH helps, but overshooting into severe alkalosis carries its own risks.",
+    "options": [
+      "Acidemia has no effect on pulmonary vascular resistance",
+      "Sodium bicarbonate should be pushed rapidly to reach pH 7.60",
+      "Acidemia raises pulmonary vascular resistance, so ventilation and perfusion should be corrected to restore pH toward normal without inducing severe alkalosis",
+      "Intentional acidemia is a pulmonary vasodilator"
+    ],
+    "text": "A term infant with PPHN is acidotic: pH 7.18, PaCO2 64, PaO2 44, HCO3 23, lactate rising. Which statement about correcting acidemia in PPHN is correct?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Minimal pre/postductal difference with refractory cyanosis can occur in ductal-dependent or mixing congenital heart lesions. Echocardiography is essential to exclude structural heart disease before or alongside PPHN therapy.",
+    "options": [
+      "Transient tachypnea of the newborn",
+      "Mild gastroesophageal reflux",
+      "Physiologic jaundice",
+      "Cyanotic congenital heart disease, by echocardiography"
+    ],
+    "text": "A newborn with suspected PPHN has preductal SpO2 88% and postductal SpO2 87%, yet remains cyanotic with a loud murmur and poor response to 100% oxygen. What must be excluded before attributing everything to PPHN?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "About a third of infants do not respond to iNO. Escalating the dose above 20 ppm does not improve oxygenation; nonresponders need optimization of recruitment and hemodynamics and ECMO evaluation if hypoxemia persists.",
+    "options": [
+      "Continue or taper iNO per protocol while escalating other support and evaluating for ECMO, since nonresponse predicts poorer response to iNO alone",
+      "Increase iNO to 80 ppm, which reliably converts nonresponders",
+      "Nonresponse proves the diagnosis is not PPHN",
+      "Stop all ventilation support"
+    ],
+    "text": "An infant with PPHN improves on iNO 20 ppm: PaO2 rises from 45 to 95 mmHg. A second infant shows no PaO2 change after 30-60 minutes at 20 ppm despite optimal lung recruitment. The correct interpretation for the nonresponder is:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Bowel in the thorax, scaphoid abdomen, and mediastinal shift are classic for a posterolateral (Bochdalek) congenital diaphragmatic hernia, most often left-sided.",
+    "options": [
+      "Left congenital diaphragmatic hernia through the foramen of Bochdalek",
+      "Right tension pneumothorax only",
+      "Congenital lobar emphysema",
+      "Esophageal atresia"
+    ],
+    "text": "A newborn is delivered with a scaphoid abdomen, bowel sounds in the left chest, and severe respiratory distress. Chest X-ray shows bowel loops in the left thorax and mediastinal shift to the right. This is:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Bag-mask ventilation inflates intrathoracic bowel, further compressing the lungs. Infants with CDH who need support should be intubated promptly and have gastric decompression with a Replogle or NG tube.",
+    "options": [
+      "Prolonged bag-mask ventilation to expand the hypoplastic lung",
+      "Nasal CPAP at 8 cmH2O and no tube",
+      "Immediate endotracheal intubation and ventilation while avoiding bag-mask ventilation, plus a large-bore gastric tube to decompress the bowel",
+      "Oral airway and blow-by oxygen only"
+    ],
+    "text": "In the delivery room, an infant with known CDH is apneic and cyanotic. What is the correct immediate airway approach?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "CDH care uses gentle ventilation with permissive hypercapnia: preductal SpO2 80-95%, PaCO2 roughly 45-60 mmHg, and limited peak pressures to protect the hypoplastic lung. Chasing normocapnia with high pressures causes barotrauma.",
+    "options": [
+      "Raise PIP to 35 to normalize PaCO2 to 35 mmHg",
+      "Accept the PaCO2 if pH and preductal saturation are in target range, and keep peak pressures limited (generally PIP under 25-28)",
+      "Remove PEEP entirely",
+      "Hyperventilate to PaCO2 25 to treat pulmonary hypertension"
+    ],
+    "text": "A ventilated CDH infant has PIP 27/PEEP 5, rate 50, preductal SpO2 84%, PaCO2 57, pH 7.27. Using a gentle ventilation strategy, what should the therapist do?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "CDH protocols target preductal SpO2 of about 80-95% and allow PaCO2 of 45-60 mmHg with acceptable pH. Postductal saturations may run lower due to ductal shunting and are not the primary target.",
+    "options": [
+      "Preductal SpO2 80-95% with PaCO2 45-60 mmHg as long as pH is acceptable",
+      "Preductal SpO2 100% with PaCO2 20-25 mmHg",
+      "Postductal SpO2 70% is the primary target",
+      "SpO2 targets do not apply in CDH"
+    ],
+    "text": "What preductal SpO2 and PaCO2 targets define acceptable gentle ventilation in a newborn with CDH and pulmonary hypertension?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "In CDH the contralateral lung carries most gas exchange, so its pneumothorax is life-threatening. It is a barotrauma complication, which is why pressures and volumes are strictly limited.",
+    "options": [
+      "It is benign and self-resolving in CDH",
+      "The contralateral lung is the main functional lung; excessive pressures/volumes can cause air leak, collapsing the better lung",
+      "Pneumothorax only occurs on the hernia side",
+      "It results from too little PEEP in all cases"
+    ],
+    "text": "A CDH infant suddenly desaturates with absent breath sounds on the right (contralateral) side and hypotension. Chest X-ray confirms a right pneumothorax. Why is this complication especially dangerous and how did ventilation contribute?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "CDH repair is not a true emergency; outcomes are better when surgery is delayed until pulmonary hypertension and cardiorespiratory status stabilize. Operating on an unstable infant worsens outcomes.",
+    "options": [
+      "Emergency repair in the first hour regardless of physiology",
+      "Repair only after the infant is on room air",
+      "Delayed repair after physiologic stabilization of pulmonary hypertension and gas exchange, not immediate emergency surgery",
+      "Repair is never indicated"
+    ],
+    "text": "A newborn with CDH is stabilized on a ventilator with preductal SpO2 88% on FiO2 0.70. The surgical team is consulted. Current best practice for timing of repair is:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Mortality in CDH is driven by pulmonary hypoplasia and persistent pulmonary hypertension, not the anatomic defect. The underdeveloped vascular bed cannot accommodate normal pulmonary blood flow.",
+    "options": [
+      "The size of the diaphragmatic defect itself",
+      "Bowel obstruction",
+      "Renal failure from abdominal pressure",
+      "Pulmonary hypoplasia with pulmonary hypertension and a reduced pulmonary vascular bed"
+    ],
+    "text": "What is the primary cause of death and refractory hypoxemia in severe CDH?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "CDH infants who cannot maintain preductal SpO2 around 80% or who have refractory respiratory acidosis despite HFOV and iNO are ECMO candidates. Notably, iNO has not shown a survival benefit in CDH as it does in other PPHN causes.",
+    "options": [
+      "Failure to reach preductal SpO2 above 80% or persistent severe hypercapnia/acidosis despite HFOV and iNO warrants ECMO evaluation",
+      "ECMO is contraindicated in all CDH infants",
+      "Increase HFOV MAP indefinitely until SpO2 is 100%",
+      "iNO is proven to improve survival in CDH and replaces ECMO"
+    ],
+    "text": "A CDH infant on HFOV has MAP 15 cmH2O, amplitude 32, frequency 10 Hz, FiO2 0.90, preductal SpO2 83%, PaCO2 61, pH 7.24. Oxygenation is marginal but pressures are already high. Which additional therapy/ECMO consideration is correct?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "In CDH, LV hypoplasia and dysfunction plus a severely hypoplastic vascular bed blunt iNO response; increasing pulmonary blood flow into a failing left heart can raise left atrial pressure and worsen edema. Echo assessment of LV function guides therapy.",
+    "options": [
+      "It cannot be delivered through a ventilator in CDH",
+      "Left ventricular hypoplasia/dysfunction and severe pulmonary hypoplasia can limit response, and raising pulmonary blood flow against a dysfunctional left heart can worsen pulmonary edema",
+      "Nitric oxide is inactivated by bowel gas",
+      "CDH infants never have pulmonary hypertension"
+    ],
+    "text": "Why is inhaled nitric oxide less effective in CDH than in idiopathic PPHN?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Volume-targeted ventilation in neonates typically targets 4-6 mL/kg. For 1.4 kg that is 5.6-8.4 mL; adult-style volumes would cause severe volutrauma.",
+    "options": [
+      "14-20 mL (10-14 mL/kg)",
+      "1.4-2.8 mL (1-2 mL/kg)",
+      "5.6-8.4 mL (4-6 mL/kg)",
+      "28 mL (20 mL/kg)"
+    ],
+    "text": "A 1.4 kg preterm infant is on volume-targeted ventilation. The set tidal volume should be approximately:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "This is acute respiratory acidosis with adequate oxygenation. PaCO2 falls by increasing alveolar minute ventilation, primarily rate in neonates (or tidal volume), not by changing FiO2 or lowering PEEP.",
+    "options": [
+      "Decrease the rate to 30",
+      "Increase FiO2 to 0.60",
+      "Decrease PEEP to 3",
+      "Increase the ventilator rate (and/or tidal volume) to raise minute ventilation"
+    ],
+    "text": "A neonate on conventional ventilation (PIP 20/PEEP 6, rate 40, Ti 0.35, FiO2 0.40) has ABG: pH 7.21, PaCO2 69, PaO2 61, HCO3 27. The most effective first change to lower PaCO2 is:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "On HFOV, oxygenation is controlled mainly by MAP and FiO2; raising MAP recruits alveoli and increases lung volume. Amplitude and frequency primarily affect CO2 removal.",
+    "options": [
+      "Increase mean airway pressure to recruit lung volume",
+      "Increase amplitude",
+      "Decrease mean airway pressure",
+      "Decrease frequency to 5 Hz"
+    ],
+    "text": "On HFOV, a neonate has PaO2 48 mmHg on FiO2 0.85 with a partially collapsed lung on X-ray (7 ribs expanded). Amplitude and frequency are appropriate. The best change to improve oxygenation is:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "CO2 removal on HFOV depends mainly on amplitude and frequency; increasing amplitude raises the tiny tidal volumes and improves ventilation. Chest wiggle should extend to about the mid-thigh when amplitude is adequate.",
+    "options": [
+      "Increase MAP by 3 cmH2O",
+      "Increase amplitude (delta P) to increase tidal volume and chest wiggle",
+      "Increase FiO2",
+      "Lower the frequency to 6 Hz as the first move in a neonate"
+    ],
+    "text": "On HFOV (MAP 13, frequency 12 Hz, amplitude/delta P 28), an infant has pH 7.19 and PaCO2 74 with good chest wiggle absent below the umbilicus. The first adjustment to improve ventilation is:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "In HFOV, tidal volume falls as frequency rises because there is less time per oscillation. Ventilation is proportional to frequency x VT squared, so raising frequency in neonates can reduce CO2 clearance.",
+    "options": [
+      "Higher frequency increases tidal volume in HFOV",
+      "Frequency has no relationship to ventilation",
+      "At higher frequencies, delivered tidal volume falls, so CO2 clearance can decrease despite more oscillations",
+      "The rise is due to increased FiO2"
+    ],
+    "text": "A therapist increases HFOV frequency from 10 Hz to 15 Hz in a neonate and PaCO2 paradoxically rises from 55 to 66 mmHg. Why?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "HFOV tidal volumes are too small to judge by auscultation; clinicians titrate amplitude to chest wiggle down to about the mid-thigh. Wiggle only at the neck suggests inadequate amplitude or an obstructed/leaking tube.",
+    "options": [
+      "By the SpO2 value alone",
+      "By measuring exhaled tidal volume of 8-10 mL/kg",
+      "By auscultating loud breath sounds",
+      "By visible chest wiggle extending to approximately the mid-thigh"
+    ],
+    "text": "How is adequate amplitude on HFOV assessed at the bedside in a neonate?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "HFJV delivers short jet pulses with passive exhalation, often paired with conventional PEEP. Ventilation improves with jet PIP/rate adjustments, but inadequate expiratory time causes air trapping, so rate increases must be balanced.",
+    "options": [
+      "CO2 removal improves by increasing jet rate/PIP and ensuring adequate expiratory time; check for air trapping because HFJV relies on passive exhalation",
+      "HFJV exhalation is active like HFOV",
+      "PEEP is not used with HFJV",
+      "Lowering jet PIP increases tidal volume"
+    ],
+    "text": "A 900 g infant on HFJV has worsening hypercapnia, PaCO2 71, pH 7.20. HFJV settings: rate 420/min, PIP 24, PEEP 8 via conventional ventilator. Which adjustment principle is correct for HFJV?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "NAVA is driven by the diaphragmatic electrical activity (Edi) signal from a specially positioned feeding catheter. A malpositioned catheter gives a poor signal and unreliable triggering; position must be verified, and backup ventilation must remain set for apnea.",
+    "options": [
+      "NAVA level is too high; simply turn it up further",
+      "The Edi catheter is malpositioned; verify/reposition it at the level of the diaphragm using the ECG/Edi positioning screen",
+      "NAVA does not require a catheter signal",
+      "Switch off the backup ventilation"
+    ],
+    "text": "An infant on NAVA has a weak, fluctuating Edi signal and frequent apneic alarms with desaturation. The Edi catheter position was never verified. The most likely problem and fix is:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "The NAVA level is a gain factor: pressure = NAVA level x (Edi - baseline). Raising the level delivers more pressure for the same neural drive; the infant still controls rate, timing, and depth.",
+    "options": [
+      "It increases the set respiratory rate",
+      "It sets a fixed tidal volume",
+      "It increases the pressure delivered for a given Edi signal, increasing ventilatory assist per breath",
+      "It decreases the infant's own respiratory drive to zero"
+    ],
+    "text": "In NAVA, what does increasing the NAVA level (cmH2O/microvolt) do?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Swallowed pressurized gas causes benign CPAP belly, managed with an open, vented orogastric tube and correct interface fit. Distension must still be assessed to exclude NEC, but venting and troubleshooting are the immediate steps.",
+    "options": [
+      "Increase CPAP to 10 cmH2O and continue full feeds",
+      "Remove the gastric tube to reduce stimulation",
+      "This is necrotizing enterocolitis until proven otherwise; stop CPAP permanently",
+      "Recognize CPAP belly from aerophagia; place/confirm an orogastric tube vented to air, reassess prong fit and position, and evaluate CPAP adequacy"
+    ],
+    "text": "A preterm infant on nasal CPAP 6 cmH2O has increasing abdominal distension, feeding intolerance, and worsening work of breathing. X-ray shows dilated bowel loops without pneumatosis. The appropriate interventions are:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "SiPAP and CPAP depend on a sealed interface; an undersized prong and open mouth create leak and loss of distending pressure. Correct sizing and sealing restore the intended upper and lower pressures.",
+    "options": [
+      "Fit correctly sized prongs/a well-sealed interface (and consider a chin strap or pacifier) to maintain the set pressures",
+      "Increase the sigh rate to 60/min",
+      "Lower the lower pressure to 2 cmH2O",
+      "Remove the interface during desaturations"
+    ],
+    "text": "An infant on nasal SiPAP has frequent desaturations. The upper pressure is 9 cmH2O, lower pressure 5 cmH2O, rate 30 sighs/min. Inspection shows the prongs are undersized with a large leak and the infant is mouth-breathing with the mouth open. The best troubleshooting step is:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Rising PaCO2 with acidemia, high FiO2 requirement, and increased work of breathing on CPAP define CPAP failure. Delaying intubation in this picture worsens outcomes.",
+    "options": [
+      "Successful CPAP; continue unchanged",
+      "CPAP failure; escalate to intubation and mechanical ventilation (after considering surfactant/NIV escalation per protocol)",
+      "A need to lower CPAP to 4 cmH2O",
+      "Pure metabolic acidosis requiring bicarbonate only"
+    ],
+    "text": "A neonate on nasal CPAP 7 cmH2O, FiO2 0.65 has ABG: pH 7.22, PaCO2 68, PaO2 52, with increased work of breathing and recurrent apnea. This represents:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Permissive hypercapnia trades modestly elevated PaCO2 (about 45-60) for lower volumes and pressures, reducing volutrauma, as long as pH remains acceptable, generally above 7.20-7.25. Severe acidemia is not accepted.",
+    "options": [
+      "Allow PaCO2 80-90 to minimize pressures at any pH",
+      "Hypercapnia itself heals the lung",
+      "Accept PaCO2 roughly 45-60 mmHg provided pH stays above about 7.20-7.25, to reduce ventilator-induced lung injury",
+      "Permissive hypercapnia requires paralysis"
+    ],
+    "text": "A ventilated preterm infant has ABG: pH 7.29, PaCO2 58, PaO2 64 on FiO2 0.30, and is clinically stable with good perfusion. The team elects permissive hypercapnia. What is the rationale and acceptable boundary?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "MAP approx = [(PIP - PEEP) x (Ti / total cycle time)] + PEEP = [18 x (0.40/1.5)] + 6 = 4.8 + 6 = 10.8 cmH2O. Longer Ti and higher rate or PIP raise MAP and thus oxygenation.",
+    "options": [
+      "18 cmH2O",
+      "24 cmH2O",
+      "6 cmH2O",
+      "10.8 cmH2O"
+    ],
+    "text": "Calculate the approximate MAP for a conventional ventilator: PIP 24, PEEP 6, rate 40, inspiratory time 0.40 s (total cycle time 1.5 s). MAP is approximately:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Volume-targeted modes adjust PIP breath by breath, within a set maximum, to deliver the target tidal volume as compliance changes. This also lets pressure auto-wean as compliance improves after surfactant.",
+    "options": [
+      "Increase PIP within the set limit to restore the target tidal volume",
+      "Decrease PIP further",
+      "Turn off and alarm only",
+      "Increase FiO2 instead of pressure"
+    ],
+    "text": "A neonate on pressure-limited ventilation (PIP 22/PEEP 6) has falling tidal volumes from 5 to 3 mL/kg and rising PaCO2 after secretions are suctioned and the tube is confirmed patent, with worsening RDS compliance. In volume-targeted (volume guarantee) mode, what would the ventilator automatically do?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Surfactant abruptly improves compliance. With fixed pressure, tidal volume surges, risking volutrauma and air leak, so PIP must be weaned promptly; volume-targeted modes do this automatically.",
+    "options": [
+      "No change in tidal volume",
+      "A dangerous rise in tidal volume and volutrauma risk if PIP is not weaned",
+      "Immediate hypoxemia in all cases",
+      "A fall in PaCO2 to zero"
+    ],
+    "text": "Thirty minutes after surfactant, a volume-targeted infant's required PIP falls from 24 to 16 cmH2O for the same 5 mL/kg, and on a pressure-limited ventilator the same change would instead cause:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "With normal PaCO2, the problem is oxygenation from atelectasis and shunt. Raising PEEP and mean airway pressure recruits lung and improves oxygenation; raising rate would only lower PaCO2 unnecessarily.",
+    "options": [
+      "Increase rate to 70",
+      "Increase PIP only, leaving PEEP at 5",
+      "Increase PEEP/MAP to recruit alveoli and improve V/Q matching",
+      "Decrease FiO2 to stimulate breathing"
+    ],
+    "text": "A neonate on conventional ventilation has ABG: pH 7.38, PaCO2 41, PaO2 44 on FiO2 0.70, PIP 20/PEEP 5, with a flat, under-recruited chest X-ray. Ventilation is adequate but oxygenation is poor. The best change is:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Loss of wiggle with acute hypercapnia and desaturation on HFOV signals obstruction, tube displacement, or derecruitment/pneumothorax. Immediate assessment, possible hand ventilation, suctioning or tube replacement, and re-recruitment are required.",
+    "options": [
+      "This is normal HFOV behavior; no action",
+      "Increase FiO2 and wait 2 hours",
+      "The infant needs immediate extubation",
+      "Airway obstruction or displacement (e.g., mucus plug/kinked tube) or loss of lung volume; hand-ventilate if needed, suction/replace the tube, and re-recruit"
+    ],
+    "text": "An infant on HFOV has a sudden drop in chest wiggle, rising PaCO2 from 52 to 78, and falling SpO2. The ETT is in place and suction yields little. The oscillator piston is off-center. What should be suspected and done?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "The first gas shows primary respiratory acidosis with adequate PaO2, so minute ventilation (rate or tidal volume) must increase. The low-PaO2 gas with normal PaCO2 instead needs PEEP/MAP or FiO2.",
+    "options": [
+      "pH 7.20, PaCO2 72, PaO2 68, HCO3 27",
+      "pH 7.40, PaCO2 40, PaO2 45, HCO3 24",
+      "pH 7.35, PaCO2 44, PaO2 90, HCO3 24",
+      "pH 7.50, PaCO2 30, PaO2 65, HCO3 23"
+    ],
+    "text": "Which set of blood gas values in a ventilated neonate requires increasing minute ventilation rather than oxygenation support?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Minute ventilation = 14 mL x 45 = 630 mL/min. Per kilogram, 14 mL / 2.8 kg = 5 mL/kg, within the usual 4-6 mL/kg neonatal target.",
+    "options": [
+      "630 mL/min total; VT 14 mL/kg",
+      "630 mL/min total; VT 5 mL/kg, which is within the neonatal target range",
+      "280 mL/min total; VT 5 mL/kg",
+      "6,300 mL/min total; VT 5 mL/kg"
+    ],
+    "text": "A 2.8 kg term infant on conventional ventilation receives VT 14 mL at rate 45. Minute ventilation and per-kg tidal volume are:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Extubation to nasal CPAP or NIPPV maintains FRC and significantly reduces extubation failure in preterm infants compared with unsupported oxygen. The gas and settings shown are acceptable for a trial of extubation.",
+    "options": [
+      "Room air with no support regardless of gestational age",
+      "High-flow nasal cannula at 1 L/min only",
+      "Extubate to nasal CPAP (or NIPPV) to maintain functional residual capacity",
+      "Keep intubated for another week solely because PaCO2 is above 40"
+    ],
+    "text": "An extubation-ready preterm infant on minimal settings (rate 20, PIP 16/PEEP 6, FiO2 0.25) has pH 7.36, PaCO2 47, PaO2 68, minimal work of breathing, and tolerates handling. The best post-extubation plan to reduce reintubation is:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Nasal injury is a common CPAP/SiPAP complication from pressure and friction. Alternating interfaces, correct sizing, barrier dressings, and proper (not excessive) securing reduce injury while maintaining support.",
+    "options": [
+      "Tighten the prongs further to stop the leak",
+      "Ignore it; skin breakdown is expected and harmless",
+      "Stop all respiratory support",
+      "Alternate interface (prongs/mask), refit sizing, use a protective barrier dressing, and reassess position and securing tension"
+    ],
+    "text": "A neonate on SiPAP develops nasal septal erosion and blanching at the prong site after 2 days. What is the correct management?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "INSURE = INtubate, SURfactant, Extubate to CPAP. It delivers surfactant where needed while minimizing duration of invasive ventilation and its associated lung injury.",
+    "options": [
+      "Intubate, give surfactant, and extubate promptly back to CPAP to limit invasive ventilation",
+      "Intubate and remain on high pressures for 72 hours",
+      "Give surfactant through the CPAP prongs without intubation equipment",
+      "Surfactant is contraindicated in preterm RDS"
+    ],
+    "text": "A preterm infant with RDS on FiO2 0.45 and CPAP 6 meets criteria for surfactant by the INSURE approach. What does INSURE involve and why?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "HFJV exhalation is passive, so very high rates or long inspiratory times trap gas and impair CO2 removal. Recognizing hyperinflation and allowing more expiratory time corrects it.",
+    "options": [
+      "Insufficient jet PIP in all cases",
+      "Air trapping from inadequate expiratory time at the high jet rate; reduce jet rate and/or adjust settings to allow exhalation",
+      "Too much PEEP is impossible with HFJV",
+      "A normal HFJV chest appearance"
+    ],
+    "text": "On HFJV combined with a conventional ventilator providing PEEP and occasional sigh breaths, an infant develops rising PaCO2 and a barrel chest with hyperinflation on X-ray. The most likely cause is:",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "The low pH with elevated PaCO2 and near-normal bicarbonate indicates acute respiratory acidosis from hypoventilation. Increasing ventilatory support improves CO2 clearance; bicarbonate does not correct a primary respiratory problem.",
+    "options": [
+      "Acute respiratory acidosis; increase ventilatory support to lower PaCO2",
+      "Metabolic acidosis; give sodium bicarbonate bolus",
+      "Compensated metabolic alkalosis; decrease CPAP pressure",
+      "Normal neonatal gas; no change needed"
+    ],
+    "text": "A 28-week preterm infant on CPAP has an arterial blood gas: pH 7.28, PaCO2 58 mmHg, PaO2 62 mmHg, HCO3 27 mEq/L, base excess -1. The infant is breathing spontaneously with mild retractions. What is the most accurate interpretation and next step?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Capillary PO2 correlates poorly with PaO2 and tends to underestimate it, while capillary pH and PCO2 correlate reasonably well. Oxygen titration in neonates relies on pulse oximetry and, when needed, arterial sampling.",
+    "options": [
+      "Capillary PO2 always overestimates arterial PaO2 by 20 mmHg",
+      "Capillary samples are venous blood and contain no oxygen information",
+      "Capillary PO2 underestimates and correlates poorly with arterial PaO2, especially with poor perfusion",
+      "Pulse oximetry is inaccurate in the first 24 hours of life"
+    ],
+    "text": "A term newborn 2 hours old has a capillary gas: pH 7.32, PCO2 48 mmHg, PO2 38 mmHg, HCO3 24 mEq/L. The pulse oximeter reads 94%. Why should the capillary PO2 not be used to titrate oxygen?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Sustained hyperoxia in preterm infants increases risk of retinopathy of prematurity and oxidative injury. Oxygen should be weaned to keep SpO2 in the 90-95% target range.",
+    "options": [
+      "Leave FiO2 unchanged because saturations above 95% prevent apnea",
+      "Increase FiO2 to maintain SpO2 100% for optimal growth",
+      "Wean FiO2 gradually until SpO2 returns to the 90-95% target range",
+      "Switch to a pulse oximeter alarm range of 95-100%"
+    ],
+    "text": "A 26-week infant on supplemental oxygen has SpO2 persistently 97-99% on FiO2 0.35. The NICU targets 90-95% for preterm infants. What is the best action?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "A preductal (right hand) saturation higher than postductal (foot) saturation indicates right-to-left ductal shunting, classic for persistent pulmonary hypertension. The difference reflects deoxygenated pulmonary artery blood entering the descending aorta.",
+    "options": [
+      "Transposition of the great arteries with intact septum",
+      "Methemoglobinemia from oxidant exposure",
+      "Coarctation of the aorta without a ductus",
+      "Right-to-left shunting through a patent ductus arteriosus"
+    ],
+    "text": "A newborn with persistent pulmonary hypertension has right-hand SpO2 96% and foot SpO2 82%. What does this differential cyanosis most likely indicate?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Normal PaCO2 with low bicarbonate, negative base excess, and high lactate indicates primary metabolic lactic acidosis from poor perfusion. Management targets the cause — perfusion and adequate ventilation — not isolated bicarbonate administration.",
+    "options": [
+      "Normal transitional gas for a preterm infant; observe only",
+      "Primary respiratory acidosis; increase respiratory rate immediately",
+      "Metabolic alkalosis from gastric losses; give acetazolamide",
+      "Primary metabolic (lactic) acidosis; support perfusion and ventilation rather than treating the number with bicarbonate alone"
+    ],
+    "text": "A ventilated 30-week infant has ABG: pH 7.18, PaCO2 42 mmHg, PaO2 55 mmHg, HCO3 15 mEq/L, base excess -12, lactate elevated, blood pressure low after a difficult delivery. What is the primary disorder and priority intervention?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "At 5 minutes the target preductal SpO2 is 80-85%, and a rising saturation with heart rate above 100/min indicates effective ventilation. Titrate oxygen to the minute-specific targets rather than defaulting to 100%.",
+    "options": [
+      "Increase to 100% oxygen immediately because SpO2 is below 85%",
+      "Decrease monitoring because heart rate is acceptable",
+      "Continue room air and monitor, as saturation is approaching the target range with a good heart rate",
+      "Start free-flow 100% oxygen by mask held tightly over the face"
+    ],
+    "text": "During resuscitation of a term newborn, the team is using a self-inflating bag with room air. At 5 minutes the preductal SpO2 is 78% and heart rate is 110/min with good chest rise. The NRP target for 5 minutes is 80-85%. What should be done about oxygen?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Permissive hypercapnia accepts moderately elevated PaCO2 when pH remains acceptable (generally >7.25), reducing volutrauma in extremely preterm lungs. The elevated bicarbonate shows renal compensation for chronic respiratory acidosis.",
+    "options": [
+      "Preterm infants normally have PaCO2 of 80-90 mmHg",
+      "A pH above 7.25 with chronic CO2 retention and renal compensation can be tolerated to reduce ventilator-induced lung injury",
+      "High PaCO2 improves oxygen unloading and prevents ROP",
+      "Bicarbonate of 30 indicates the acidosis is purely metabolic"
+    ],
+    "text": "A 24-week infant on mechanical ventilation has ABG: pH 7.31, PaCO2 62 mmHg, PaO2 58 mmHg, HCO3 30 mEq/L. The team practices permissive hypercapnia. Why might this gas be accepted without increasing ventilation?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "On the flat upper portion of the oxyhemoglobin dissociation curve, SpO2 remains 100% across a wide range of high PaO2 values. Arterial blood gas measurement is needed to detect hyperoxemia when precise PaO2 control matters.",
+    "options": [
+      "Oximeters read falsely low when PaO2 exceeds 100 mmHg",
+      "Oximeters cannot distinguish oxyhemoglobin from carboxyhemoglobin",
+      "Fetal hemoglobin shifts the curve so SpO2 underestimates PaO2",
+      "Once hemoglobin is fully saturated, SpO2 stays at 100% while PaO2 can rise far above the safe range"
+    ],
+    "text": "A newborn receiving oxygen by nasal cannula has an arterial PaO2 of 210 mmHg while SpO2 reads 100%. Why is pulse oximetry alone insufficient to detect this hyperoxemia?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "A normal pH with elevated PaCO2 and compensatory elevated bicarbonate indicates compensated respiratory acidosis, common and acceptable in stable preterm infants with evolving bronchopulmonary dysplasia. Clinical status, not the PaCO2 alone, drives escalation.",
+    "options": [
+      "Laboratory error because PaCO2 and HCO3 cannot both be elevated",
+      "Acute respiratory failure requiring immediate intubation",
+      "Metabolic alkalosis requiring chloride replacement",
+      "Compensated respiratory acidosis, acceptable in a stable preterm infant with chronic lung disease"
+    ],
+    "text": "A 29-week infant weaning on CPAP has ABG: pH 7.38, PaCO2 50 mmHg, PaO2 60 mmHg, HCO3 29 mEq/L, and is clinically comfortable with good growth. How should this gas be interpreted?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Paradoxical cyanosis that relieves with crying (mouth breathing) plus inability to pass a catheter through the nares is classic for bilateral choanal atresia. Newborns are obligate nasal breathers, so an oral airway restores ventilation until surgical repair.",
+    "options": [
+      "Laryngomalacia",
+      "Bilateral choanal atresia",
+      "Tracheoesophageal fistula",
+      "Pierre Robin sequence"
+    ],
+    "text": "A newborn is cyanotic at rest but pinks up and breathes comfortably when crying. A 5 French catheter cannot be passed through either naris. What is the most likely diagnosis?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Because neonates are obligate nasal breathers, an oral airway or oral tube bypasses complete posterior nasal obstruction and restores airflow. Definitive treatment is surgical correction of the atretic plate.",
+    "options": [
+      "They stent open the posterior choanae directly",
+      "They dilate the nasal passages for later catheter passage",
+      "They bypass the nasal obstruction by providing an oral breathing route in an obligate nasal breather",
+      "They prevent aspiration of pooled nasal secretions into the trachea"
+    ],
+    "text": "A newborn with bilateral choanal atresia is desaturating in the delivery room. After placing an oral airway and a large-bore oral feeding tube, saturations improve. What is the rationale for these measures?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Pierre Robin sequence consists of micrognathia, glossoptosis, and usually a U-shaped cleft palate; the small jaw lets the tongue fall posteriorly and obstruct the airway. Prone positioning, a nasopharyngeal airway, or surgical intervention relieves the obstruction.",
+    "options": [
+      "Macroglossia, microstomia, and cleft palate",
+      "Choanal stenosis, deviated septum, and turbinate hypertrophy",
+      "Laryngeal web, subglottic stenosis, and tracheomalacia",
+      "Micrognathia, glossoptosis, and cleft palate causing the tongue to fall back and obstruct the airway"
+    ],
+    "text": "An infant with Pierre Robin sequence has severe upper airway obstruction in the supine position that improves when placed prone. What anatomical triad explains the obstruction?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Inability to pass a tube, drooling, and choking with feeds indicate esophageal atresia, while air in the stomach and bowel proves a distal fistula connecting trachea to the distal esophagus — the common type C configuration. A gasless abdomen would suggest pure atresia without fistula.",
+    "options": [
+      "Esophageal atresia with a distal tracheoesophageal fistula (type C)",
+      "Pure esophageal atresia with no fistula (type A)",
+      "Isolated H-type tracheoesophageal fistula",
+      "Duodenal atresia with double bubble sign"
+    ],
+    "text": "A newborn drools excessively, chokes and coughs with the first feed, and a nasogastric tube coils in the upper esophagus on X-ray. The abdomen is distended with air. What is the most likely anomaly?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Positive-pressure ventilation preferentially fills the stomach via the distal fistula, splinting the diaphragm and worsening ventilation. Management includes avoiding bag-mask ventilation when possible, continuous upper-pouch suction with a Replogle tube, head-up positioning, and urgent surgical fistula ligation.",
+    "options": [
+      "Mask ventilation is inflating the stomach through the fistula, splinting the diaphragm; minimize positive pressure, place a Replogle tube to suction in the upper pouch, and expedite fistula control",
+      "The infant has a tension pneumothorax; perform immediate needle decompression",
+      "The endotracheal tube is in the right mainstem bronchus; withdraw it 2 cm",
+      "Gastric distension is normal; increase bag-mask pressures to overcome it"
+    ],
+    "text": "A newborn with known esophageal atresia and distal TEF is deteriorating on bag-mask ventilation before surgery, with a markedly distended abdomen and worsening oxygenation. What is happening and what is the best immediate response?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "An H-type fistula connects trachea and esophagus without atresia, so tubes pass normally and presentation is delayed with aspiration, choking on feeds, and recurrent pneumonia. Diagnosis is by contrast study or bronchoscopy.",
+    "options": [
+      "Type C esophageal atresia with fistula",
+      "Bilateral choanal atresia",
+      "H-type tracheoesophageal fistula without esophageal atresia",
+      "Congenital diaphragmatic hernia"
+    ],
+    "text": "An infant presents at 3 weeks with recurrent choking, coughing with feeds, and repeated pneumonias, but a feeding tube passes easily into the stomach. What anomaly best fits this presentation?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Laryngomalacia is the most common cause of neonatal stridor, with supraglottic collapse on inspiration that worsens supine and improves prone. Most cases resolve by 12-18 months; severe cases with failure to thrive or obstruction may need supraglottoplasty.",
+    "options": [
+      "Subglottic stenosis requiring tracheostomy",
+      "Laryngomalacia, usually self-limited and managed supportively unless severe",
+      "Vocal cord paralysis requiring immediate surgery",
+      "Laryngeal cleft requiring nil-by-mouth and repair"
+    ],
+    "text": "A 6-week-old term infant has inspiratory stridor that worsens when supine and during feeding and improves when prone. Flexible endoscopy shows an omega-shaped epiglottis and prolapsing arytenoids. What is the diagnosis and usual course?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "When positioning and a nasopharyngeal airway fail in Pierre Robin sequence, securing the airway with intubation and pursuing surgical correction (tongue-lip adhesion or mandibular distraction osteogenesis) is indicated. Cleft repair does not address the glossoptosis causing obstruction.",
+    "options": [
+      "Definitive airway support such as intubation while planning surgical options like tongue-lip adhesion or mandibular distraction",
+      "High-flow nasal cannula at maximum settings and continued observation",
+      "Oral airway alone, since nasopharyngeal airways are contraindicated",
+      "Immediate cleft palate repair to relieve the obstruction"
+    ],
+    "text": "A newborn with Pierre Robin sequence continues to obstruct despite prone positioning and a nasopharyngeal airway, with rising PaCO2. What is the most appropriate next escalation?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Replogle tube suction prevents pooled secretions in the blind upper pouch from being aspirated, and head elevation plus avoiding positive pressure limits reflux and gastric distension through the fistula. These measures stabilize the infant for surgical repair.",
+    "options": [
+      "Feed small amounts to test the esophagus before departure",
+      "Continuous low suction of the upper esophageal pouch with a Replogle tube, head elevated, and no bag-mask ventilation unless essential",
+      "Place a gastrostomy tube and vent it continuously",
+      "Intubate and ventilate with high pressures to stent the fistula closed"
+    ],
+    "text": "A newborn with suspected TEF is being prepared for transport. Which measure best reduces aspiration and gastric distension en route?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Early-onset pneumonia/sepsis, often from group B Streptococcus or E. coli after prolonged rupture of membranes, requires immediate empiric ampicillin plus gentamicin alongside respiratory support. Waiting for culture results delays life-saving therapy.",
+    "options": [
+      "Observe for 24 hours because infiltrates suggest transient tachypnea",
+      "Give surfactant only, since infection is unlikely this early",
+      "Start inhaled bronchodilators and delay antibiotics until cultures return",
+      "Start empiric ampicillin and gentamicin promptly while providing respiratory support for early-onset sepsis/pneumonia"
+    ],
+    "text": "A term newborn develops respiratory distress, fever, and poor feeding at 18 hours of life. Chest X-ray shows diffuse infiltrates, blood culture is pending, and the mother had prolonged rupture of membranes with no intrapartum antibiotics. What is the most appropriate respiratory and antimicrobial approach?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Sepsis and pneumonia commonly trigger persistent pulmonary hypertension with right-to-left shunting refractory to oxygen alone. Inhaled nitric oxide selectively vasodilates the pulmonary circulation and can improve oxygenation while perfusion is supported.",
+    "options": [
+      "Inhaled nitric oxide for sepsis-associated persistent pulmonary hypertension",
+      "High-dose furosemide to clear lung infiltrates",
+      "Chest physiotherapy every hour",
+      "Switching to room air to avoid oxygen toxicity"
+    ],
+    "text": "A ventilated newborn with pneumonia develops worsening hypoxemia despite FiO2 1.0 and adequate mean airway pressure. Blood pressure falls and capillary refill is 4 seconds. In addition to antibiotics and fluids, which therapy directly addresses the likely pulmonary vascular component?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Apnea, temperature instability, and new infiltrates after 72 hours indicate late-onset sepsis with nosocomial pneumonia, often staphylococcal in a hospitalized preterm infant. Cultures followed promptly by broadened empiric antibiotics and respiratory support are required.",
+    "options": [
+      "Patent ductus arteriosus requiring only fluid restriction",
+      "Simple apnea of prematurity requiring only caffeine adjustment",
+      "Late-onset sepsis with hospital-acquired pneumonia, requiring cultures and broadened empiric coverage including anti-staphylococcal therapy",
+      "Gastroesophageal reflux requiring only thickened feeds"
+    ],
+    "text": "A 10-day-old preterm infant on CPAP develops apnea, temperature instability, abdominal distension, and a rising oxygen requirement. Chest film shows a new right lower lobe infiltrate. What syndrome and complication must be strongly considered?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "A loculated effusion with ongoing sepsis physiology and deteriorating ventilation despite appropriate antibiotics suggests empyema requiring drainage. Small, free-flowing effusions that improve with therapy are usually managed medically.",
+    "options": [
+      "Effusion that layers freely on decubitus film",
+      "Loculated effusion with persistent fever and worsening ventilation despite antibiotics",
+      "Small effusion with improving oxygenation on CPAP",
+      "Effusion present only on the first day of illness"
+    ],
+    "text": "A newborn with group B streptococcal pneumonia and septic shock is intubated. Ventilator needs escalate and a chest X-ray shows bilateral infiltrates with a small pleural effusion. Which finding would most suggest parapneumonic empyema needing drainage rather than a simple effusion?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Meconium, blood, and inflammatory proteins inactivate endogenous surfactant, worsening atelectasis and ventilation-perfusion mismatch. Exogenous surfactant can improve oxygenation in severe meconium aspiration and pneumonia, alongside antibiotics and supportive ventilation.",
+    "options": [
+      "Meconium and inflammatory exudate inactivate surfactant, so exogenous surfactant may improve oxygenation in severe cases",
+      "Surfactant is contraindicated whenever any infection is present",
+      "Infection increases surfactant production, so doses should be halved",
+      "Surfactant inactivation causes metabolic alkalosis requiring treatment"
+    ],
+    "text": "A term infant with meconium aspiration and secondary bacterial pneumonia is ventilated with high pressures. The therapist notes that surfactant may be inactivated in this setting. What is the physiologic basis and implication?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Refractory hypoxemia and hypercapnia with poor compliance despite optimized conventional ventilation is an indication to consider high-frequency oscillatory or jet ventilation. It can maintain gas exchange at lower phasic pressures in diffuse parenchymal disease.",
+    "options": [
+      "Decrease mean airway pressure to rest the lungs",
+      "Stop antibiotics because they worsen lung compliance",
+      "Wean FiO2 rapidly to avoid oxygen toxicity despite hypoxemia",
+      "Evaluate for high-frequency ventilation when conventional ventilation fails to achieve gas exchange at safe pressures"
+    ],
+    "text": "A septic newborn on a conventional ventilator has ABG: pH 7.22, PaCO2 68 mmHg, PaO2 48 mmHg on FiO2 0.9, with diffuse infiltrates. Chest rise is poor despite increased rate. What ventilator consideration is most appropriate?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Stridor and a barking cough immediately after extubation with transient response to racemic epinephrine indicate subglottic edema from the endotracheal tube. Management includes nebulized epinephrine, corticosteroids, and readiness to reintubate with a smaller tube if obstruction progresses.",
+    "options": [
+      "Post-extubation subglottic edema causing upper airway obstruction",
+      "New bacterial tracheitis requiring no airway monitoring",
+      "Laryngomalacia unmasked by sepsis recovery",
+      "Choanal atresia missed at birth"
+    ],
+    "text": "A newborn treated for early-onset sepsis is improving on CPAP when she develops sudden increased work of breathing and a barking cough after extubation. Stridor is audible and racemic epinephrine gives temporary relief. What complication is most likely?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "In septic PPHN, supporting systemic pressure above pulmonary pressure reduces right-to-left shunting while therapies such as oxygen, ventilation, and inhaled nitric oxide lower pulmonary vascular resistance. Extreme hyperventilation causes cerebral vasoconstriction and lung injury and is avoided.",
+    "options": [
+      "Restrict all fluids and stop inotropes to lower pulmonary pressure",
+      "Raise systemic vascular resistance and support systemic pressure while lowering pulmonary vascular resistance to reverse the shunt",
+      "Hyperventilate to a PaCO2 of 20 mmHg for rapid pulmonary vasodilation",
+      "Give a large dose of furosemide to offload the right ventricle"
+    ],
+    "text": "During management of a septic preterm infant, the team gives a fluid bolus and starts dopamine. The infant remains hypoxemic with SpO2 84% on FiO2 1.0, and an echocardiogram shows suprasystemic pulmonary pressures with right-to-left ductal shunting. What is the key physiologic priority?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Retinopathy of prematurity follows hyperoxia that halts and obliterates retinal vessel growth, then relative hypoxia triggers disordered neovascularization with ridges and plus disease. Tight oxygen targeting (90-95%) in preterm infants reduces this risk.",
+    "options": [
+      "Bronchopulmonary dysplasia from volutrauma alone",
+      "Necrotizing enterocolitis with retinal involvement",
+      "Retinopathy of prematurity driven by hyperoxia-induced vaso-obliteration followed by abnormal neovascularization",
+      "Cytomegalovirus retinitis from congenital infection"
+    ],
+    "text": "A 25-week infant received FiO2 near 1.0 for the first weeks of life with saturations frequently 98-100%. At 5 weeks, screening shows plus disease and ridge formation. What condition is this and what exposure drove it?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Trials showed targets of 85-89% increased mortality while higher saturations increased ROP; the accepted compromise is 90-95% with enforced alarm limits. Consistent titration, not just a written target, determines actual exposure.",
+    "options": [
+      "Target SpO2 85-89% for all preterm infants",
+      "Target SpO2 100% until 36 weeks postmenstrual age",
+      "Use no upper alarm limit to reduce alarm fatigue",
+      "Target SpO2 90-95% with set alarm limits and staff titration protocols"
+    ],
+    "text": "A NICU is auditing oxygen practice for infants under 29 weeks. Which monitoring strategy best reduces ROP risk while avoiding the mortality signal seen with overly low targets?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Prolonged oxygen exposure generates free radicals that, with inflammation and mechanical ventilation, injure the developing lung and arrest alveolarization, producing bronchopulmonary dysplasia. Antioxidant defenses are immature in preterm infants, heightening susceptibility.",
+    "options": [
+      "Bronchopulmonary dysplasia, in which oxygen toxicity and inflammation arrest alveolar development",
+      "Transient tachypnea of the newborn resolving in days",
+      "Congenital lobar emphysema of one lobe",
+      "Primary ciliary dyskinesia presenting in the newborn period"
+    ],
+    "text": "A preterm infant on prolonged high FiO2 develops coarse interstitial markings, hyperinflation alternating with atelectasis, and CO2 retention at 4 weeks of age. Which oxygen-related chronic lung process is most consistent with this picture?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Antioxidant defenses such as superoxide dismutase, catalase, and glutathione peroxidase mature late in gestation, leaving preterm infants defenseless against hyperoxia-generated free radicals. This underlies both ROP and lung injury from excess oxygen.",
+    "options": [
+      "They have higher levels of superoxide dismutase and catalase",
+      "Their antioxidant enzyme systems are developmentally immature and free radical injury damages lung and retina",
+      "Fetal hemoglobin binds oxygen irreversibly in preterm infants",
+      "They cannot metabolize oxygen until 40 weeks gestation"
+    ],
+    "text": "Why are preterm infants uniquely vulnerable to oxygen toxicity compared with term infants?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Wide saturation fluctuations with hyperoxic overshoot increase oxidative stress and ROP risk; intermittent hypoxia with reoxygenation is particularly injurious. Small frequent titration or automated oxygen control keeps infants in target range more of the time.",
+    "options": [
+      "Set FiO2 to 1.0 to eliminate the desaturation dips",
+      "Accept the pattern because average saturation is acceptable",
+      "Make smaller, more frequent FiO2 adjustments (or use automated control) to keep SpO2 steadily within 90-95% and avoid wide swings",
+      "Remove continuous pulse oximetry to reduce interventions"
+    ],
+    "text": "A 27-week infant's oxygen is titrated by bedside staff. Over one shift the SpO2 log shows long periods at 99-100% on FiO2 0.40 alternating with dips to 82%. Which change most reduces oxygen-related harm?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "ROP onset relates to postmenstrual rather than chronological age, so the first exam is scheduled by gestational age at birth (31 weeks PMA or 4 weeks of life, whichever is later) and continues until vessels reach the ora serrata near term. Missing this window risks undetected treatable disease.",
+    "options": [
+      "Screening stops at 32 weeks because vessels mature early",
+      "The first exam is at 1 week of life for all infants regardless of gestation",
+      "Exams begin at discharge only, since ROP develops after term",
+      "Screening continues until full retinal vascularization near term (about 40 weeks); first exam timing is based on the later of 31 weeks postmenstrual age or 4 weeks chronological age for the smallest infants"
+    ],
+    "text": "At what postmenstrual age is retinal vascularization typically complete enough that ROP screening can stop if no disease developed, and why does timing of the first exam depend on birth gestational age?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "ROP requires incompletely vascularized retina, found in preterm infants; the term retina is fully vascularized and brief resuscitation oxygen does not confer the same risk. Oxygen should still be titrated to targets in all newborns.",
+    "options": [
+      "ROP risk is essentially confined to preterm infants with immature retinal vasculature and prolonged oxygen exposure; a term infant's vascularized retina is not at comparable risk",
+      "Any exposure to 100% oxygen causes ROP in all newborns",
+      "ROP occurs only if oxygen is given by nasal cannula",
+      "Term infants need retinal screening after any oxygen use"
+    ],
+    "text": "A term newborn requires 100% oxygen for a brief resuscitation and then room air. Parents ask whether this brief exposure causes ROP. What is the most accurate counseling?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Oxygen toxicity is a cumulative injury evolving over days to weeks, whereas sudden deterioration follows the DOPE pattern — displacement, obstruction, pneumothorax, equipment failure. Acute changes demand immediate assessment of airway and chest, not attribution to chronic oxygen injury.",
+    "options": [
+      "Oxygen toxicity causes sudden desaturation within seconds",
+      "Acute deterioration over minutes suggests a mechanical cause such as tube displacement, obstruction, pneumothorax, or equipment failure rather than cumulative oxygen injury",
+      "Oxygen toxicity presents with absent breath sounds on one side",
+      "Both present identically and cannot be distinguished clinically"
+    ],
+    "text": "A ventilated preterm infant on FiO2 0.60 has a sudden rise in oxygen requirement. The therapist considers whether the endotracheal tube is displaced versus oxygen toxicity worsening lung disease over weeks. Which feature best distinguishes an acute event from oxygen toxicity?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Sudden collapse with hypotension, shifted mediastinum, and bright transillumination indicates tension pneumothorax. Immediate needle decompression — typically at the 2nd intercostal space midclavicular line or 4th intercostal space anterior axillary line — followed by a chest tube is life-saving.",
+    "options": [
+      "Pleural effusion; give diuretics and observe",
+      "Congenital diaphragmatic hernia; increase ventilator pressures",
+      "Tension pneumothorax; perform immediate needle decompression followed by chest tube placement",
+      "Pulmonary interstitial emphysema; switch to conventional ventilation only"
+    ],
+    "text": "A term newborn on high-frequency ventilation suddenly desaturates to 60%, becomes bradycardic and hypotensive, with decreased breath sounds and a shifted trachea. Transillumination shows a bright glow on the affected side. What is the diagnosis and immediate treatment?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Neonatal needle aspiration uses the 2nd intercostal space at the midclavicular line (or 4th intercostal space at the anterior axillary line), passing over the superior edge of the rib to avoid the neurovascular bundle, with a syringe and stopcock to evacuate air. It temporizes until a chest drain is placed.",
+    "options": [
+      "Insert a large-bore needle at the 5th intercostal space midaxillary line aimed medially toward the heart",
+      "Insert at the 8th intercostal space posteriorly with the infant prone",
+      "Insert subxiphoid and advance toward the left shoulder",
+      "Insert a butterfly needle or angiocatheter at the 2nd intercostal space, midclavicular line (or 4th space, anterior axillary line), over the top of the rib with suction applied"
+    ],
+    "text": "For needle aspiration of a neonatal pneumothorax, which site and technique are correct?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Pulmonary interstitial emphysema is air dissecting into perivascular tissues, seen as linear and cystic lucencies, compressing adjacent lung and worsening gas exchange. Lowering distending pressures and using high-frequency ventilation at lower mean pressures can allow healing.",
+    "options": [
+      "Pulmonary interstitial emphysema; reduce mean airway pressure and peak pressures and consider high-frequency ventilation",
+      "Simple pneumothorax; no ventilator change is needed",
+      "Pneumomediastinum; increase PEEP to tamponade the leak",
+      "Pneumopericardium; perform pericardiocentesis immediately"
+    ],
+    "text": "A preterm infant on a ventilator develops coarse, bubbly lucencies radiating from the hilum on chest X-ray with worsening CO2 retention but no mediastinal shift. What air leak syndrome is this and what ventilator change helps?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "A small, asymptomatic pneumothorax without tension physiology in a stable infant can be managed expectantly with monitoring, since pleural air resorbs spontaneously. Intervention is reserved for respiratory compromise or enlargement.",
+    "options": [
+      "Immediate chest tube placement on water seal",
+      "Close observation with continuous monitoring, as a small pneumothorax in a stable infant often resorbs spontaneously",
+      "Needle decompression in the delivery room regardless of stability",
+      "Intubation and high-pressure ventilation to re-expand the lung"
+    ],
+    "text": "A newborn in the delivery room has mild respiratory distress. A small pneumothorax is seen on X-ray, the infant is on room air with SpO2 96%, and there is no mediastinal shift. What is the most appropriate management?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Continuous water-seal bubbling signals a persistent air leak, either from the lung injury itself or a system disconnection. The circuit, connections, and tube position should be inspected while confirming the lung injury is healing.",
+    "options": [
+      "Normal function; bubbling should continue indefinitely",
+      "The tube is clotted and should be milked vigorously",
+      "An ongoing air leak from the lung or a loose connection in the system; check connections, tube position, and for a bronchopleural leak",
+      "The suction pressure is too low and should be doubled immediately"
+    ],
+    "text": "After chest tube placement for a neonatal pneumothorax, the water seal chamber bubbles continuously and the infant's oxygen requirement is not improving. What does continuous bubbling most likely indicate and what should be checked?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Lateral decubitus positioning with the PIE-affected side down splints and compresses the overdistended lung, improving ventilation-perfusion matching in the better lung. Selective mainstem intubation of the healthy lung is another rescue option in unilateral disease.",
+    "options": [
+      "It drains secretions from the left main bronchus",
+      "It increases ventilation to the diseased left lung",
+      "It compresses the affected lung, reducing overdistension and diverting ventilation to the healthier right lung",
+      "It shifts the mediastinum to open the right bronchus"
+    ],
+    "text": "A ventilated infant with pulmonary interstitial emphysema localized mainly to the left lung has refractory hypoxemia. Positioning the infant with the affected (left) side down improves saturations. Why?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Air in the mediastinum lifts the thymus (spinnaker sail sign) and can produce Hamman crunch, but isolated pneumomediastinum in a stable infant typically resorbs without intervention. Monitoring for progression to tension physiology is the main requirement.",
+    "options": [
+      "Pneumopericardium requiring pericardiocentesis",
+      "Tension pneumothorax requiring immediate needle decompression",
+      "Esophageal perforation requiring surgery",
+      "Pneumomediastinum, usually managed supportively with observation when the infant is stable"
+    ],
+    "text": "A newborn develops subcutaneous emphysema, a crunching sound synchronous with the heartbeat (Hamman sign), and a chest X-ray showing air outlining the thymus in a 'spinnaker sail' appearance, but remains hemodynamically stable. What is the diagnosis and usual management?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Transillumination is a useful bedside adjunct, but subcutaneous air, edema, and the thin chest wall of extremely preterm infants can produce increased light transmission without a pneumothorax. Findings should be confirmed with chest X-ray when the infant is stable enough.",
+    "options": [
+      "Subcutaneous edema or subcutaneous emphysema and a very preterm thin chest wall can transmit excess light and mimic pneumothorax",
+      "A dark room makes transillumination falsely negative",
+      "Pleural effusion always transilluminates brightly",
+      "Transillumination is never misleading in neonates"
+    ],
+    "text": "Transillumination of a newborn chest is performed to evaluate a suspected pneumothorax. Which condition can produce a false-positive bright transillumination and lead to error?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Cold stress triggers norepinephrine release, raising oxygen and glucose consumption, causing metabolic acidosis and pulmonary vasoconstriction that worsen respiratory failure. Maintaining a neutral thermal environment (36.5-37.5°C) is a core transport priority.",
+    "options": [
+      "Cold stress increases oxygen consumption and glucose use and can worsen hypoxemia, acidosis, and pulmonary hypertension",
+      "Hypothermia protects the lung from oxygen toxicity during transport",
+      "Mild hypothermia is therapeutic for all transported newborns",
+      "Temperature does not affect respiratory status in preterm infants"
+    ],
+    "text": "A 1,100 g preterm infant is being prepared for interfacility transport on a ventilator. The transport incubator is set, but the infant's temperature is 36.0°C before departure. Why must hypothermia be corrected and prevented during transport?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Polyethylene wrap cuts evaporative loss, a pre-warmed incubator limits convective and radiant loss, and a hat covers the large neonatal head surface; a skin temperature probe allows servo-control to maintain normothermia. Temperature must be monitored continuously during transport.",
+    "options": [
+      "Wrap prevents radiation; hat prevents conduction",
+      "Wrap and incubator reduce evaporative and convective losses, hat reduces radiant/convective loss from the head, and a skin probe enables servo-controlled heating",
+      "All measures address only conduction loss to the mattress",
+      "A chemical warming mattress replaces the need for monitoring temperature"
+    ],
+    "text": "During transport of a ventilated newborn, the team uses a polyethylene wrap and a pre-warmed incubator, and places a hat on the infant. Which heat-loss mechanism is each measure mainly addressing, and what additional device helps servo-control temperature?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Abrupt interruption of inhaled nitric oxide or ventilation can precipitate rebound pulmonary vasoconstriction and profound hypoxemia in PPHN. Transport teams secure the circuit, verify backup ventilation and gas supply, and minimize disconnections.",
+    "options": [
+      "Nitric oxide should be stopped during all transports",
+      "Brief interruptions in ventilation and nitric oxide delivery can cause rebound pulmonary hypertension and severe desaturation, so circuit security and backup equipment are critical",
+      "Desaturation during transport is always due to altitude alone",
+      "Hand ventilation with 100% oxygen for prolonged periods is preferred over the transport ventilator"
+    ],
+    "text": "A newborn with suspected persistent pulmonary hypertension is being transported to an ECMO center on inhaled nitric oxide. En route the ventilator circuit disconnects briefly and saturations fall sharply, recovering slowly after reconnection. What transport lesson does this illustrate?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "By Boyle's law, trapped gas expands as ambient pressure decreases with altitude, so an undrained pneumothorax can enlarge and become a tension pneumothorax during air transport. A functioning chest drain or the lowest feasible cabin altitude mitigates this risk.",
+    "options": [
+      "Gas in the pleural space contracts at altitude, improving ventilation",
+      "Altitude has no effect on trapped gas in neonates",
+      "Lower cabin pressure increases oxygen solubility in blood",
+      "Trapped pleural gas expands as ambient pressure falls (Boyle's law), potentially converting a simple pneumothorax to tension physiology, so drainage before flight or low-altitude transport is advised"
+    ],
+    "text": "Before transporting a newborn with respiratory failure by air, the team considers cabin altitude effects. An infant with a small untreated pneumothorax is scheduled for flight. Why is this a specific concern?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Programs such as STABLE emphasize stabilizing sugar, temperature, airway, blood pressure, labs, and emotional support before transport. Untreated hypoglycemia and hypothermia worsen respiratory failure and outcomes, so they are corrected before departure.",
+    "options": [
+      "The arterial line should be removed to save time",
+      "Only the FiO2 matters; glucose and temperature can wait until arrival",
+      "Hypoglycemia and borderline hypothermia in addition to respiratory support — stabilization of airway, glucose, and temperature precedes transport",
+      "Feeding should be started to correct the glucose before departure"
+    ],
+    "text": "A transport team arrives for a newborn in respiratory distress. The infant is on CPAP with FiO2 0.60, has an umbilical arterial line, glucose of 38 mg/dL, and temperature 36.2°C. Using a systematic stabilization approach, which problems must be addressed before departure?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Tube displacement is a predictable transport risk; pre-departure confirmation, secure fixation, continuous waveform capnography and oximetry, and immediately accessible airway equipment allow rapid detection and correction. Deep sedation does not substitute for monitoring.",
+    "options": [
+      "Securing the tube and verifying position before departure, carrying immediate reintubation and bag-mask equipment at the head of the incubator, and continuous capnography/pulse oximetry monitoring",
+      "Removing monitors during transport to avoid false alarms",
+      "Sedating the infant so deeply that tube position no longer matters",
+      "Relying on the receiving unit to detect displacement on arrival"
+    ],
+    "text": "During ground transport, a ventilated infant's endotracheal tube becomes dislodged on a bumpy road segment, with loss of chest rise and falling saturations. What transport practice most reduces the harm from this event?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Overheating raises metabolic rate and oxygen consumption, increases insensible losses, and aggravates brain injury after hypoxia-ischemia. Transport thermoregulation aims for normothermia, avoiding both cold stress and hyperthermia.",
+    "options": [
+      "Hyperthermia decreases metabolic rate and oxygen demand",
+      "Hyperthermia increases oxygen consumption and metabolic demand and can worsen neurologic injury after hypoxic-ischemic insults",
+      "Mild fever improves surfactant function in septic infants",
+      "Hyperthermia has no physiologic effect in newborns"
+    ],
+    "text": "A newborn receiving therapeutic hypothermia evaluation is NOT a candidate, but during transport for sepsis and respiratory failure the infant is overheated to 38.4°C in the incubator. Why is hyperthermia also harmful in this setting?",
+    "topicId": 9
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Very preterm skin loses large amounts of water and heat by evaporation; immediate polyethylene wrapping without drying significantly reduces hypothermia on admission. Temperature monitoring remains mandatory throughout stabilization and transport.",
+    "options": [
+      "The bag traps moisture to keep the skin hydrated for line placement",
+      "Occlusive wrap without drying reduces evaporative heat loss in very preterm infants whose skin is highly permeable, reducing admission hypothermia",
+      "The bag acts as a sterile barrier that replaces incubator humidity",
+      "Wrapping allows the team to skip temperature monitoring during transport"
+    ],
+    "text": "A very low birth weight infant must be transported immediately after birth from a community hospital. The team places the infant in a polyethylene bag without drying, under a radiant warmer, before transfer to the transport incubator. What is the evidence-based rationale?",
+    "topicId": 9
+  },
+  {
+    "topicId": 11,
+    "text": "A 3-year-old (15 kg) has barking cough, inspiratory stridor at rest, sternal retractions and SpO2 93% on air (Westley score 5). Dexamethasone has been given. Which nebulised treatment and dose is most appropriate now?",
+    "options": [
+      "Nebulised racemic epinephrine 2.25%, 0.05 mL/kg (0.5 mL maximum) diluted in 3 mL saline",
+      "Nebulised albuterol 2.5 mg continuously for 1 hour",
+      "Nebulised budesonide 2 mg as a single dose only",
+      "Nebulised ipratropium 500 micrograms as a single dose"
+    ],
+    "correctIndex": 0,
+    "explanation": "Moderate-severe croup with stridor at rest needs racemic epinephrine 2.25% at 0.05 mL/kg, maximum 0.5 mL; it acts within minutes. Albuterol and ipratropium do not relieve subglottic oedema.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 4-year-old presents febrile (39.8°C), drooling, sitting forward in tripod position with a muffled voice. Lateral neck film shows a thumbprint sign. What is the safest next step?",
+    "options": [
+      "Examine the throat with a tongue depressor to confirm the diagnosis",
+      "Take the child to theatre for intubation by anaesthesia with ENT present, keeping the child upright and undisturbed",
+      "Give oral amoxicillin and discharge if fever settles",
+      "Perform direct laryngoscopy on the ward with a suction catheter ready"
+    ],
+    "correctIndex": 1,
+    "explanation": "Acute epiglottitis can obstruct completely if the airway is instrumented or the child is distressed. Airway control belongs in theatre with anaesthesia and ENT present, followed by IV ceftriaxone.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 2-year-old (12 kg) with viral croup has stridor at rest but no hypoxia. Which corticosteroid regimen is evidence-based?",
+    "options": [
+      "Prednisolone 5 mg/kg daily for 5 days",
+      "Methylprednisolone 30 mg/kg IV every 6 hours",
+      "Dexamethasone 0.6 mg/kg orally as a single dose (maximum 16 mg)",
+      "Hydrocortisone 4 mg/kg IV every 6 hours for 48 hours"
+    ],
+    "correctIndex": 2,
+    "explanation": "A single oral dose of dexamethasone 0.15-0.6 mg/kg (maximum 16 mg) reduces croup severity, length of stay and return visits. Prolonged high-dose steroid courses are not indicated.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 5-year-old improves completely 20 minutes after racemic epinephrine for severe croup. When is discharge safest?",
+    "options": [
+      "Immediately, because epinephrine has resolved the obstruction",
+      "After 30 minutes if stridor has not returned",
+      "Only after flexible nasendoscopy confirms a normal airway",
+      "After at least 2-3 hours of observation with no return of stridor at rest"
+    ],
+    "correctIndex": 3,
+    "explanation": "Racemic epinephrine wears off in about 2 hours and symptoms can rebound. Observe for at least 2-3 hours and discharge only if there is no stridor at rest.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "After theatre intubation confirms bacterial epiglottitis in a 3-year-old, blood cultures later grow Haemophilus influenzae type b. Which management is correct?",
+    "options": [
+      "IV third-generation cephalosporin such as ceftriaxone, with extubation planned once an air leak develops and fever settles",
+      "Stop antibiotics because airway control alone is curative",
+      "Oral co-amoxiclav started immediately and tube removed the same evening",
+      "Nebulised epinephrine every 2 hours until extubation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Epiglottitis needs IV ceftriaxone or cefotaxime after the airway is secured. Children are usually extubated in 24-72 hours once oedema resolves and a leak appears.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 6-week-old ex-preterm infant (born at 35 weeks) with RSV has two 15-second apnoeic episodes, poor feeding and SpO2 92%. ABG is normal between episodes. Best management?",
+    "options": [
+      "Discharge with parental advice because the ABG is normal",
+      "Admit for continuous cardiorespiratory and apnoea monitoring with supportive care",
+      "Start regular nebulised albuterol and oral antibiotics",
+      "Give a single dose of caffeine and observe for 1 hour"
+    ],
+    "correctIndex": 1,
+    "explanation": "Young and ex-preterm infants with RSV are at high risk of recurrent apnoea even with a normal ABG. They need admission, continuous monitoring and supportive care.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 4-month-old with RSV bronchiolitis has RR 68, subcostal recession, SpO2 88% on air and poor feeding. Chest film shows hyperinflation only. Most appropriate first-line therapy?",
+    "options": [
+      "Nebulised albuterol and IV antibiotics",
+      "IV methylprednisolone and nebulised epinephrine",
+      "Supplemental oxygen / high-flow nasal cannula with hydration support, avoiding routine bronchodilators",
+      "Immediate intubation because the respiratory rate exceeds 60"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bronchiolitis care is supportive: oxygen (often high-flow nasal cannula) and fluids/NG feeding. Bronchodilators, steroids and antibiotics do not change outcomes and are not routine.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "Which infant should receive RSV immunoprophylaxis with nirsevimab / palivizumab under current prevention programmes?",
+    "options": [
+      "A healthy term 10-month-old with an older sibling at nursery",
+      "Any infant whose mother had RSV in pregnancy",
+      "Only infants over 2 years with asthma",
+      "An infant under 8 months born at 29 weeks' gestation, or an infant with haemodynamically significant congenital heart disease / chronic lung disease of prematurity"
+    ],
+    "correctIndex": 3,
+    "explanation": "RSV prophylaxis targets those at highest risk of severe disease: very preterm infants and those with chronic lung disease of prematurity or significant congenital heart disease, in their first RSV season.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "An 8-month-old with severe RSV bronchiolitis on CPAP has pH 7.18, PaCO2 68 mmHg, PaO2 58 mmHg on FiO2 0.5, with increasing drowsiness. Next step?",
+    "options": [
+      "Prepare for intubation and invasive ventilation for hypercapnic respiratory failure with altered consciousness",
+      "Continue CPAP unchanged and repeat the gas in 6 hours",
+      "Give IV sodium bicarbonate to correct the pH",
+      "Start nebulised salbutamol and reassess in 1 hour"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rising PaCO2 with acidosis and drowsiness despite CPAP signals failing non-invasive support. Intubation and ventilation are indicated before exhaustion or arrest.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 3-month-old with bronchiolitis has RR 74 and is taking only half of normal feeds, with dry mucous membranes. How should hydration be managed?",
+    "options": [
+      "Encourage larger, less frequent oral feeds to reduce handling",
+      "Give cautious NG or IV fluids and reduce / pause oral feeding while tachypnoea is severe because of aspiration risk",
+      "Give oral rehydration solution rapidly by syringe every 5 minutes regardless of work of breathing",
+      "Restrict all fluids because bronchiolitis causes SIADH in every case"
+    ],
+    "correctIndex": 1,
+    "explanation": "Severe tachypnoea makes oral feeding unsafe and tiring. Small-volume NG or IV hydration with close electrolyte monitoring supports the infant while work of breathing is high.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 7-year-old (25 kg) in status asthmaticus remains severely obstructed despite continuous albuterol, ipratropium and steroids. Which IV magnesium sulfate dose is appropriate?",
+    "options": [
+      "5 mg/kg IV bolus over 5 minutes",
+      "250 mg/kg IV over 20 minutes",
+      "25-75 mg/kg IV (about 50 mg/kg, maximum 2 g) infused over 20-30 minutes",
+      "2 g IV push regardless of weight"
+    ],
+    "correctIndex": 2,
+    "explanation": "Magnesium sulfate 25-75 mg/kg IV (commonly 50 mg/kg, maximum 2 g) over 20-30 minutes is an adjunct in severe paediatric asthma; monitor for hypotension and flushing.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 9-year-old on continuous nebulised albuterol at 15 mg/hour for status asthmaticus develops tremor, HR 168 and K+ 2.9 mmol/L. What explains this and what should be done?",
+    "options": [
+      "Stop all bronchodilators permanently because this proves albuterol allergy",
+      "Give IV calcium gluconate as first-line treatment",
+      "Add IV potassium only if the ECG shows peaked T waves",
+      "Continue therapy with cardiac and electrolyte monitoring and replace potassium; beta-agonists drive potassium intracellularly and cause tachycardia"
+    ],
+    "correctIndex": 3,
+    "explanation": "Continuous beta-agonist therapy commonly causes tachycardia, tremor and intracellular potassium shift with hypokalaemia. Monitor ECG and electrolytes and replace potassium rather than abandoning needed bronchodilation.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 6-year-old with severe asthma, SpO2 91% on FiO2 0.3, has poor air entry despite maximal therapy. A senior suggests heliox. Why might it help, and what limits its use?",
+    "options": [
+      "Helium lowers gas density, improving laminar flow and reducing work of breathing, but it is only practical when FiO2 requirements are low (generally below 0.4)",
+      "Helium directly bronchodilates smooth muscle at any FiO2",
+      "Heliox works by increasing gas density to stent airways open",
+      "Heliox must be delivered at FiO2 1.0 to be effective"
+    ],
+    "correctIndex": 0,
+    "explanation": "Heliox reduces turbulent flow and work of breathing in severe obstruction. Because helium must make up most of the mixture, it cannot be used when a high FiO2 is required.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "An 8-year-old with a severe asthma exacerbation initially had PaCO2 28 mmHg. Two hours later, despite treatment, the chest is quieter and PaCO2 is now 42 mmHg with pH 7.32. Interpretation?",
+    "options": [
+      "Reassuring normalisation showing treatment is working",
+      "An ominous sign of fatigue and worsening obstruction - a 'normal' PaCO2 in severe asthma warrants PICU care and preparation for intubation",
+      "Proof that steroids have caused a metabolic alkalosis",
+      "An indication to stop oxygen immediately"
+    ],
+    "correctIndex": 1,
+    "explanation": "In severe asthma a rising or even normal PaCO2 is dangerous: it reflects exhaustion and failing ventilation, not improvement. Escalate to PICU and prepare for possible intubation.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A ventilated 10-year-old with status asthmaticus has rising peak pressures and hypotension after intubation. Breath stacking is suspected. Best ventilator strategy?",
+    "options": [
+      "Increase the rate to 30/min to blow off CO2",
+      "Shorten expiratory time to improve minute ventilation",
+      "Reduce respiratory rate, prolong expiratory time, accept permissive hypercapnia and check for auto-PEEP / dynamic hyperinflation",
+      "Add high PEEP of 15 cmH2O to splint the airways open"
+    ],
+    "correctIndex": 2,
+    "explanation": "Asthma ventilation requires low rates and long expiratory times to allow full exhalation and limit auto-PEEP. Permissive hypercapnia is accepted while avoiding barotrauma and hypotension.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 2-year-old develops sudden coughing at a party, then a monophonic wheeze and reduced air entry on the right. Chest film shows right-sided hyperinflation. Most likely diagnosis and definitive treatment?",
+    "options": [
+      "Asthma - start inhaled bronchodilators and steroids",
+      "Right main bronchus mucus plug - physiotherapy and suction",
+      "Viral croup - nebulised epinephrine",
+      "Inhaled foreign body (e.g. peanut) with ball-valve air trapping - rigid bronchoscopy for removal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unilateral monophonic wheeze with obstructive hyperinflation after a choking episode is classic for a bronchial foreign body. Rigid bronchoscopy is diagnostic and therapeutic.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 3-year-old is choking on a grape, cannot cough or speak, and is conscious but cyanosed. Correct immediate action for a child over 1 year?",
+    "options": [
+      "Up to 5 back blows, then up to 5 abdominal thrusts, reassessing after each cycle",
+      "Blind finger sweep of the mouth",
+      "Encourage coughing and give a drink of water",
+      "Start chest compressions only and omit back blows"
+    ],
+    "correctIndex": 0,
+    "explanation": "For an ineffective cough in a conscious child over 1 year, give up to 5 back blows followed by up to 5 abdominal thrusts. Never perform a blind finger sweep.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A stable 18-month-old with suspected inhaled foreign body has a normal inspiratory chest film. Which imaging finding would support the diagnosis?",
+    "options": [
+      "Bilateral perihilar infiltrates on a repeat film",
+      "Expiratory / lateral decubitus film showing air trapping with failure of the affected lung to deflate and mediastinal shift away from that side",
+      "A widened mediastinum on inspiration",
+      "Complete white-out of the affected lung"
+    ],
+    "correctIndex": 1,
+    "explanation": "Air trapping is best shown on expiration or decubitus views: the obstructed lung stays inflated and the mediastinum shifts away. Inspiratory films are often normal.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 4-year-old with a partially obstructing laryngeal foreign body is stable, saturating 97% on air with mild stridor. Best plan?",
+    "options": [
+      "Remove it at the bedside with Magill forceps under sedation",
+      "Discharge with antibiotics and review in a week",
+      "Keep the child calm with a parent, avoid instrumentation, and remove it in theatre by rigid bronchoscopy with anaesthesia and ENT support",
+      "Perform an emergency needle cricothyrotomy now"
+    ],
+    "correctIndex": 2,
+    "explanation": "A stable partial obstruction should not be disturbed. Removal belongs in theatre under controlled conditions with rigid bronchoscopy; bedside instrumentation can convert it to complete obstruction.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 5-year-old has had three episodes of right lower lobe pneumonia in 6 months, each improving partly with antibiotics. What should be suspected and done?",
+    "options": [
+      "Cystic fibrosis - start pancreatic enzymes",
+      "Asthma - step up inhaled steroids",
+      "Tuberculosis - start isolation only",
+      "A retained inhaled foreign body - arrange bronchoscopy"
+    ],
+    "correctIndex": 3,
+    "explanation": "Recurrent or non-resolving pneumonia in the same lobe suggests an obstructing retained foreign body. Bronchoscopy is required even when the original choking episode was not witnessed.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "Using the standard formula, what cuffed endotracheal tube size (mm internal diameter) suits a 4-year-old?",
+    "options": [
+      "4.5 mm cuffed tube, from (age/4) + 3.5",
+      "3.5 mm cuffed tube",
+      "5.5 mm cuffed tube",
+      "6.5 mm cuffed tube"
+    ],
+    "correctIndex": 0,
+    "explanation": "For children over about 2 years, cuffed ETT size = (age in years / 4) + 3.5; for a 4-year-old that is 4.5 mm. Uncuffed size = (age/4) + 4.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "What cuffed tube size and approximate oral insertion depth suit a healthy 6-year-old?",
+    "options": [
+      "4.0 mm at 12 cm at the lips",
+      "5.0 mm cuffed tube at about 16-17 cm at the lips (depth roughly 3 x tube size)",
+      "6.5 mm at 20 cm at the lips",
+      "3.0 mm at 10 cm at the lips"
+    ],
+    "correctIndex": 1,
+    "explanation": "A 6-year-old needs a cuffed tube of (6/4)+3.5 = 5.0 mm. Oral depth in cm is roughly 3 times the tube size, about 15-17 cm, confirmed clinically and radiographically.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "Why are infants at particular risk of subglottic stenosis and difficult intubation compared with adults?",
+    "options": [
+      "Their epiglottis is short, stiff and flat",
+      "Their tongue is small relative to the oral cavity",
+      "The infant larynx is higher and more anterior, the epiglottis is long and floppy, and the cricoid / subglottis is the narrowest point of a funnel-shaped airway",
+      "Their trachea is longer and wider than an adult's"
+    ],
+    "correctIndex": 2,
+    "explanation": "Infants have a high, anterior larynx, a large tongue and occiput, a floppy U-shaped epiglottis, and narrowing at the cricoid ring - all of which shape tube choice and positioning.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A ventilated 3-year-old's ETT cuff pressure is measured at 35 cmH2O. Correct action?",
+    "options": [
+      "Leave it - higher cuff pressure prevents all aspiration",
+      "Increase it to 40 cmH2O to improve the seal",
+      "Deflate the cuff completely for the rest of the admission",
+      "Reduce cuff pressure to below 20-25 cmH2O, using the minimum pressure that gives an adequate seal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Excessive cuff pressure causes tracheal mucosal ischaemia and subglottic injury. Keep cuff pressure generally below 20-25 cmH2O with regular checks, especially during long ventilation.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "On Broselow-based resuscitation of a child in the 'red' zone (about 8 kg), which statement is correct?",
+    "options": [
+      "The tape estimates weight from length and gives age-appropriate equipment sizes and drug doses for that weight band",
+      "The tape replaces the need to confirm tube position",
+      "The tape is only used for children over 40 kg",
+      "Drug doses from the tape should be doubled in shock"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Broselow tape uses length to estimate weight and lists corresponding ETT sizes, laryngoscope blades and weight-based drug doses, reducing calculation errors in emergencies.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 20 kg child is ventilated for pneumonia. Which tidal volume target is lung-protective?",
+    "options": [
+      "10-12 mL/kg (200-240 mL)",
+      "6-8 mL/kg of ideal / predicted body weight (about 120-160 mL)",
+      "15 mL/kg to keep PaCO2 normal",
+      "3 mL/kg regardless of gas exchange"
+    ],
+    "correctIndex": 1,
+    "explanation": "Use tidal volumes of about 6-8 mL/kg predicted body weight in children, as in adults, to limit volutrauma, adjusting for compliance and gas exchange.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A ventilated toddler suddenly desaturates to 78% with high pressures and absent breath sounds on the left. Capnography is still present. Using the DOPE framework, what must be excluded urgently?",
+    "options": [
+      "Only ventilator circuit disconnection",
+      "Only a pneumothorax on the right",
+      "Tube displacement or obstruction, and pneumothorax - hand-ventilate, suction the tube, and assess for tension pneumothorax needing decompression",
+      "A urinary catheter blockage"
+    ],
+    "correctIndex": 2,
+    "explanation": "DOPE = Displacement, Obstruction, Pneumothorax, Equipment failure. Sudden deterioration demands immediate hand ventilation, tube suction / position checks and exclusion of pneumothorax.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "Which set of findings best supports a spontaneous breathing trial in a recovering 5-year-old?",
+    "options": [
+      "FiO2 0.8, PEEP 12, pH 7.18, copious secretions",
+      "Deep sedation, no spontaneous effort, MAP falling",
+      "High-dose vasoactive support with rising lactate",
+      "FiO2 0.4 or less, PEEP 5-8, pH normal, adequate cough and gag, haemodynamically stable with spontaneous breaths"
+    ],
+    "correctIndex": 3,
+    "explanation": "Readiness for weaning/extubation requires low oxygen and PEEP requirements, resolved acidosis, protective airway reflexes, manageable secretions and cardiovascular stability.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A ventilated 15 kg child on pressure control has falling tidal volumes, rising PaCO2 and reduced chest movement after 3 days. Suction returns thick plugs. Most likely cause and action?",
+    "options": [
+      "ETT obstruction by secretions - suction, consider saline lavage per protocol and tube change if patency cannot be restored",
+      "Ventilator battery failure - change the battery",
+      "Excessive sedation - give naloxone",
+      "A cuff that is too small - add more air beyond 30 cmH2O"
+    ],
+    "correctIndex": 0,
+    "explanation": "Falling volumes in pressure control with thick secretions point to tube narrowing or obstruction. Suction first; a persistently obstructed tube must be replaced.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 30 kg child on SIMV: set rate 20, spontaneous rate 12, tidal volume 200 mL. What is the approximate total minute ventilation?",
+    "options": [
+      "3.2 L/min",
+      "6.4 L/min (32 breaths x 200 mL)",
+      "1.0 L/min",
+      "12.8 L/min"
+    ],
+    "correctIndex": 1,
+    "explanation": "Total rate is 20 + 12 = 32 breaths/min; 32 x 0.2 L = 6.4 L/min. Tracking total (not just set) minute ventilation matters when assessing CO2 clearance.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A ventilated child has FiO2 0.8, mean airway pressure 20 cmH2O and PaO2 80 mmHg. Calculate the oxygenation index and PALICC severity.",
+    "options": [
+      "OI 5 - mild PARDS",
+      "OI 10 - moderate PARDS",
+      "OI 20 - severe PARDS (OI = FiO2 x MAP x 100 / PaO2; severe is OI 16 or above)",
+      "OI 40 - not PARDS"
+    ],
+    "correctIndex": 2,
+    "explanation": "OI = (0.8 x 20 x 100) / 80 = 20. Under PALICC, intubated PARDS is mild at OI 4 to <8, moderate 8 to <16, and severe at OI 16 or above.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "Which ventilator strategy best fits PALICC guidance for severe PARDS?",
+    "options": [
+      "Tidal volume 12 mL/kg and plateau pressure up to 40 cmH2O",
+      "Zero PEEP to avoid barotrauma",
+      "Routine high-dose surfactant and steroids for all patients",
+      "Tidal volume 5-8 mL/kg (lower with poor compliance), plateau pressure limited to about 28 cmH2O, and titrated PEEP with permissive hypercapnia / hypoxaemia targets"
+    ],
+    "correctIndex": 3,
+    "explanation": "PALICC recommends lung-protective ventilation: low tidal volumes, plateau pressure at or below about 28 cmH2O, adequate PEEP and permissive gas-exchange targets rather than normal values at any cost.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A child with severe PARDS remains hypoxaemic (P/F ratio under 100) despite optimised ventilation and PEEP. Which rescue step has supportive evidence and should be considered?",
+    "options": [
+      "Prone positioning for prolonged sessions",
+      "Routine inhaled nitric oxide as mortality-reducing therapy",
+      "High-frequency oscillation as first-line for all children",
+      "Daily IV surfactant until the chest film clears"
+    ],
+    "correctIndex": 0,
+    "explanation": "Prone positioning improves oxygenation and ventilation-perfusion matching in severe PARDS. Inhaled nitric oxide may improve oxygenation transiently but does not reduce mortality and is a rescue bridge only.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "No arterial line is available in a child with PARDS on FiO2 0.6, MAP 15 cmH2O and SpO2 88%. Which index can grade severity?",
+    "options": [
+      "The oxygenation index, which requires a PaO2",
+      "The oxygen saturation index (OSI), using SpO2 in place of PaO2 when SpO2 is 97% or below",
+      "The A-a gradient, which requires arterial blood",
+      "No severity grading is possible without an ABG"
+    ],
+    "correctIndex": 1,
+    "explanation": "PALICC allows the oxygen saturation index, OSI = (FiO2 x MAP x 100) / SpO2, when arterial gases are unavailable, provided SpO2 is 97% or below so the value is on the steep part of the curve.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "Which practice is NOT recommended routinely in PARDS?",
+    "options": [
+      "Conservative fluid management once perfusion is restored",
+      "Neuromuscular blockade in early severe PARDS with ventilator dyssynchrony",
+      "Routine corticosteroids for every child with PARDS regardless of cause",
+      "Adequate sedation and nutrition support"
+    ],
+    "correctIndex": 2,
+    "explanation": "Steroids are not routine in PARDS; they are reserved for specific indications. Lung-protective ventilation, PEEP, fluids stewardship and, when needed, neuromuscular blockade form the core of care.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 12-year-old with cystic fibrosis is admitted with an infective exacerbation, increased cough and falling FEV1. Alongside IV antibiotics, which airway clearance sequence is correct?",
+    "options": [
+      "Chest physiotherapy first, then dornase alfa at night only",
+      "No airway clearance until antibiotics finish",
+      "Hypertonic saline only once a week",
+      "Bronchodilator, then hypertonic saline and/or dornase alfa, followed by airway clearance techniques such as PEP / oscillatory devices and exercise"
+    ],
+    "correctIndex": 3,
+    "explanation": "Airway clearance is central in a CF exacerbation: bronchodilator first, mucoactive therapy (dornase alfa, hypertonic saline), then physical clearance techniques, timed around IV antibiotics and nutrition.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "Sputum from a 14-year-old with CF grows Pseudomonas aeruginosa during an exacerbation with new infiltrates. Appropriate antibiotic approach?",
+    "options": [
+      "Dual antipseudomonal therapy, typically an antipseudomonal beta-lactam plus an aminoglycoside, guided by sensitivities and drug levels",
+      "Oral amoxicillin alone for 5 days",
+      "No antibiotics because Pseudomonas is always colonisation",
+      "A single dose of gentamicin with no monitoring"
+    ],
+    "correctIndex": 0,
+    "explanation": "CF exacerbations with Pseudomonas are treated with two antipseudomonal agents (e.g. ceftazidime or meropenem plus tobramycin) for about 10-14 days, with aminoglycoside level and renal monitoring.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 16-year-old with CF coughs up about 250 mL of fresh blood over an hour and is tachycardic. Immediate priorities?",
+    "options": [
+      "Lie the patient flat on their back and give IV vitamin K only",
+      "Position with the suspected bleeding lung dependent (bleeding side down), give oxygen, secure IV access, cross-match blood and arrange urgent bronchial artery embolisation assessment",
+      "Start chest physiotherapy to clear the blood",
+      "Give nebulised tranexamic acid and discharge if bleeding slows"
+    ],
+    "correctIndex": 1,
+    "explanation": "Massive haemoptysis in CF usually arises from hypertrophied bronchial arteries. Protect the good lung by lying bleeding-side down, resuscitate, and pursue bronchial artery embolisation; airway clearance is paused.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 15-year-old with CF develops a large symptomatic pneumothorax with mediastinal shift. Correct management?",
+    "options": [
+      "Observation only because chest drains damage transplant options in all cases",
+      "Needle aspiration and discharge the same day",
+      "Urgent chest drain insertion for a large / tension pneumothorax, with pleurodesis decisions made cautiously with the CF / transplant team",
+      "Immediate bilateral pleurodesis before drainage"
+    ],
+    "correctIndex": 2,
+    "explanation": "A large or tension pneumothorax needs prompt drainage. Pleurodesis is approached cautiously because it can complicate future lung transplantation, so decisions involve the specialist CF team.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "Which long-term issue most often worsens gas exchange during a CF exacerbation and must be addressed in the care plan?",
+    "options": [
+      "Excess pancreatic enzyme replacement",
+      "Too much dietary fat restriction causing obesity",
+      "Stopping all CFTR modulator therapy permanently",
+      "Thick, dehydrated airway secretions with mucus plugging and atelectasis, compounded by poor nutrition and pancreatic insufficiency"
+    ],
+    "correctIndex": 3,
+    "explanation": "Viscous secretions, mucus plugging and atelectasis drive V/Q mismatch in exacerbations. Hydration, mucoactives, clearance, nutrition and pancreatic enzyme replacement all support recovery.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 4-year-old is pulled from a pool after 3 minutes submerged, apnoeic and pulseless. Which resuscitation priority is specific to drowning?",
+    "options": [
+      "Ventilation is paramount - give rescue breaths / ventilate with oxygen early because arrest is primarily hypoxic",
+      "Chest compressions alone for 10 minutes before any ventilation",
+      "Abdominal thrusts to expel water before CPR",
+      "Defibrillation first in every case"
+    ],
+    "correctIndex": 0,
+    "explanation": "Drowning arrest is hypoxic, so oxygenation and ventilation take priority alongside compressions. Do not waste time trying to drain water from the lungs.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 6-year-old rescued from cold-water drowning has a core temperature of 29°C and is in cardiac arrest. Correct approach?",
+    "options": [
+      "Stop resuscitation after 10 minutes because hypothermia makes survival impossible",
+      "Continue resuscitation with active rewarming; prolonged efforts are justified because hypothermia can be neuroprotective, with ECMO rewarming considered in a suitable centre",
+      "Give repeated doses of epinephrine every minute until normothermic",
+      "Immerse the child in hot water before starting CPR"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hypothermic drowning victims have survived prolonged arrest with good outcomes. Continue CPR, rewarm, and consider extracorporeal rewarming rather than declaring futility early.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A stable 8-year-old is admitted after a drowning event with SpO2 90% and bilateral crackles. Which treatments are NOT routinely indicated?",
+    "options": [
+      "Supplemental oxygen and observation for delayed deterioration",
+      "CPAP / PEEP for hypoxaemia from surfactant washout and pulmonary oedema",
+      "Prophylactic antibiotics and corticosteroids in every drowning patient",
+      "Monitoring for ARDS over the next 24-48 hours"
+    ],
+    "correctIndex": 2,
+    "explanation": "Aspiration in drowning washes out surfactant and can progress to ARDS, managed supportively with oxygen and PEEP. Prophylactic antibiotics and steroids are not routine.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "Regarding salt-water versus fresh-water drowning in children, which statement is correct?",
+    "options": [
+      "Salt-water drowning always causes fatal hypernatraemia",
+      "Fresh-water drowning always causes fatal haemolysis",
+      "Management differs completely between the two",
+      "In practice both cause surfactant dysfunction and hypoxaemia, electrolyte shifts are usually small, and respiratory management is essentially the same"
+    ],
+    "correctIndex": 3,
+    "explanation": "The volume aspirated is usually too small to cause major electrolyte disturbance. Both types injure surfactant and cause hypoxaemia, so supportive respiratory care is the same.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "When is cervical spine immobilisation routinely required after drowning?",
+    "options": [
+      "Only when there are signs of trauma or a high-risk mechanism such as diving, fall or collision - not routinely for a simple submersion",
+      "For every drowning patient regardless of mechanism",
+      "Never, even after a diving injury",
+      "Only if the child is over 10 years old"
+    ],
+    "correctIndex": 0,
+    "explanation": "Spinal injury is uncommon in drowning and immobilisation should not delay ventilation. Apply it when the mechanism or examination suggests trauma, such as diving into shallow water.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 3-year-old with septic shock has HR 175, capillary refill 4 seconds and weak pulses after a first 20 mL/kg bolus. Lungs are clear and liver edge unchanged. Next step per paediatric sepsis guidance?",
+    "options": [
+      "Stop all fluids permanently after one bolus",
+      "Give further 10-20 mL/kg fluid boluses with reassessment after each, up to 40-60 mL/kg in the first hour if there are no signs of fluid overload, while arranging vasoactive support",
+      "Give a diuretic before any more fluid",
+      "Start maintenance fluids only and review in 4 hours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Children in septic shock often need 40-60 mL/kg in the first hour, given in 10-20 mL/kg aliquots with reassessment for overload (crackles, hepatomegaly, increased work of breathing).",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 7-year-old in fluid-refractory septic shock is peripherally cold, mottled with narrow pulse pressure ('cold shock'). Which vasoactive drug is most appropriate first-line?",
+    "options": [
+      "Dopamine as the only permitted agent",
+      "Phenylephrine boluses only",
+      "Epinephrine infusion, which suits cold shock with myocardial dysfunction (norepinephrine suits warm, vasodilated shock)",
+      "No vasoactive drugs until a central line has been in place for 24 hours"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cold shock with poor contractility calls for epinephrine; warm vasodilated shock calls for norepinephrine. Do not delay vasoactives for central access - peripheral or intraosseous infusion can be started.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 5-year-old with septic shock has received 60 mL/kg, is on epinephrine, and has increasing work of breathing, SpO2 89% and reduced consciousness. Best respiratory action?",
+    "options": [
+      "Avoid intubation at all costs because positive pressure always causes arrest",
+      "Give high-flow oxygen and reassess in 2 hours",
+      "Discharge the airway decision to the ward team",
+      "Proceed to carefully planned intubation and ventilation - pre-oxygenate, optimise haemodynamics, have vasoactives running, and choose induction agents cautiously (e.g. ketamine-based) to limit cardiovascular collapse"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fluid-refractory shock with respiratory failure and reduced consciousness needs timely intubation, but induction can precipitate collapse. Prepare resuscitation, vasoactives and haemodynamically stable induction first.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "Within the first hour of recognised paediatric septic shock, which bundle element is essential alongside fluids and cultures?",
+    "options": [
+      "Broad-spectrum IV antibiotics within 1 hour, without delaying them for imaging",
+      "Antibiotics only after 24 hours of culture results",
+      "Oral antibiotics once the child can swallow",
+      "Antibiotics withheld until a lumbar puncture is completed in an unstable child"
+    ],
+    "correctIndex": 0,
+    "explanation": "Early broad-spectrum antibiotics (within 1 hour of recognition), blood cultures first if this does not delay treatment, lactate measurement and source control are core sepsis bundle elements.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 2-year-old with sepsis is jittery with glucose 2.1 mmol/L (38 mg/dL). Correct action?",
+    "options": [
+      "Give oral juice and recheck in an hour",
+      "Treat hypoglycaemia promptly with IV dextrose (e.g. 10% dextrose bolus per local protocol) and recheck, as hypoglycaemia is common and harmful in paediatric sepsis",
+      "Start an insulin infusion",
+      "Ignore it - low glucose is expected and benign in sepsis"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hypoglycaemia is common in septic infants and worsens outcome. Correct it promptly with IV dextrose and monitor closely, alongside the rest of the sepsis bundle.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 9-year-old with Guillain-Barre syndrome has ascending weakness. Which bedside measurements best track the need for intubation?",
+    "options": [
+      "Peak flow alone, once daily",
+      "Blood pressure and temperature trends",
+      "Serial vital capacity and inspiratory force - the 20/30/40 rule: VC under 20 mL/kg, maximal inspiratory pressure weaker than -30 cmH2O, or maximal expiratory pressure under 40 cmH2O suggests impending failure",
+      "A single normal ABG, which excludes respiratory failure"
+    ],
+    "correctIndex": 2,
+    "explanation": "In neuromuscular weakness, serial VC and inspiratory/expiratory pressures predict failure earlier than gases; the 20/30/40 rule guides elective intubation before an emergency develops.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 14-month-old with SMA type 1 has weak cough, recurrent atelectasis and pooled secretions. Which home respiratory support is most appropriate?",
+    "options": [
+      "Oxygen alone at high flow",
+      "Tracheostomy as the mandatory first step for every infant",
+      "No support until the first ICU admission",
+      "Non-invasive ventilation (BiPAP) plus mechanical insufflation-exsufflation (cough assist) and assisted airway clearance"
+    ],
+    "correctIndex": 3,
+    "explanation": "SMA type 1 care centres on NIV for hypoventilation and cough-assist plus clearance techniques for ineffective cough, avoiding oxygen alone, which can mask hypoventilation.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 15-year-old with Duchenne muscular dystrophy has morning headaches, daytime sleepiness and PaCO2 58 mmHg. Polysomnography shows nocturnal hypoventilation. Best treatment?",
+    "options": [
+      "Nocturnal non-invasive ventilation (BiPAP); oxygen alone risks worsening hypercapnia by removing hypoxic drive and worsening V/Q matching",
+      "Long-term oxygen alone at 4 L/min",
+      "Daytime oxygen only",
+      "Immediate tracheostomy in clinic"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nocturnal NIV corrects hypoventilation in Duchenne muscular dystrophy and improves symptoms and survival. Unopposed oxygen can raise PaCO2 further.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "Which drug must be avoided for intubation of a child with Duchenne muscular dystrophy or prolonged denervation, and why?",
+    "options": [
+      "Rocuronium, because it cannot be reversed",
+      "Succinylcholine, because upregulated acetylcholine receptors / rhabdomyolysis risk can cause life-threatening hyperkalaemia - use a non-depolarising agent such as rocuronium",
+      "Ketamine, because it always causes hyperkalaemia",
+      "Propofol, because it paralyses the diaphragm permanently"
+    ],
+    "correctIndex": 1,
+    "explanation": "Depolarising blockade with succinylcholine can trigger fatal hyperkalaemia and rhabdomyolysis in myopathies and denervation states. Rocuronium is the safer paralytic choice.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A 6-year-old recovering from Guillain-Barre has bulbar weakness, weak gag and two chest infections in a month. Which intervention most reduces aspiration risk?",
+    "options": [
+      "Encouraging thin fluids to wash secretions down",
+      "Removing the NG tube so the child must swallow",
+      "Formal swallow assessment with modified diet / NG feeding as advised, upright positioning, oral hygiene and secretion clearance support",
+      "Sedation at night to reduce coughing"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bulbar dysfunction needs speech-and-language/swallow assessment, texture modification or NG feeding, upright positioning and good oral care to reduce aspiration and recurrent infection.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A trached 4-year-old desaturates to 80% with poor chest movement. The inner cannula is removed and a suction catheter will not pass. Next step?",
+    "options": [
+      "Give nebulised albuterol and wait",
+      "Increase FiO2 and recheck in 15 minutes",
+      "Sedate the child and try suction again in 30 minutes",
+      "Treat as a blocked tube: remove and replace the tracheostomy tube with the spare (same size, or one size smaller), then confirm with capnography / chest movement"
+    ],
+    "correctIndex": 3,
+    "explanation": "A suction catheter that will not pass means the tube is obstructed or displaced. Replace the tracheostomy tube promptly using the bedside emergency kit and confirm position clinically and with CO2 detection.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "A child accidentally decannulates 3 days after a new surgical tracheostomy. The stoma is closing and the child is in distress. Safest approach?",
+    "options": [
+      "Do not force the tube into an immature tract (risk of false passage); call ENT / airway help, oxygenate via face mask over nose/mouth and stoma, and intubate orally if reinsertion is not immediately easy",
+      "Push the tube in firmly with the obturator regardless of resistance",
+      "Leave the stoma open and observe",
+      "Insert a urinary catheter as a permanent airway"
+    ],
+    "correctIndex": 0,
+    "explanation": "In the first week the tract is immature and blind reinsertion can create a false passage. Oxygenate from above and the stoma, get expert help, and use oral intubation if needed.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "Before trialling a speaking valve in a trached 5-year-old, what must be ensured?",
+    "options": [
+      "The cuff is fully inflated to prevent air leak",
+      "The cuff is deflated (or a cuffless tube used) and the upper airway is patent, so exhaled air can pass around the tube and through the larynx",
+      "The child is nil by mouth for 24 hours",
+      "The tracheostomy is less than 24 hours old"
+    ],
+    "correctIndex": 1,
+    "explanation": "A one-way speaking valve lets air in through the tube but requires exhalation around it. With an inflated cuff this causes air trapping and distress, so the cuff must be down and the upper airway patent.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "What must be kept at the bedside of every child with a tracheostomy?",
+    "options": [
+      "Only spare suction catheters",
+      "A ventilator circuit and nothing else",
+      "A spare tracheostomy tube of the same size, one a size smaller, obturator, suction, and emergency algorithm / tracheostomy passport information",
+      "A scalpel for emergency cricothyrotomy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bedside emergency equipment - same-size and smaller spare tubes with obturators, working suction and the child's emergency plan - is a core tracheostomy safety standard.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 11,
+    "text": "Two weeks after tracheostomy, a ventilated child has a small sentinel bleed from the stoma, then pulsatile blood in the tube. What complication and action?",
+    "options": [
+      "Minor stoma infection - apply topical cream",
+      "Granulation tissue - book routine ENT review",
+      "A mucus plug - suction and continue",
+      "Possible tracheo-innominate artery fistula: hyperinflate the cuff to tamponade, apply direct pressure, call ENT / theatre emergently and prepare for major haemorrhage"
+    ],
+    "correctIndex": 3,
+    "explanation": "A sentinel bleed followed by pulsatile bleeding suggests tracheo-innominate fistula, a life-threatening emergency. Cuff hyperinflation and direct pressure can tamponade while definitive surgical control is arranged.",
+    "difficulty": "hard"
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Isolated severe respiratory failure with preserved cardiac function is the classic indication for VV ECMO, which supports gas exchange without arterial cannulation risks.",
+    "options": [
+      "Veno-venous (VV) ECMO",
+      "Veno-arterial (VA) ECMO",
+      "Peripheral VA ECMO with a left ventricular vent",
+      "ECCO2R at 400 mL/min blood flow"
+    ],
+    "text": "A 42-year-old with severe ARDS has PaO2/FiO2 58 on FiO2 1.0, PEEP 16 cm H2O, plateau pressure 32 cm H2O, and normal cardiac function after 12 hours of prone positioning and neuromuscular blockade. Which ECMO configuration is most appropriate?",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Refractory cardiogenic shock with biventricular congestion and hypoperfusion requires VA ECMO because it provides circulatory as well as respiratory support.",
+    "options": [
+      "VV ECMO",
+      "VA ECMO",
+      "ECCO2R",
+      "High-flow nasal cannula with prone positioning"
+    ],
+    "text": "A 58-year-old after a large anterior MI has blood pressure 78/50 mmHg, cardiac index 1.6 L/min/m2, PAWP 24 mmHg, and lactate 6.2 mmol/L despite two inotropes and an IABP. Which support is most appropriate?",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "EOLIA enrolled patients with PaO2/FiO2 <80 for >6 hours (or <50 for >3 hours, or pH <7.25 with PaCO2 >=60 for >6 hours) despite optimized care.",
+    "options": [
+      "PaO2/FiO2 150 for 1 hour on FiO2 0.6",
+      "pH 7.32 with PaCO2 55 mmHg for 2 hours",
+      "PaO2/FiO2 less than 80 for more than 6 hours despite optimal ventilation, proning, and paralysis",
+      "Plateau pressure 24 cm H2O with PEEP 5 cm H2O"
+    ],
+    "text": "Which finding best matches an EOLIA-style entry criterion for VV ECMO in severe ARDS?",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "CO2 is highly soluble and can be cleared at low blood flows, so ECCO2R corrects hypercapnia but cannot meaningfully oxygenate blood.",
+    "options": [
+      "VV ECMO at full support",
+      "VA ECMO",
+      "A hemofilter circuit",
+      "ECCO2R, which efficiently removes CO2 but provides little oxygenation at low blood flow"
+    ],
+    "text": "A patient on a low-flow extracorporeal device at 350 mL/min has improved pH from 7.18 to 7.34 and PaCO2 from 78 to 52 mmHg, but PaO2 is unchanged. This response is most consistent with:",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "When return and drainage tips are too close, oxygenated return blood is immediately drained again (recirculation), raising drainage-line saturation while systemic oxygenation falls.",
+    "options": [
+      "Recirculation of oxygenated blood directly back into the circuit",
+      "Membrane oxygenator failure",
+      "Sweep gas dependence",
+      "Heparin requirements"
+    ],
+    "text": "On VV ECMO with femoral drainage and right internal jugular return, SaO2 falls and circuit blood appears bright red in the drainage limb. Moving the return cannula tip farther from the drainage tip would most likely reduce:",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "On VV ECMO, oxygenation depends mainly on circuit blood flow relative to cardiac output, FdO2, and hemoglobin; sweep primarily controls CO2 removal.",
+    "options": [
+      "Increase sweep gas flow to 8 L/min",
+      "Increase ECMO blood flow and consider transfusion",
+      "Decrease ECMO blood flow to reduce recirculation injury",
+      "Increase ventilator FiO2 only and recheck in 24 hours"
+    ],
+    "text": "A patient on VV ECMO at 3.0 L/min blood flow, FdO2 1.0, and sweep 4 L/min has PaO2 52 mmHg and PaCO2 38 mmHg. Hemoglobin is 7.1 g/dL and native cardiac output is rising. The best next step to improve oxygenation is:",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Sweep gas flow across the membrane determines CO2 clearance; increasing sweep lowers PaCO2 with little direct effect on oxygenation.",
+    "options": [
+      "Decrease sweep gas flow",
+      "Increase FdO2 from 0.8 to 1.0",
+      "Increase sweep gas flow",
+      "Decrease ECMO blood flow"
+    ],
+    "text": "A VV ECMO patient has PaCO2 68 mmHg and pH 7.24 with PaO2 74 mmHg. Blood flow and FdO2 are unchanged. Which adjustment best targets the abnormality?",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Rest settings minimize ventilator-induced lung injury while moderate PEEP prevents complete derecruitment during ECMO support.",
+    "options": [
+      "Tidal volume 10 mL/kg, rate 30/min, PEEP 0 cm H2O",
+      "FiO2 1.0 and plateau pressure 35 cm H2O to keep the lung fully open",
+      "No ventilator support and immediate extubation in all cases",
+      "Lung-rest settings: low rate, low driving pressure, moderate PEEP (about 10 cm H2O), and reduced FiO2"
+    ],
+    "text": "Which ventilator strategy is most appropriate once VV ECMO provides full gas exchange in severe ARDS?",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Both aPTT and anti-Xa are subtherapeutic and visible circuit clot confirms under-anticoagulation, so the heparin dose should be increased.",
+    "options": [
+      "Increase the heparin infusion and recheck levels",
+      "Stop heparin because clot in the circuit is expected",
+      "Give protamine",
+      "Decrease the heparin infusion to reduce hemolysis"
+    ],
+    "text": "A patient on heparinized ECMO has an aPTT of 44 seconds (institutional ECMO target 60-80 seconds), anti-Xa 0.18 IU/mL, and new clot strands in the oxygenator. The best action is:",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Traditional ELSO-guided ECMO anticoagulation targets an ACT of roughly 180-220 seconds, with many centers using 160-220 seconds depending on bleeding risk.",
+    "options": [
+      "100-120 seconds",
+      "160-220 seconds",
+      "300-400 seconds",
+      "Greater than 480 seconds"
+    ],
+    "text": "Which ACT range is most commonly targeted for a patient on ECMO receiving systemic heparin?",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Rising plasma-free hemoglobin and LDH with dark urine indicate hemolysis, most often from thrombus in the pump or oxygenator or from high negative inlet pressures.",
+    "options": [
+      "Excessive sweep gas flow",
+      "Low FdO2",
+      "Intravascular hemolysis from circuit or cannula thrombosis / excessive negative drainage pressure",
+      "Therapeutic anticoagulation"
+    ],
+    "text": "On ECMO day 4, plasma-free hemoglobin rises from 8 to 85 mg/dL, LDH doubles, urine turns dark, and pump inlet pressures become more negative. The most likely cause is:",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "In Harlequin syndrome, recovering native cardiac output from failing lungs supplies the arch and upper body with hypoxemic blood while retrograde ECMO flow perfuses the lower body.",
+    "options": [
+      "Recirculation on VV ECMO",
+      "Oxygenator failure",
+      "ECCO2R effect",
+      "Harlequin (north-south) syndrome from native lungs ejecting deoxygenated blood to the upper body"
+    ],
+    "text": "A patient on peripheral femoral VA ECMO recovers native left ventricular function. The right radial PaO2 is 48 mmHg while the post-oxygenator PaO2 is 320 mmHg and lower-body saturation is 98%. This is:",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "A large arterial return cannula can obstruct distal flow; a distal perfusion cannula shunts oxygenated blood to the leg to prevent limb ischemia.",
+    "options": [
+      "A distal perfusion cannula placed in the superficial femoral artery",
+      "Increasing sweep gas flow",
+      "Lowering the ACT target below 140 seconds",
+      "Switching FdO2 to 0.21"
+    ],
+    "text": "Six hours after femoral arterial cannulation for VA ECMO, the cannulated leg is cool, pale, and has no Doppler pulse. The intervention designed to prevent this complication is:",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "A successful sweep-off trial on acceptable ventilator settings demonstrates native lung recovery sufficient to consider VV decannulation.",
+    "options": [
+      "The patient has failed the trial and needs VA ECMO",
+      "The native lungs can likely sustain gas exchange and decannulation can be considered",
+      "Sweep should be increased to 10 L/min permanently",
+      "The oxygenator has failed"
+    ],
+    "text": "During a VV ECMO weaning trial, sweep gas is turned off for 3 hours while blood flow and FdO2 continue. On ventilator settings of FiO2 0.5 and PEEP 10 cm H2O, ABG shows pH 7.38, PaCO2 42 mmHg, and PaO2 88 mmHg. This result indicates:",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "ECPR is favored for witnessed, refractory shockable arrests with immediate high-quality CPR, limited low-flow time, and a potentially reversible cause.",
+    "options": [
+      "Unwitnessed arrest, 45 minutes without CPR, fixed dilated pupils, lactate 18 mmol/L",
+      "Asystole for 60 minutes with known metastatic cancer",
+      "Refractory VF arrest, immediate bystander CPR, 35 minutes of high-quality CPR, age 54, no major comorbidity",
+      "Arrest after 3 days of septic shock with multiorgan failure"
+    ],
+    "text": "Which witnessed arrest patient is the best candidate for extracorporeal CPR (ECPR)?",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "OI = (mean airway pressure x FiO2 x 100) / PaO2 = (18 x 1.0 x 100) / 45 = 40, a value that historically supports ECMO consideration in neonatal respiratory failure.",
+    "options": [
+      "10",
+      "25",
+      "56",
+      "40"
+    ],
+    "text": "A term neonate with congenital diaphragmatic hernia on FiO2 1.0 has mean airway pressure 18 cm H2O and postductal PaO2 45 mmHg. The oxygenation index is:",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "MAS with PPHN refractory to maximal therapy, including iNO and high-frequency ventilation, with sustained OI >40 is a classic neonatal ECMO indication.",
+    "options": [
+      "Evaluation for neonatal ECMO",
+      "Discontinue inhaled nitric oxide and use FiO2 0.21",
+      "Start ECCO2R at adult low flow only",
+      "Extubate to room air"
+    ],
+    "text": "A term infant with meconium aspiration syndrome and persistent pulmonary hypertension remains hypoxemic with OI persistently above 40 despite high-frequency ventilation and inhaled nitric oxide. The next step is:",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "ECMO is not offered when recovery is not reasonably possible, such as devastating irreversible brain injury or end-stage disease without a bridge destination.",
+    "options": [
+      "ARDS for 3 days on high ventilator settings",
+      "Irreversible brain injury with no reasonable recovery",
+      "Cardiogenic shock after MI",
+      "Neonatal PPHN refractory to iNO"
+    ],
+    "text": "Which condition is generally a contraindication to ECMO under ELSO-style selection criteria?",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "ECMO bleeding is often multifactorial; correcting thrombocytopenia and low fibrinogen while reducing anticoagulation and seeking a surgical source is standard.",
+    "options": [
+      "Protamine to fully normalize all coagulation tests in every case",
+      "Increasing pump speed to improve platelet function",
+      "Transfusion of platelets and cryoprecipitate to correct thrombocytopenia and hypofibrinogenemia",
+      "Increasing sweep gas to correct coagulopathy"
+    ],
+    "text": "A bleeding ECMO patient has platelet count 42,000/microL, fibrinogen 110 mg/dL, and oozing from cannula sites. In addition to surgical evaluation and holding/reducing heparin, appropriate support includes:",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Neonatal femoral vessels cannot accommodate cannulas large enough for full ECMO flows, so the right neck vessels are the standard access in this population.",
+    "options": [
+      "Neonatal femoral vessels are too large",
+      "The carotid provides worse cerebral perfusion",
+      "Sweep gas works only through neck cannulas",
+      "Neonatal femoral vessels are too small for adequate-flow cannulas"
+    ],
+    "text": "Why is neck (right carotid artery and internal jugular vein) cannulation commonly used for VA ECMO in neonates rather than femoral cannulation?",
+    "topicId": 12
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Air bubbles, clot, or compliant tubing cause overdamping: blunted systolic, narrowed pulse pressure, and a flush test with few oscillations; MAP is least affected.",
+    "options": [
+      "Overdamped, falsely lowering systolic and raising diastolic pressure while MAP stays relatively accurate",
+      "Underdamped, falsely raising systolic pressure",
+      "Perfectly calibrated with a normal square-wave test",
+      "Disconnected from the transducer"
+    ],
+    "text": "An arterial line shows systolic 88 mmHg and diastolic 62 mmHg, but cuff MAP is 78 mmHg and the waveform looks slurred with a slow upstroke. A fast-flush test produces one small oscillation before returning to baseline. The system is most likely:",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Normal CVP is about 2-8 mmHg; a markedly elevated CVP with hypotension suggests acute right ventricular pressure overload or obstructive physiology.",
+    "options": [
+      "CVP 3 mmHg with flat neck veins",
+      "CVP 22 mmHg with distended neck veins and hypotension",
+      "CVP 7 mmHg in a stable patient",
+      "CVP 0 mmHg after diuresis"
+    ],
+    "text": "Which central venous pressure value and context best suggest acute right-sided pressure overload, such as massive pulmonary embolism?",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "SVR = [(MAP - CVP) / CO] x 80 = [(70 - 10) / 5] x 80 = 960 dynes-sec/cm5, within the normal range of about 800-1,200.",
+    "options": [
+      "640 dynes-sec/cm5",
+      "1,280 dynes-sec/cm5",
+      "960 dynes-sec/cm5",
+      "160 dynes-sec/cm5"
+    ],
+    "text": "Calculate systemic vascular resistance: MAP 70 mmHg, CVP 10 mmHg, cardiac output 5.0 L/min.",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "PVR = [(mean PAP - PAWP) / CO] x 80 = [(35 - 10) / 5] x 80 = 400 dynes-sec/cm5, elevated above the normal <250.",
+    "options": [
+      "200 dynes-sec/cm5",
+      "720 dynes-sec/cm5",
+      "80 dynes-sec/cm5",
+      "400 dynes-sec/cm5"
+    ],
+    "text": "Calculate pulmonary vascular resistance: mean PAP 35 mmHg, PAWP 10 mmHg, cardiac output 5.0 L/min.",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "CI = CO / BSA = 6.0 / 2.0 = 3.0 L/min/m2; SV = CO / HR = 6,000 mL / 100 = 60 mL.",
+    "options": [
+      "CI 3.0 L/min/m2, SV 60 mL",
+      "CI 12.0 L/min/m2, SV 30 mL",
+      "CI 3.0 L/min/m2, SV 120 mL",
+      "CI 1.5 L/min/m2, SV 60 mL"
+    ],
+    "text": "A patient has cardiac output 6.0 L/min and body surface area 2.0 m2. Heart rate is 100/min. The cardiac index and stroke volume are:",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "High filling pressures with low output and compensatory high SVR define cardiogenic shock, the 'cold and wet' profile.",
+    "options": [
+      "Distributive (septic) shock",
+      "Cardiogenic shock: cold and wet",
+      "Hypovolemic shock: cold and dry",
+      "Obstructive shock from tension pneumothorax"
+    ],
+    "text": "A hypotensive patient has cool extremities, PAWP 28 mmHg, cardiac index 1.7 L/min/m2, and SVR 1,900 dynes-sec/cm5. This profile is classic for:",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "High output with very low SVR and low-normal filling pressures is the classic early septic/distributive profile.",
+    "options": [
+      "Cardiogenic shock",
+      "Hypovolemic shock",
+      "Distributive (septic) shock",
+      "Obstructive shock"
+    ],
+    "text": "A febrile patient with pneumonia has warm extremities, blood pressure 84/48 mmHg, cardiac index 4.6 L/min/m2, PAWP 9 mmHg, and SVR 420 dynes-sec/cm5. This profile indicates:",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Low right- and left-sided filling pressures with low output and high SVR indicate hypovolemic shock.",
+    "options": [
+      "Distributive shock",
+      "Cardiogenic shock",
+      "Obstructive shock",
+      "Hypovolemic shock"
+    ],
+    "text": "After major hemorrhage, a patient has CVP 1 mmHg, PAWP 4 mmHg, cardiac index 1.9 L/min/m2, and SVR 1,700 dynes-sec/cm5 with cold extremities. This is:",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Pericardial constraint equalizes diastolic pressures across chambers, a hallmark catheter finding in tamponade (obstructive shock).",
+    "options": [
+      "Equalization of diastolic pressures: RAP, RV diastolic, PA diastolic, and PAWP within about 5 mmHg of each other",
+      "PAWP much lower than RAP",
+      "Very high cardiac output with low SVR",
+      "Isolated low CVP"
+    ],
+    "text": "In cardiac tamponade, which pulmonary artery catheter finding is most characteristic?",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "By the Fick relationship, with SaO2, hemoglobin, and VO2 constant, a falling SvO2 signals falling cardiac output and greater tissue extraction.",
+    "options": [
+      "Cardiac output has increased markedly",
+      "Cardiac output has fallen, increasing peripheral oxygen extraction",
+      "The patient no longer extracts oxygen",
+      "Hemoglobin has doubled"
+    ],
+    "text": "A patient's SvO2 falls from 68% to 48% while SaO2, hemoglobin, and oxygen consumption are unchanged. The most likely explanation is:",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "ScvO2 reflects upper-body venous return from an SVC catheter and is typically a few points higher than pulmonary artery SvO2; both trend oxygen supply-demand balance.",
+    "options": [
+      "ScvO2 is sampled in the pulmonary artery",
+      "SvO2 is sampled from a central line in the superior vena cava",
+      "ScvO2 is measured in the SVC/right atrium and normally runs slightly higher than true mixed venous SvO2 from the pulmonary artery",
+      "They are always numerically identical"
+    ],
+    "text": "Which statement correctly compares ScvO2 and SvO2?",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "CO = VO2 / (CaO2 - CvO2) = 250 mL/min / 50 mL/L = 5.0 L/min (content difference of 5 mL/dL equals 50 mL/L).",
+    "options": [
+      "2.5 L/min",
+      "10.0 L/min",
+      "1.25 L/min",
+      "5.0 L/min"
+    ],
+    "text": "Using the Fick principle, calculate cardiac output: VO2 250 mL/min, arterial oxygen content 20 mL/dL, mixed venous oxygen content 15 mL/dL.",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Tricuspid regurgitation and intracardiac shunts distort indicator transit through the right heart, making thermodilution outputs inaccurate.",
+    "options": [
+      "Severe tricuspid regurgitation or an intracardiac shunt",
+      "Sinus rhythm at 80/min",
+      "A properly wedged balloon",
+      "Normal right ventricular function"
+    ],
+    "text": "Thermodilution cardiac output measurements are most unreliable in the presence of:",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "PPV above about 13% under controlled ventilation, sinus rhythm, and adequate tidal volume predicts fluid responsiveness.",
+    "options": [
+      "The patient will not respond to fluids",
+      "The patient is likely fluid responsive",
+      "Severe aortic stenosis",
+      "A need to stop all vasopressors"
+    ],
+    "text": "In a mechanically ventilated patient in sinus rhythm with closed chest and tidal volume 8 mL/kg, a pulse pressure variation of 18% most likely indicates:",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "A reversible autotransfusion from passive leg raising that raises CO by >=10% predicts a positive response to a fluid bolus.",
+    "options": [
+      "Irreversible myocardial failure",
+      "The patient needs immediate diuresis",
+      "The patient is likely fluid responsive",
+      "SVR is the only problem"
+    ],
+    "text": "A passive leg raise increases cardiac output from 4.2 to 4.8 L/min (about 14%) in a hypotensive patient. This suggests:",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Diastolic inflation displaces blood toward the coronary arteries, and pre-systolic deflation lowers afterload, together improving oxygen supply while reducing myocardial demand.",
+    "options": [
+      "Inflate during systole and deflate during diastole",
+      "Inflate continuously for 1 minute each hour",
+      "Deflate at the dicrotic notch",
+      "Inflate at the dicrotic notch (start of diastole) to augment coronary perfusion and deflate just before systole to reduce afterload"
+    ],
+    "text": "For an intra-aortic balloon pump, correct timing is:",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "DO2 = CO x CaO2 x 10 = 5.0 x 20 x 10 = 1,000 mL/min, the normal resting value.",
+    "options": [
+      "Approximately 1,000 mL/min",
+      "Approximately 200 mL/min",
+      "Approximately 500 mL/min",
+      "Approximately 100 mL/min"
+    ],
+    "text": "Calculate oxygen delivery (DO2): cardiac output 5.0 L/min, hemoglobin 15 g/dL, SaO2 98%, PaO2 95 mmHg (CaO2 approximately 20 mL/dL).",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "O2ER = VO2 / DO2 = 225 / 900 = 25%, the normal resting extraction ratio; ratios approaching 50-60% signal supply dependence.",
+    "options": [
+      "75%",
+      "25%",
+      "4%",
+      "100%"
+    ],
+    "text": "A patient has DO2 900 mL/min and VO2 225 mL/min. The oxygen extraction ratio is:",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Large v waves in the wedge tracing reflect systolic regurgitant flow into the left atrium, classically from papillary muscle rupture causing acute mitral regurgitation.",
+    "options": [
+      "Normal mitral valve function",
+      "Tricuspid stenosis",
+      "Acute severe mitral regurgitation",
+      "Hypovolemia"
+    ],
+    "text": "On a PAWP tracing, giant v waves during balloon occlusion in a patient with acute dyspnea after MI most strongly suggest:",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "End-expiration is the standard reading point because pleural pressure effects on measured vascular pressures are smallest and most consistent then.",
+    "options": [
+      "At peak inspiration on the ventilator",
+      "Only during a Valsalva maneuver",
+      "Averaged randomly over the whole cycle",
+      "At end-expiration, when intrathoracic pressure is closest to atmospheric"
+    ],
+    "text": "When should PAWP and other vascular pressures from a pulmonary artery catheter be read to minimize respiratory artifact?",
+    "topicId": 13
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Acute hypercapnic respiratory failure with respiratory acidosis despite oxygen is a classic indication for bilevel NIV if the patient can protect the airway. Intubation is reserved for NIV failure, inability to protect the airway, or instability.",
+    "options": [
+      "Start bilevel NIV and titrate to reduce work of breathing",
+      "Intubate immediately for hypercapnia alone",
+      "Increase oxygen to target SpO2 98-100%",
+      "Give IV bicarbonate to correct pH to 7.40"
+    ],
+    "text": "A 68-year-old with COPD presents with increased dyspnea, RR 32, SpO2 88% on 2 L/min, and ABG pH 7.28, PaCO2 68 mmHg, PaO2 58 mmHg, HCO3 31 mEq/L. He is drowsy but arousable and protecting his airway. What is the most appropriate next step?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "In COPD at risk for hypercapnia, controlled oxygen targeting 88-92% reduces worsening hypercapnia from V/Q changes and the Haldane effect. Oxygen should be titrated down, not stopped abruptly if hypoxemia would recur.",
+    "options": [
+      "Stop all oxygen immediately",
+      "Reduce oxygen to target SpO2 88-92% and recheck ABG",
+      "Start high-flow nasal cannula at FiO2 0.60",
+      "Encourage deep breathing and reassess in 4 hours"
+    ],
+    "text": "A 72-year-old COPD patient on home oxygen arrives with SpO2 97% on 4 L/min and ABG pH 7.31, PaCO2 62 mmHg, PaO2 112 mmHg. He is more somnolent than baseline. What should the therapist do first?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "The elevated PaCO2 with a near-normal pH and elevated bicarbonate indicates chronic CO2 retention with renal compensation. The PaO2 of 52 mmHg also shows significant hypoxemia.",
+    "options": [
+      "Acute uncompensated respiratory acidosis",
+      "Metabolic alkalosis with respiratory compensation",
+      "Chronic compensated respiratory acidosis with hypoxemia",
+      "Normal ABG for a patient with COPD"
+    ],
+    "text": "A COPD exacerbation patient has ABG on room air: pH 7.36, PaCO2 58 mmHg, PaO2 52 mmHg, HCO3 32 mEq/L. How is this best interpreted?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "In a severe asthma exacerbation PaCO2 should be low from hyperventilation; a normal or rising PaCO2 with silent chest signals fatigue and impending failure. This patient needs escalation, continuous bronchodilators, systemic steroids, magnesium consideration, and close monitoring for intubation.",
+    "options": [
+      "Improvement in ventilation",
+      "A normal finding in severe asthma",
+      "Metabolic compensation for lactic acidosis",
+      "Fatigue and impending respiratory failure in severe obstruction"
+    ],
+    "text": "A 24-year-old with asthma has RR 36, SpO2 89% on room air, speaks in single words, has a silent chest, and ABG PaCO2 48 mmHg. Inhaled bronchodilators have produced minimal improvement. What does the PaCO2 most strongly indicate?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "In obstructive disease, incomplete exhalation causes air trapping and auto-PEEP, reducing venous return and causing hypotension. Management includes disconnecting briefly if severe, prolonging expiratory time, lowering rate, and tolerating hypercapnia.",
+    "options": [
+      "Dynamic hyperinflation and auto-PEEP from air trapping",
+      "Mainstem intubation",
+      "Tension pneumothorax from barotrauma only",
+      "Endotracheal tube obstruction by mucus"
+    ],
+    "text": "A 19-year-old with severe asthma exacerbation is intubated for exhaustion. Ventilator alarms show high peak pressures and the patient becomes hypotensive after intubation. Breath sounds are diminished and expiratory flow does not return to zero before the next breath. What is the most likely cause?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Berlin moderate ARDS is PaO2/FiO2 >100 to 200 mmHg with PEEP or CPAP at least 5 cmH2O, bilateral opacities within one week of an insult, and respiratory failure not fully explained by cardiac failure. A ratio of 145 is moderate.",
+    "options": [
+      "Mild ARDS",
+      "Moderate ARDS",
+      "Severe ARDS",
+      "Not ARDS because PEEP is required"
+    ],
+    "text": "A patient 24 hours after sepsis onset has bilateral infiltrates on chest X-ray, PaO2/FiO2 145 on PEEP 10 cmH2O, and no evidence of cardiogenic edema. How is this classified by the Berlin definition?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "ARDSNet lung-protective ventilation starts at 6 mL/kg predicted body weight and adjusts to keep plateau pressure at or below 30 cmH2O. Using actual body weight or 10 mL/kg increases volutrauma risk.",
+    "options": [
+      "700 mL (10 mL/kg PBW)",
+      "560 mL (8 mL/kg PBW)",
+      "420 mL (6 mL/kg PBW)",
+      "280 mL (4 mL/kg PBW) for all patients regardless of plateau pressure"
+    ],
+    "text": "A 70-kg predicted body weight patient with ARDS is receiving volume control ventilation. Which initial tidal volume best follows lung-protective ventilation?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "The ARDSNet table pairs higher FiO2 requirements with higher PEEP to recruit alveoli and allow FiO2 reduction. Changes require monitoring oxygenation, plateau pressure, compliance, and blood pressure.",
+    "options": [
+      "Decrease PEEP to 5 to improve compliance",
+      "Decrease FiO2 first and leave PEEP unchanged for 24 hours",
+      "Extubate to high-flow oxygen",
+      "Increase PEEP per the table while monitoring plateau pressure and hemodynamics"
+    ],
+    "text": "A patient with moderate-severe ARDS has PaO2 62 mmHg on FiO2 0.70 and PEEP 10 cmH2O. Using the ARDSNet PEEP/FiO2 table approach, what is the appropriate action?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "In severe ARDS with PaO2/FiO2 below 150, early prolonged prone positioning improved mortality in the PROSEVA trial. Sessions are typically at least 16 hours with careful attention to lines, tubes, and pressure areas.",
+    "options": [
+      "Early prolonged prone positioning sessions of at least 16 hours",
+      "High-frequency oscillatory ventilation as first-line rescue",
+      "Routine recruitment maneuvers every hour",
+      "Increasing tidal volume to normalize PaCO2"
+    ],
+    "text": "A patient with severe ARDS has PaO2/FiO2 85 despite FiO2 1.0, PEEP 14 cmH2O, low tidal volumes, and neuromuscular blockade for 12 hours. He remains hemodynamically stable. What intervention has shown mortality benefit in this setting?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Early continuous neuromuscular blockade for 48 hours in severe ARDS improved outcomes in ACURASYS and can reduce dyssynchrony and ventilator-induced lung injury. Adequate sedation and analgesia must be ensured before and during paralysis.",
+    "options": [
+      "No paralysis under any circumstance in ARDS",
+      "Early continuous neuromuscular blockade infusion",
+      "Paralysis only after 7 days of ventilation",
+      "Neuromuscular blockade without adequate sedation"
+    ],
+    "text": "A patient with severe ARDS in the first 24 hours has ventilator dyssynchrony, plateau pressure 32 cmH2O, and PaO2/FiO2 110 despite deep sedation and lung-protective settings. What adjunct is most supported for the first 48 hours?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "CURB-65 gives one point each for confusion, urea >7 mmol/L, RR at least 30, low blood pressure, and age at least 65 — this patient scores 4. Scores of 3 or more indicate severe pneumonia with high mortality and need for hospital, often ICU, evaluation.",
+    "options": [
+      "Score 1, suitable for home treatment",
+      "Score 2, consider brief observation only",
+      "Score 4, severe pneumonia needing hospital and ICU consideration",
+      "Score 0 because age is not counted"
+    ],
+    "text": "A 78-year-old with community-acquired pneumonia has confusion, urea 8.5 mmol/L, RR 32, and BP 88/54 mmHg. What is his CURB-65 score and implication?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Pneumonia arising more than 48 hours after intubation is VAP. Prompt respiratory and blood cultures without delaying antibiotics, plus empiric coverage guided by local antibiogram and multidrug-resistance risk, are central to care.",
+    "options": [
+      "Hospital-acquired pneumonia, antibiotics can wait 72 hours",
+      "Ventilator-associated pneumonia, but cultures should never be obtained",
+      "Atelectasis only, no workup needed",
+      "Ventilator-associated pneumonia; obtain cultures promptly and start timely empiric therapy covering resistant organisms per risk factors"
+    ],
+    "text": "A ventilated patient on day 6 develops fever 38.9°C, purulent secretions, a new infiltrate, and PaO2/FiO2 falling from 280 to 190. Sputum is obtained and antibiotics started. What diagnosis and principle are most correct?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "With high clinical probability for PE, imaging with CTPA should not be delayed and empiric anticoagulation is indicated unless bleeding risk prohibits it. D-dimer is not used to exclude PE in high-probability patients.",
+    "options": [
+      "Order CT pulmonary angiography and start anticoagulation unless contraindicated",
+      "Order D-dimer and withhold all treatment until it returns",
+      "Discharge with reassurance because pain is post-operative",
+      "Order ventilation scan only and avoid anticoagulation"
+    ],
+    "text": "A 55-year-old 3 days post total knee replacement has sudden dyspnea, tachycardia 118, pleuritic pain, and a swollen operated leg. Wells score is high probability for PE. What is the most appropriate next step?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "In low or intermediate probability patients, a negative high-sensitivity D-dimer effectively excludes PE without imaging. D-dimer is sensitive but not specific, so a positive result requires imaging and does not itself confirm PE.",
+    "options": [
+      "PE is confirmed and thrombolysis is needed",
+      "PE is effectively excluded and CTPA is not routinely needed",
+      "D-dimer negative means anticoagulation for 6 months",
+      "A positive D-dimer would have confirmed PE"
+    ],
+    "text": "A 30-year-old with pleuritic chest pain, RR 20, HR 92, SpO2 98% on room air, no leg symptoms, no prior VTE, and no hemoptysis has low clinical probability for PE. D-dimer is negative. What is the best interpretation?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Hemodynamically unstable (massive/high-risk) PE with RV dysfunction is an indication for systemic thrombolysis when bleeding risk allows. Anticoagulation alone is insufficient in obstructive shock from PE.",
+    "options": [
+      "Oral anticoagulation alone and discharge to ward",
+      "No anticoagulation because blood pressure is low",
+      "Systemic thrombolysis in addition to anticoagulation and supportive care",
+      "Antibiotics for presumed septic shock"
+    ],
+    "text": "A patient with confirmed massive PE has BP 78/46 mmHg, HR 124, SpO2 86%, and echocardiographic right ventricular dilation and dysfunction. There is no absolute contraindication to thrombolysis. What therapy is indicated?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "PE obstructs perfusion to ventilated alveoli, increasing alveolar dead space and V/Q mismatch, which causes hypoxemia and compensatory hyperventilation with hypocapnia. The widened A-a gradient reflects V/Q inequality.",
+    "options": [
+      "Increased physiologic dead space from ventilated but underperfused alveoli",
+      "Decreased dead space causing CO2 retention",
+      "Pure hypoventilation causing hypercapnia",
+      "Metabolic acidosis causing hypoxemia"
+    ],
+    "text": "A patient with acute PE has ABG pH 7.48, PaCO2 28 mmHg, PaO2 62 mmHg, and an increased alveolar-arterial gradient. What physiologic change best explains these findings?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "CF care centers on daily airway clearance, nutrition, and prompt treatment of exacerbations with antibiotics directed at prior sputum organisms such as Pseudomonas. Inhaled therapies and CFTR modulators are added per genotype and specialist plan.",
+    "options": [
+      "Airway clearance therapy and targeted anti-pseudomonal antibiotics during exacerbation",
+      "Avoid all airway clearance during exacerbation",
+      "Long-term systemic steroids for all patients",
+      "Fluid restriction to reduce secretions"
+    ],
+    "text": "A 16-year-old with cystic fibrosis has chronic productive cough, FEV1 62% predicted, pancreatic insufficiency, and a new exacerbation with increased sputum and weight loss. Sputum previously grew Pseudomonas aeruginosa. What is a cornerstone of chronic airway clearance and exacerbation care?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Massive hemoptysis in CF is life-threatening from airway obstruction and asphyxiation. Priorities are airway protection, positioning the bleeding side down if known, oxygen, and urgent hospital, bronchial artery embolization, and specialist involvement.",
+    "options": [
+      "Encourage vigorous coughing and discharge home",
+      "Position with the bleeding lung dependent if known, protect the airway, and seek urgent specialist/interventional care",
+      "Start airway clearance with hypertonic saline immediately in clinic",
+      "Give thrombolytics for presumed PE without imaging"
+    ],
+    "text": "An adult with cystic fibrosis develops acute hemoptysis of about 300 mL in 24 hours, SpO2 90%, and increased work of breathing. What is the priority action?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Progressive dyspnea, dry cough, bibasal crackles, clubbing, restrictive physiology with reduced DLCO, and a UIP pattern with honeycombing are characteristic of idiopathic pulmonary fibrosis. Evaluation excludes secondary causes and considers antifibrotic therapy.",
+    "options": [
+      "COPD with emphysema",
+      "Acute bacterial pneumonia",
+      "Idiopathic pulmonary fibrosis",
+      "Cardiogenic pulmonary edema"
+    ],
+    "text": "A 64-year-old never-smoker has progressive dyspnea, dry cough, bibasal crackles, clubbing, and HRCT showing usual interstitial pneumonia pattern with honeycombing. Spirometry shows FVC 58% predicted and DLCO 42% predicted. What is the most likely diagnosis?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Fibrotic thickening of the alveolar-capillary membrane and V/Q mismatch cause hypoxemia that worsens with exercise as transit time falls and diffusion limitation becomes more apparent. PaCO2 is often low from hyperventilation until late disease.",
+    "options": [
+      "Hypoventilation as the primary mechanism",
+      "Diffusion limitation and V/Q mismatch worsened by exercise",
+      "Right-to-left intracardiac shunt only",
+      "Carbon monoxide poisoning"
+    ],
+    "text": "A patient with pulmonary fibrosis has resting SpO2 94% but desaturates to 84% walking, with DLCO severely reduced. ABG shows PaO2 58 mmHg and PaCO2 34 mmHg. What best explains the hypoxemia?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Light's criteria use pleural and serum protein and LDH to classify effusions as exudative or transudative, guiding workup for infection, malignancy, and other causes. Large-volume thoracentesis is typically limited and monitored to reduce re-expansion pulmonary edema risk.",
+    "options": [
+      "Diagnostic thoracentesis with fluid studies helps distinguish exudate from transudate using Light's criteria",
+      "All effusions are transudates in heart failure, so sampling is never needed",
+      "Large-volume removal should exceed 3 L rapidly in all cases",
+      "Pleural fluid analysis cannot guide further workup"
+    ],
+    "text": "A 70-year-old with heart failure and malignancy has a large pleural effusion, dyspnea, and mediastinal shift away from the effusion. Thoracentesis fluid is bloody with high protein consistent with exudate. After therapeutic thoracentesis he improves. What principle is correct?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Continuous bubbling in the water seal indicates an air leak from the patient or system, and absent tidaling can signal obstruction or lung re-expansion issues. The system should be checked for loose connections and the provider notified; tubes are not routinely clamped.",
+    "options": [
+      "Normal function, clamp the tube for transport",
+      "A persistent air leak or system problem; check connections and notify the provider promptly",
+      "Remove the chest tube immediately at the bedside",
+      "Increase suction without assessment"
+    ],
+    "text": "A patient with a chest tube for pneumothorax has continuous bubbling in the water-seal chamber, absent tidaling, and increasing subcutaneous emphysema. What should the therapist suspect and do?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Pulmonary TB presents with chronic cough, systemic symptoms, and often upper-lobe cavitation, and requires airborne isolation in a negative-pressure room. Diagnosis uses sputum AFB, culture, and NAAT, with mandatory public health reporting.",
+    "options": [
+      "No isolation because TB is not airborne",
+      "Droplet precautions and a single sputum Gram stain",
+      "Airborne isolation, sputum AFB smears/culture and nucleic acid testing, and public health notification",
+      "Start bronchodilators and reassess in 3 months"
+    ],
+    "text": "A 42-year-old recent immigrant has 6 weeks of cough, night sweats, weight loss, hemoptysis, and a cavitary upper-lobe lesion on chest X-ray. What precautions and testing are most appropriate?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "A falling ROX index, high FiO2 requirement, tachypnea, and fatigue on high-flow predict failure and risk delayed intubation harm. Timely intubation with lung-protective ventilation and ARDS management is indicated when noninvasive support is failing.",
+    "options": [
+      "Continue high-flow indefinitely regardless of deterioration",
+      "Reduce flow to improve comfort and reassess tomorrow",
+      "Give only oral antibiotics and avoid escalation",
+      "Prepare for timely intubation and lung-protective ventilation rather than delaying for prolonged failed noninvasive trial"
+    ],
+    "text": "A patient with severe COVID-19 pneumonia is on high-flow nasal cannula at 60 L/min, FiO2 0.90, SpO2 88%, RR 34, and ROX index falling over 4 hours. He is tiring. What is the most appropriate course?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "A spiculated mass in a smoker with systemic symptoms is highly suspicious for lung cancer and requires tissue diagnosis and staging to guide treatment. Therapy depends on histology and stage and should not start without pathology except in rare emergencies.",
+    "options": [
+      "Tissue diagnosis with biopsy/bronchoscopy and staging evaluation",
+      "Reassure that spiculated masses are always benign",
+      "Start chemotherapy without pathology",
+      "Repeat chest X-ray in 2 years only"
+    ],
+    "text": "A 62-year-old long-term smoker has weight loss, hemoptysis, a 3.5-cm spiculated right upper lobe mass, and enlarged hilar nodes on CT. What is the most important next diagnostic step?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Facial and upper extremity swelling with venous distention from mediastinal compression is SVC syndrome, most often from malignancy. It requires urgent staging, tissue diagnosis when feasible, and oncology-directed therapy, with endovascular stenting for severe symptoms.",
+    "options": [
+      "Tumor lysis syndrome, treat with fluids only",
+      "Superior vena cava syndrome, an oncologic urgency requiring prompt evaluation and treatment of the cause",
+      "Pleural effusion requiring immediate chest tube in all cases",
+      "Hypercalcemia causing polyuria as the main airway issue"
+    ],
+    "text": "A patient with advanced lung cancer develops acute dyspnea, facial and arm swelling, and distended neck veins. CT shows mediastinal mass compressing the superior vena cava. What syndrome and priority are present?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Progressive neuromuscular weakness in ALS causes hypoventilation, nocturnal desaturation, and hypercapnia; NIV prolongs survival and improves quality of life when started for symptoms, falling FVC, or hypercapnia. Cough assistance and advance care planning are also essential.",
+    "options": [
+      "No ventilatory support until complete apnea occurs",
+      "Supplemental oxygen alone to correct hypercapnia",
+      "Noninvasive ventilation, especially nocturnally, with cough-assist and secretion management",
+      "Tracheostomy is mandatory for every ALS patient at diagnosis"
+    ],
+    "text": "A 58-year-old with ALS has FVC falling from 68% to 38% predicted, weak cough, morning headaches, and ABG showing daytime PaCO2 52 mmHg. What intervention is most appropriate to discuss and initiate?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Bulbar weakness with FVC near 15 mL/kg and NIF weaker than -20 to -30 cmH2O signals impending respiratory failure in myasthenic crisis, even if SpO2 is preserved. ICU monitoring and timely intubation, plus immunotherapy, are required.",
+    "options": [
+      "Discharge with oral pyridostigmine increase only",
+      "Reassure because SpO2 is 97% on room air",
+      "Delay monitoring until PaCO2 rises above 80 mmHg",
+      "Admit to ICU for close monitoring and prepare for intubation for myasthenic crisis"
+    ],
+    "text": "A 34-year-old with myasthenia gravis develops dysphagia, weak voice, RR 28, FVC 0.9 L (15 mL/kg), and negative inspiratory force -18 cmH2O. What is the best action?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Severe CAP with shock requires ICU care and timely empiric antibiotics after cultures, typically a beta-lactam plus macrolide or respiratory fluoroquinolone regimen per guidelines. Delay worsens outcomes in severe infection.",
+    "options": [
+      "Start timely empiric antibiotics covering typical and atypical pathogens per severity and local guidelines",
+      "Withhold antibiotics until culture results finalize in 48-72 hours",
+      "Use antiviral therapy alone for bacterial CAP",
+      "Avoid ICU admission because vasopressors indicate fluid overload"
+    ],
+    "text": "A 66-year-old with CAP is hypoxemic, has multilobar infiltrates, and requires vasopressors after fluids. Sputum and blood cultures are drawn. Which additional CAP principle is correct?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "VAP prevention includes head-of-bed elevation 30-45 degrees, oral care, subglottic suction where appropriate, adequate cuff pressure, daily sedation interruption and breathing trials, and hand hygiene. Routine circuit changes are not recommended.",
+    "options": [
+      "Keeping the head of bed flat to improve perfusion",
+      "Maintaining endotracheal cuff pressure and elevating head of bed 30-45 degrees when not contraindicated",
+      "Routine daily chest X-rays to prevent pneumonia",
+      "Changing ventilator circuits every 8 hours"
+    ],
+    "text": "A ventilated ICU patient is at high VAP risk on day 4. Which bundle element is evidence-based for VAP prevention?",
+    "topicId": 14
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "A flat inspiratory flow at a set rate that stops abruptly is a constant, or square, flow pattern typical of volume control. Because flow is constant, airway pressure rises progressively as volume accumulates.",
+    "options": [
+      "A constant (square) flow waveform",
+      "A decelerating flow waveform",
+      "A sinusoidal flow waveform",
+      "An accelerating flow waveform"
+    ],
+    "text": "On volume control ventilation, the flow-time scalar rises instantly to 60 L/min, stays flat for most of inspiration, then drops abruptly to zero. The pressure-time scalar rises progressively to a peak of 28 cm H2O. This flow pattern is best described as:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Pressure control produces a square pressure waveform and a decelerating flow waveform that tapers as alveolar pressure approaches the set pressure. Delivered volume is not fixed and varies with compliance and resistance.",
+    "options": [
+      "Constant flow with a fixed tidal volume",
+      "Decelerating flow with a variable tidal volume",
+      "Square flow with an inspiratory hold",
+      "Sinusoidal flow with a fixed tidal volume"
+    ],
+    "text": "A patient on pressure control ventilation has a set inspiratory pressure of 20 cm H2O above PEEP. The flow-time scalar peaks at 70 L/min at breath onset and then tapers smoothly toward zero before inspiration ends, while delivered tidal volume varies when compliance changes. This pattern indicates:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Expiratory flow that fails to return to zero before the next breath means exhalation was incomplete and air is trapped, producing auto-PEEP. Short expiratory time, high rate, and obstructive disease are classic risk factors.",
+    "options": [
+      "A large circuit leak",
+      "Delayed cycling",
+      "Auto-PEEP (intrinsic PEEP) from incomplete exhalation",
+      "Flow starvation"
+    ],
+    "text": "On the flow-time scalar, expiratory flow is still -18 L/min when the next mandatory breath begins, and this pattern repeats on every breath. The patient has COPD and a set rate of 22/min with a short expiratory time. The most likely problem is:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Double triggering occurs when the patient's inspiratory effort continues after the ventilator cycles off, immediately triggering a second breath with breath stacking. A ventilator inspiratory time shorter than the patient's neural inspiratory time is a common cause.",
+    "options": [
+      "Ineffective triggering",
+      "Delayed cycling",
+      "Flow starvation",
+      "Double triggering"
+    ],
+    "text": "A patient receiving volume control ventilation shows two breaths delivered in rapid succession with almost no exhalation between them. The second breath begins immediately after the first, the patient has a strong inspiratory drive, and the set inspiratory time is 0.7 seconds while the patient's neural inspiratory time appears longer. This asynchrony is:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "A scooped, concave pressure scalar during volume control indicates the patient's flow demand exceeds the set flow, causing flow starvation. Increasing flow or using a decelerating pattern better matches demand and reduces work of breathing.",
+    "options": [
+      "Flow starvation; increase inspiratory flow or change to a decelerating pattern",
+      "Auto-PEEP; perform an expiratory hold maneuver",
+      "Overdistension; decrease the tidal volume",
+      "A circuit leak; replace the ventilator circuit"
+    ],
+    "text": "During volume control ventilation, the pressure-time scalar shows a pronounced downward scoop (concave appearance) during inspiration, and the patient is using accessory muscles. Delivered flow is set at 50 L/min. The most appropriate interpretation and action is:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Delayed cycling occurs when mechanical inspiration extends beyond the patient's neural inspiration, common in pressure support with leaks or obstructive disease when the flow cycle threshold is reached late. Raising the cycle-off percentage (e.g., to 40-50%) shortens inspiratory time.",
+    "options": [
+      "Premature cycling",
+      "Delayed cycling",
+      "Ineffective triggering",
+      "Double triggering"
+    ],
+    "text": "A patient on pressure support ventilation continues to make inspiratory effort after the breath should have ended. The flow scalar shows inspiration lasting 2.1 seconds, the patient appears uncomfortable at end-inspiration, and expiratory flow is delayed. The cycle-off criterion is set at 25% of peak flow in a patient with COPD and a small leak. The problem is most likely:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "A volume loop that fails to close and a persistent gap between inhaled and exhaled volume indicate lost volume from a leak. Compliance or resistance changes alter loop shape and pressures but do not by themselves create a sustained inhaled-exhaled volume difference.",
+    "options": [
+      "Decreased lung compliance",
+      "Increased airway resistance",
+      "A leak in the circuit or around the cuff",
+      "Auto-PEEP with air trapping only"
+    ],
+    "text": "On a flow-volume loop, the expiratory limb does not return to the zero-flow/zero-volume starting point, and exhaled tidal volume reads 380 mL while inhaled tidal volume reads 520 mL on consecutive breaths. Airway pressures are unchanged. The graphics most strongly suggest:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Beaking at the top of the pressure-volume loop reflects alveolar overdistension, where lung units are overstretched and compliance falls at high volume. Reducing tidal volume or pressure should move ventilation back to the steeper, more compliant portion of the loop.",
+    "options": [
+      "Improved compliance and recruitment",
+      "Increased airway resistance only",
+      "A large bronchopleural fistula",
+      "Alveolar overdistension"
+    ],
+    "text": "A pressure-volume loop shows that at higher volumes the loop flattens and bends sharply to the right, so large pressure increases produce very little additional volume. Peak pressure has risen from 24 to 38 cm H2O after the tidal volume was increased. This upper flattening, often called beaking, indicates:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Hysteresis is the difference between inspiratory and expiratory limbs of the pressure-volume loop, reflecting recruitment during inflation and delayed derecruitment, influenced by surfactant, during deflation. Greater hysteresis is typically seen in recruitable, injured lungs.",
+    "options": [
+      "Alveolar recruitment and surfactant behavior, with more units staying open during exhalation",
+      "A leak that only occurs during inspiration",
+      "Increased resistance in the endotracheal tube",
+      "An incorrectly zeroed pressure transducer only"
+    ],
+    "text": "A pressure-volume loop from a patient with ARDS shows an inspiratory limb and a distinctly different expiratory limb, with greater volume maintained during exhalation at the same pressure. This separation between the limbs is called hysteresis and is mainly explained by:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Increased airway resistance reduces expiratory flow, prolongs exhalation, and widens the gap between peak and plateau pressure because more pressure is dissipated across the airways. A pure compliance decrease raises plateau pressure along with peak pressure.",
+    "options": [
+      "A pure decrease in lung compliance",
+      "An increase in airway resistance",
+      "A decrease in airway resistance",
+      "Loss of PEEP from a disconnected circuit"
+    ],
+    "text": "After a patient develops bronchospasm, the flow-volume loop shows a lower peak expiratory flow and a prolonged, flattened expiratory limb, while peak inspiratory pressure rises much more than plateau pressure. The graphics are most consistent with:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Transpulmonary pressure equals airway pressure minus pleural pressure, estimated by esophageal pressure: 24 - 18 = 6 cm H2O. In obesity or raised abdominal pressure, a high airway pressure may not mean high lung stress because much of it opposes the chest wall.",
+    "options": [
+      "42 cm H2O",
+      "18 cm H2O",
+      "6 cm H2O",
+      "24 cm H2O"
+    ],
+    "text": "An esophageal balloon catheter is placed to estimate pleural pressure in a patient with ARDS and obesity. If esophageal pressure (Pes) at end-expiration is 18 cm H2O and airway pressure is 24 cm H2O, the end-expiratory transpulmonary pressure is approximately:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "A constant, flat inspiratory pressure with decelerating flow and variable delivered volume is the signature of pressure control ventilation. In volume control, volume is fixed and pressure varies with mechanics.",
+    "options": [
+      "Volume control with square flow",
+      "Volume control with an inspiratory hold",
+      "Continuous mandatory ventilation with a set volume",
+      "Pressure control ventilation"
+    ],
+    "text": "Reviewing scalars, you see a perfectly flat pressure-time waveform at 22 cm H2O for every breath, a decelerating flow waveform, and tidal volumes that vary from 340 to 470 mL as the patient improves. The mode is most likely:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Compliance is volume change divided by pressure change; needing 22 instead of 12 cm H2O for the same volume means compliance has fallen (450/22 is about 20 mL/cm H2O versus about 38 before). A parallel rise in plateau pressure confirms a compliance, not a resistance, problem.",
+    "options": [
+      "Decreased respiratory system compliance (stiffer lungs)",
+      "Decreased airway resistance",
+      "A new circuit leak",
+      "Improved lung recruitment"
+    ],
+    "text": "A pressure-volume loop becomes flatter overall: a tidal volume of 450 mL now requires a pressure change of 22 cm H2O, whereas it previously required 12 cm H2O. Plateau pressure has risen in parallel with peak pressure. This change indicates:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "An end-expiratory hold lets alveolar and airway pressures equilibrate, revealing total PEEP of 13 cm H2O. Auto-PEEP is total PEEP minus set PEEP: 13 - 5 = 8 cm H2O.",
+    "options": [
+      "13 cm H2O",
+      "8 cm H2O",
+      "5 cm H2O",
+      "18 cm H2O"
+    ],
+    "text": "To quantify suspected auto-PEEP at the bedside, the therapist performs an end-expiratory hold on a passive patient. Airway pressure, initially showing a total PEEP higher than the set PEEP of 5 cm H2O, equilibrates at 13 cm H2O during the hold. The auto-PEEP is:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "With auto-PEEP, the patient must first drop alveolar pressure by the amount of intrinsic PEEP before any change reaches the sensor and triggers a breath, so weak efforts fail. Treating air trapping and, cautiously, matching applied PEEP can reduce ineffective efforts.",
+    "options": [
+      "An excessively sensitive flow trigger",
+      "A large leak causing autotriggering",
+      "Auto-PEEP imposing an inspiratory threshold load the patient must overcome before triggering",
+      "Delayed cycling in pressure support"
+    ],
+    "text": "A patient with COPD makes visible inspiratory efforts that repeatedly fail to trigger a breath. Small negative deflections appear on the pressure scalar without a delivered breath, and expiratory flow does not reach zero. The most likely mechanism of this ineffective triggering is:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Peak pressure includes resistive pressure, which rises with flow, whereas plateau pressure reflects alveolar pressure and compliance. An unchanged plateau with a higher peak after a flow increase points to the resistive component, not stiffer lungs.",
+    "options": [
+      "Compliance has worsened",
+      "Auto-PEEP has developed",
+      "The patient has developed pulmonary edema",
+      "The higher peak pressure reflects increased resistive pressure loss, not a change in compliance"
+    ],
+    "text": "Inspiratory flow is increased from 40 to 80 L/min during volume control ventilation in a passive patient. Peak pressure rises from 26 to 34 cm H2O, but plateau pressure measured with an inspiratory hold is unchanged at 22 cm H2O. The correct interpretation is:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "The lower inflection point on the inspiratory pressure-volume curve marks where compliance improves as collapsed alveoli begin to recruit in large numbers. It has historically been used, with caution, to help guide PEEP selection in ARDS.",
+    "options": [
+      "The pressure above which widespread alveolar recruitment begins",
+      "The point of maximal overdistension",
+      "The exact value of auto-PEEP",
+      "Complete closure of the endotracheal tube"
+    ],
+    "text": "A pressure-volume loop shows a lower inflection point at about 12 cm H2O, below which the slope is flat, and a steep mid-portion above it. In a patient with ARDS, this lower inflection point most likely represents:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "During an occlusion test with no flow, correctly placed esophageal balloons transmit pleural pressure changes nearly one-to-one, so a delta Pes/delta Paw ratio near 1 (about 0.8-1.2) confirms position. A ratio far from 1 suggests malposition or incorrect balloon filling.",
+    "options": [
+      "The balloon is in the stomach and must be removed",
+      "The balloon is correctly positioned in the lower esophagus",
+      "The balloon is overfilled and ruptured",
+      "Esophageal pressure cannot be used in this patient"
+    ],
+    "text": "During an occlusion (Baydur) test to validate esophageal balloon position, gentle chest compressions are applied during an airway occlusion. Changes in esophageal pressure closely match changes in airway pressure, with a delta Pes/delta Paw ratio of 0.95. This result indicates:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Autotriggering is ventilator cycling without patient effort, commonly caused by condensate moving in the circuit, leaks, or cardiac oscillations reaching a very sensitive trigger. Draining the condensate and adjusting trigger sensitivity address the cause.",
+    "options": [
+      "Double triggering from a long neural inspiratory time",
+      "Ineffective triggering from auto-PEEP",
+      "Autotriggering from circuit condensate and an overly sensitive trigger",
+      "Delayed cycling from a leak"
+    ],
+    "text": "The ventilator screen shows frequent small pressure deflections and flow that rises and falls erratically between mandatory breaths, with the patient grimacing and the rate displayed as 34/min although the set rate is 16/min. Condensation is sloshing in the circuit and the trigger is set very sensitively. The most likely cause of the extra triggered breaths is:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Pressure support is patient-triggered and flow-cycled, so rate and volume depend on patient effort; stronger effort at the same support level produces a larger tidal volume. There is no set volume or mandatory rate in pure pressure support.",
+    "options": [
+      "Stay exactly fixed at the set volume",
+      "Fall because pressure support locks flow",
+      "Be unaffected because rate is mandatory",
+      "Increase because stronger effort adds to the set pressure"
+    ],
+    "text": "A spontaneously breathing patient on pressure support shows a square pressure-time scalar, flow that decelerates and ends when flow falls to 25% of its peak, and variable respiratory rate and tidal volume determined by the patient. If the patient's effort increases, the graphics predict that, at the same pressure support level, tidal volume will generally:",
+    "topicId": 15
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "MRSA requires contact precautions (gown and gloves), and standard precautions add eye protection and a mask when splashes are anticipated. Airborne isolation and an N95 are reserved for airborne pathogens such as tuberculosis.",
+    "options": [
+      "Gown plus eye protection (and mask if splash is anticipated), in a contact precautions room",
+      "An N95 respirator in a negative-pressure room only",
+      "No additional precautions because gloves alone are sufficient",
+      "A sterile gown and sterile gloves for all suctioning"
+    ],
+    "text": "A therapist will suction a patient with MRSA pneumonia who is on contact precautions, with a risk of secretions splashing toward the face. In addition to hand hygiene and gloves, the correct standard and transmission-based precautions for this task are:",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Tuberculosis is transmitted by airborne droplet nuclei, requiring airborne precautions, a negative-pressure room, and a fit-tested N95 or higher-level respirator for staff. The patient wears a surgical mask during transport to provide source control.",
+    "options": [
+      "Droplet precautions with a surgical mask on the therapist",
+      "Airborne precautions: fit-tested N95 or higher respirator for staff, negative-pressure room, and a surgical mask on the patient during transport",
+      "Contact precautions with gown and gloves only",
+      "Standard precautions only, because tuberculosis is spread by fomites"
+    ],
+    "text": "A patient with suspected pulmonary tuberculosis must be transported for a study and will cough during the trip. The required transmission-based precautions are:",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Semicritical items contact mucous membranes or non-intact skin and require at least high-level disinfection after cleaning, which kills vegetative bacteria, fungi, viruses, and mycobacteria but not necessarily all bacterial spores. Sterilization is required for critical items that enter sterile tissue or the vascular system.",
+    "options": [
+      "Low-level disinfection with an alcohol wipe",
+      "Cleaning followed by sterilization in every case, with no exceptions",
+      "Cleaning followed by at least high-level disinfection",
+      "Rinsing with sterile water only"
+    ],
+    "text": "A reusable device that contacts mucous membranes and intact non-sterile body sites, such as a flexible bronchoscope or a reusable laryngoscope blade, is classified as semicritical. The minimum required processing between patients is:",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Pasteurization is a thermal intermediate-level disinfection method that destroys vegetative bacteria, mycobacteria, fungi, and most viruses but does not kill bacterial spores, so it is not sterilization. Items must be heat-stable, cleaned first, and dried and packaged after processing.",
+    "options": [
+      "Sterilization",
+      "Low-level disinfection equivalent to wiping with alcohol",
+      "A form of incineration",
+      "An intermediate-level disinfection process that kills vegetative organisms and most fungi and viruses but not bacterial spores"
+    ],
+    "text": "A respiratory department uses hot-water pasteurization at about 70 degrees C (158 degrees F) for 30 minutes for compatible reusable equipment. Pasteurization is best classified as:",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Routine scheduled ventilator circuit changes do not reduce ventilator-associated pneumonia and may increase risk by breaking the closed system. Circuits should be changed when visibly soiled or malfunctioning, with condensate drained away from the patient without opening the circuit unnecessarily.",
+    "options": [
+      "Avoid routine scheduled circuit changes; change the circuit only when visibly soiled or malfunctioning",
+      "Change the circuit every 24 hours regardless of condition",
+      "Change the circuit with every suctioning episode",
+      "Rinse the circuit daily with tap water at the bedside"
+    ],
+    "text": "Current evidence-based practice for ventilator circuits in an adult ICU patient with no visible soiling or malfunction is to:",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "The VAP bundle centers on head-of-bed elevation, minimizing sedation and ventilator days through daily awakening and breathing trials, oral hygiene, and subglottic suctioning. Routine circuit changes, saline instillation, and prophylactic antibiotics are not recommended bundle elements.",
+    "options": [
+      "Flat bed rest, daily circuit changes, and routine saline instillation before suctioning",
+      "Head of bed elevated 30-45 degrees, daily sedation interruption and readiness-to-extubate assessment, oral care, and subglottic secretion drainage where available",
+      "Prophylactic systemic antibiotics for all ventilated patients",
+      "Frequent ventilator disconnections to clear condensate into a basin at the bedside"
+    ],
+    "text": "Which set of measures correctly represents core elements of a ventilator-associated pneumonia (VAP) prevention bundle?",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Soap and water are required when hands are visibly soiled and are preferred after C. difficile care because alcohol does not kill C. difficile spores. Alcohol-based rub is appropriate for routine decontamination when hands are not visibly soiled and no spore-forming pathogen is involved.",
+    "options": [
+      "Alcohol-based hand rub alone, because it is always preferred",
+      "Glove removal followed immediately by putting on new gloves without hand hygiene",
+      "Washing with soap and water",
+      "Rinsing with water only for 5 seconds"
+    ],
+    "text": "After caring for a patient with Clostridioides difficile diarrhea, a therapist's hands are visibly soiled. The correct hand hygiene method before caring for the next patient is:",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "NAVA on Servo ventilators uses diaphragmatic electrical activity (Edi) to trigger and proportion assist, Hamilton's ASV automatically adjusts mandatory rate and pressure toward a target minute ventilation, and Puritan Bennett's PAV+ provides proportional assist. Volume-targeted pressure modes adjust inspiratory pressure to meet a set tidal volume.",
+    "options": [
+      "Hamilton = NAVA; Servo = volume support only",
+      "Puritan Bennett = Edi triggering only; Servo = ASV",
+      "Servo = adaptive support ventilation (ASV); Hamilton = proportional assist only",
+      "Volume support / PRVC-type modes guarantee volume by adjusting pressure; Servo offers NAVA using Edi, Hamilton offers ASV, and Puritan Bennett offers PAV+"
+    ],
+    "text": "A therapist wants to use a ventilator mode that adjusts pressure support breath by breath to guarantee a target tidal volume, and another unit offers a mode driven by the electrical activity of the diaphragm (Edi) from a nasogastric catheter. These features are correctly matched as:",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Transport ventilators must be checked for adequate battery and gas supply for the trip, functioning alarms, an intact circuit, and accurate delivery against a test lung before use. A manual resuscitator and monitoring should also accompany the patient.",
+    "options": [
+      "Verifying battery charge, oxygen supply duration, alarms, circuit integrity, and that the ventilator delivers the set volume/pressure with a test lung",
+      "Checking only that the power switch turns on",
+      "Assuming the transport ventilator needs no check if it was used yesterday",
+      "Disconnecting all alarms to avoid noise during transport"
+    ],
+    "text": "Before an intrahospital transport of a ventilated patient, the therapist checks the transport ventilator. The most complete pre-use check includes:",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "In bilevel therapy, the difference between IPAP and EPAP is the pressure support that augments tidal volume and reduces work of breathing, while EPAP functions like CPAP to keep the airway open and, in COPD, can counterbalance auto-PEEP. Neither setting directly sets FiO2 or a mandatory rate unless a backup rate is programmed.",
+    "options": [
+      "IPAP sets the oxygen concentration and EPAP sets the respiratory rate",
+      "The IPAP-EPAP difference (pressure support) augments tidal volume and unloads inspiratory muscles, while EPAP maintains upper airway patency and can offset auto-PEEP",
+      "EPAP alone determines tidal volume and IPAP has no effect on ventilation",
+      "Both settings only stent the upper airway and do not affect ventilation"
+    ],
+    "text": "A BiPAP device is set to IPAP 14 cm H2O and EPAP 6 cm H2O for a patient with COPD exacerbation and hypercapnia. The physiologic roles of these settings are:",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "High-flow nasal cannula delivers heated, fully humidified gas at flows up to about 60 L/min, which stabilizes FiO2, washes out nasopharyngeal dead space, reduces work of breathing, and generates modest flow-dependent positive pressure. It is an open system and does not guarantee tidal volume.",
+    "options": [
+      "Delivers a highly variable FiO2 that always falls as flow rises",
+      "Requires no humidification because the flow is dry",
+      "Provides heated, humidified gas at flows that can meet or exceed inspiratory demand, giving a more stable FiO2, nasopharyngeal dead-space washout, and a small positive airway pressure effect",
+      "Functions as a closed ventilator circuit with guaranteed tidal volumes"
+    ],
+    "text": "A high-flow nasal cannula system is set to 50 L/min with an FiO2 of 0.60. A key advantage of this system over a standard nasal cannula at 6 L/min is that it:",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Spirometers should be verified daily with a 3-L syringe, with measured volume expected within about plus or minus 3% (2.91-3.09 L). Because 2.88 L falls outside that strict band, the device should be recalibrated and re-verified, and the syringe checked for leaks, before patient testing.",
+    "options": [
+      "The spirometer fails because all values must read exactly 3.00 L",
+      "The syringe itself must be discarded after any use",
+      "No verification is ever needed for a modern spirometer",
+      "The spirometer is within the accepted tolerance of plus or minus 3% of 3 L (2.91-3.09 L is the strict 3% band; values at or near this range require checking against the lab's ATS-based protocol, with 2.88 L falling outside a strict 3% limit, so recalibrate and repeat before testing patients)"
+    ],
+    "text": "Daily calibration verification of a spirometer with a 3-L calibration syringe yields measured volumes of 2.88 L, 2.91 L, and 2.90 L. The correct assessment and action are:",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "A consistent directional shift in QC indicates systematic error; patient testing must stop until the problem is found, corrected, and QC is back in range, with documentation. Continuing to report results during a QC failure risks acting on inaccurate values.",
+    "options": [
+      "Stop reporting patient results from that analyzer, investigate and correct the cause, and document corrective action before returning it to service",
+      "Ignore the trend because individual values are still near the mean",
+      "Average the control values with the previous month's values",
+      "Report results but add a verbal disclaimer to each clinician"
+    ],
+    "text": "An arterial blood gas analyzer's quality control results for pH on two control levels shift consistently upward over several days while calibration appears to pass, and patient results are being reported. The most appropriate action is:",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Moisture or secretions in a sidestream sampling line or optical cell, and failure to zero/calibrate the sensor, distort the capnogram, including an elevated baseline. Replacing the sampling line and re-zeroing the device are standard corrective steps after patient causes are excluded.",
+    "options": [
+      "An overfilled oxygen concentrator sieve bed",
+      "A contaminated or moisture-clogged sampling line/cell and a faulty zero calibration of the capnograph",
+      "Excessive spirometer calibration volume",
+      "A clogged blood gas analyzer electrode only"
+    ],
+    "text": "A capnograph on a ventilated patient shows a rising baseline that no longer returns to zero during exhalation and a prolonged expiratory upstroke. After confirming the patient is not rebreathing from an exhausted CO2 absorber, equipment-related causes to check include:",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Concentrators use zeolite molecular sieve beds in a pressure-swing cycle to remove nitrogen; worn sieve material, clogged filters, or compressor and valve faults lower outlet oxygen concentration. Outlet purity should be verified with an oxygen analyzer and the unit removed from service if out of specification.",
+    "options": [
+      "Excessive sieve bed life improving nitrogen removal",
+      "Too much water in the humidifier bottle raising oxygen purity",
+      "Failing molecular sieve beds, a clogged intake filter, or a compressor/valve problem reducing nitrogen separation",
+      "The patient breathing through the mouth, which changes concentrator output purity"
+    ],
+    "text": "A home oxygen concentrator that normally delivers about 95% oxygen at 2 L/min now alarms and an oxygen analyzer shows 78% at the outlet. Likely equipment causes include:",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "DPIs are breath-actuated but require an adequate, forceful inspiratory flow (often around 60 L/min for high-resistance devices) to deaggregate powder, so very weak patients may get poor dosing. A valved holding chamber removes the coordination problem with an MDI, and a small-volume nebulizer is a reliable alternative for both situations.",
+    "options": [
+      "Give the DPI to the patient who cannot coordinate the MDI and the MDI without a spacer to the weak patient",
+      "Use the DPI for both patients because it needs no inspiratory effort",
+      "Use ultrasonic nebulizers for both because they are always superior for suspensions",
+      "Use an MDI with a valved holding chamber (spacer) or a small-volume nebulizer for the patient with poor coordination, and choose a nebulizer or MDI with spacer instead of a DPI for the patient whose inspiratory flow is too low to disperse the powder"
+    ],
+    "text": "A patient with weak inspiratory effort (peak inspiratory flow about 30 L/min) is prescribed a dry powder inhaler (DPI) requiring a forceful inhalation, while another patient cannot coordinate actuation of a metered-dose inhaler (MDI). The best equipment solutions are:",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "explanation": "Closed suction maintains ventilation and PEEP and reduces contamination; adult vacuum is typically limited to about 80-120 mmHg, the catheter should occlude no more than half the tube lumen, and suction is applied intermittently on withdrawal for a short duration. Excessive vacuum, catheter size, or duration increases mucosal injury and hypoxemia.",
+    "options": [
+      "Using regulated wall vacuum in the adult range of about 80-120 mmHg, a catheter no larger than half the endotracheal tube's internal diameter, and suction applied only while withdrawing the catheter",
+      "Using the highest available vacuum to shorten the procedure",
+      "Selecting a catheter that fully occludes the endotracheal tube for a better seal",
+      "Applying continuous suction during both insertion and withdrawal for 30 seconds"
+    ],
+    "text": "For closed (in-line) suctioning of an adult ventilated patient, correct equipment practice includes:",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Body plethysmography derives thoracic gas volume, including trapped gas, from Boyle's law during shutter panting, and DLCO uses a single breath of a dilute carbon monoxide mixture with an inert tracer gas. Spirometry cannot directly measure residual volume or total lung capacity.",
+    "options": [
+      "Body plethysmography cannot measure trapped gas in severe obstruction",
+      "The plethysmograph measures thoracic gas volume from pressure changes during panting against a closed shutter, and DLCO uses a test gas containing a small concentration of carbon monoxide (with an inert tracer) to estimate gas transfer",
+      "DLCO is measured by having the patient breathe 100% oxygen for 10 minutes",
+      "Spirometry alone measures residual volume directly"
+    ],
+    "text": "A pulmonary function laboratory performs spirometry, lung volumes by body plethysmography, and diffusing capacity (DLCO). Which statement about this equipment is correct?",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Ultrasonic nebulizers generate high-output, dense aerosol and heat the reservoir, which can alter some drugs, and suspensions are aerosolized less consistently than with jet nebulizers. These features make them a poor choice when bronchospasm or a suspension formulation is a concern.",
+    "options": [
+      "Ultrasonic nebulizers are ideal for suspensions and never cause bronchospasm",
+      "Ultrasonic nebulizers produce no aerosol if the drug is a suspension",
+      "Ultrasonic nebulizers may deliver suspensions inconsistently, produce a dense mist that can provoke bronchospasm, and can heat and potentially degrade some medications, so a jet small-volume nebulizer or MDI with spacer is preferred here",
+      "Ultrasonic nebulizers are the only devices that can aerosolize saline"
+    ],
+    "text": "An ultrasonic nebulizer is being considered for delivering a corticosteroid suspension and for a patient in whom dense mist and bronchospasm are concerns. The correct equipment judgment is:",
+    "topicId": 16
+  },
+  {
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Disinfectant residue must be rinsed off with water of appropriate quality, and the device must be dried, inspected, reassembled, function-tested, and packaged for clean storage. Storing a device wet or unprotected promotes recontamination and microbial growth.",
+    "options": [
+      "Reassemble it while wet and seal it in a plastic bag immediately",
+      "Rinse it in tap water and store it open on the counter",
+      "Skip inspection if it was disinfected, because function is guaranteed",
+      "Rinse with sterile (or appropriately treated) water as required, dry it thoroughly, inspect and function-test/reassemble it, and package and store it so it cannot be recontaminated"
+    ],
+    "text": "Before returning a disinfected reusable respiratory device (such as a resuscitation bag valve assembly or nebulizer component) to service, the final required steps after high-level disinfection are:",
+    "topicId": 16
+  },
+  {
+    "topicId": 2,
+    "text": "A 62-year-old woman with emphysema has a measured DLCO of 12 mL/min/mmHg (45% predicted). Her hemoglobin is 8.4 g/dL. After correcting DLCO for anemia, the value rises substantially. What is the correct interpretation?",
+    "options": [
+      "The corrected DLCO better reflects membrane diffusion because low hemoglobin reduces CO uptake independent of lung disease",
+      "Anemia falsely elevates DLCO, so the uncorrected value underestimates severity",
+      "Hemoglobin correction should never be applied in obstructive disease",
+      "The corrected value indicates a pulmonary vascular cause of diffusion impairment"
+    ],
+    "correctIndex": 0,
+    "explanation": "DLCO depends on hemoglobin available to bind CO in pulmonary capillaries. Anemia lowers measured DLCO without worsening the alveolar-capillary membrane, so correction gives a truer estimate of diffusion capacity.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 2,
+    "text": "A heavy smoker tested 1 hour after his last cigarette has carboxyhemoglobin of 9%. His measured DLCO is reduced out of proportion to spirometry. How does elevated COHb affect DLCO?",
+    "options": [
+      "It increases DLCO by increasing CO back-pressure in blood",
+      "It decreases measured DLCO because COHb occupies hemoglobin binding sites and creates CO back-pressure",
+      "It has no effect if the patient held his breath for 10 seconds",
+      "It falsely raises DLCO by stimulating erythropoiesis acutely"
+    ],
+    "correctIndex": 1,
+    "explanation": "COHb reduces hemoglobin available to take up test CO and raises capillary CO back-pressure, lowering measured DLCO roughly 1% for each 1% COHb. Recent smoking is a common reversible cause of a low DLCO.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 2,
+    "text": "In a patient with severe emphysema and large bullae, thoracic gas volume by body plethysmography is 7.2 L while FRC by helium dilution is 5.1 L. What explains the discrepancy?",
+    "options": [
+      "Helium dilution overestimates volume in poorly ventilated spaces",
+      "Plethysmography underestimates volume when airways are obstructed",
+      "Helium dilution underestimates volume because helium does not equilibrate with trapped, poorly ventilated gas, while plethysmography measures all compressible thoracic gas",
+      "The difference proves a leak in the plethysmograph door seal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gas-dilution and washout methods only measure gas that communicates with the airways during the test. Plethysmography measures total compressible thoracic gas, including trapped gas in bullae, so it gives the larger, more complete volume.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 2,
+    "text": "During methacholine challenge, a patient's FEV1 falls from 2.80 L to 2.18 L after inhaling 4 mg/mL. Testing is stopped. How is this result reported and interpreted?",
+    "options": [
+      "Negative; a fall of less than 30% excludes hyperresponsiveness",
+      "Inconclusive; testing must continue to 16 mg/mL regardless of the fall",
+      "Equivocal; PC20 cannot be calculated from a single dose",
+      "Positive; a fall of at least 20% at a provocative concentration of 8 mg/mL or less (PC20 ≤8 mg/mL) indicates airway hyperresponsiveness"
+    ],
+    "correctIndex": 3,
+    "explanation": "The fall is 22%, exceeding the 20% threshold, at a concentration below 8 mg/mL. A PC20 ≤8 mg/mL is a positive bronchoprovocation test consistent with airway hyperresponsiveness.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 2,
+    "text": "Reviewing a spirometry maneuver, the back-extrapolated volume is 0.22 L and the patient's FVC is 3.00 L. The rest of the curve looks smooth. What should the therapist do with this maneuver?",
+    "options": [
+      "Reject it as unacceptable because back-extrapolated volume exceeds 5% of FVC or 0.150 L, whichever is greater",
+      "Accept it because any extrapolated volume under 0.30 L is acceptable",
+      "Accept it if the patient reached a 1-second plateau",
+      "Use it only for FEV1 and discard the FVC"
+    ],
+    "correctIndex": 0,
+    "explanation": "ATS/ERS acceptability requires back-extrapolated volume less than 5% of FVC or 0.150 L, whichever is greater. Here 5% of 3.00 L is 0.150 L, and 0.22 L exceeds it, indicating a hesitant start.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 2,
+    "text": "Three acceptable maneuvers yield FEV1 values of 2.41 L, 2.28 L, and 2.52 L, and FVC values of 3.10 L, 3.05 L, and 3.18 L. Do these meet ATS/ERS repeatability criteria?",
+    "options": [
+      "Yes, both FEV1 and FVC are repeatable",
+      "No; the two largest FEV1 values differ by 0.24 L, exceeding the 0.150 L repeatability limit, so more maneuvers are needed",
+      "No; repeatability requires all three values to be identical",
+      "Yes, because at least three maneuvers were performed"
+    ],
+    "correctIndex": 1,
+    "explanation": "Repeatability requires the two largest FEV1 values and the two largest FVC values each to be within 0.150 L. The FEV1 pair differs by 0.24 L, so the session is not yet repeatable.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 2,
+    "text": "PFTs show FEV1/FVC 58%, FEV1 52% predicted, TLC 78% predicted, and RV 110% predicted. What pattern is present?",
+    "options": [
+      "Pure obstructive defect",
+      "Pure restrictive defect",
+      "Mixed obstructive and restrictive defect, because airflow obstruction coexists with a reduced TLC",
+      "Normal study with air trapping only"
+    ],
+    "correctIndex": 2,
+    "explanation": "A reduced FEV1/FVC defines obstruction, while a reduced TLC defines restriction. When both are present, the defect is mixed, as can occur with combined fibrosis and emphysema.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 2,
+    "text": "A flow-volume loop shows a flattened, truncated inspiratory limb with a relatively preserved expiratory limb in a patient with inspiratory stridor after prolonged intubation. This pattern indicates:",
+    "options": [
+      "Variable intrathoracic upper airway obstruction",
+      "Fixed upper airway obstruction",
+      "Small airways obstruction from asthma",
+      "Variable extrathoracic upper airway obstruction, such as vocal cord dysfunction or subglottic stenosis"
+    ],
+    "correctIndex": 3,
+    "explanation": "In variable extrathoracic obstruction, negative intratracheal pressure during inspiration narrows the lesion and flattens the inspiratory limb, while expiration is relatively preserved. Variable intrathoracic lesions flatten expiration instead.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 2,
+    "text": "A preoperative patient has an FEV1 of 1.10 L and a measured maximum voluntary ventilation (MVV) of 44 L/min. How should this MVV be assessed?",
+    "options": [
+      "It is consistent with the FEV1, since MVV is normally about 35 to 40 times the FEV1",
+      "It is unexpectedly high and suggests a spirometer calibration error",
+      "It is unexpectedly low and suggests poor effort or muscle weakness",
+      "MVV cannot be compared with FEV1 in any clinically useful way"
+    ],
+    "correctIndex": 0,
+    "explanation": "MVV normally approximates FEV1 × 35-40; 1.10 × 40 = 44 L/min, as measured. A MVV far below that estimate suggests poor effort, weakness, or upper airway obstruction.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 2,
+    "text": "After albuterol, a patient's FEV1 rises from 1.50 L to 1.74 L and FVC rises from 2.60 L to 2.78 L. Which change is a significant bronchodilator response?",
+    "options": [
+      "Neither change meets criteria",
+      "The FEV1 change: a 16% increase and a 240 mL increase, meeting both the ≥12% and ≥200 mL criteria",
+      "The FVC change only, because volume responses matter more",
+      "Both changes, because any increase over 10% is significant"
+    ],
+    "correctIndex": 1,
+    "explanation": "Significance requires an increase of at least 12% AND at least 200 mL from baseline. FEV1 rose 16% and 240 mL, meeting both; FVC rose only about 7% and 180 mL, meeting neither.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 17,
+    "text": "A post-intubation chest radiograph shows the endotracheal tube tip 1 cm above the carina with the head in neutral position. What is the appropriate action?",
+    "options": [
+      "Advance the tube 3 cm and repeat the film",
+      "Leave it; 1 cm above the carina is ideal in adults",
+      "Withdraw the tube so the tip sits 3 to 5 cm above the carina, then confirm position",
+      "Remove the tube and reintubate with a smaller size"
+    ],
+    "correctIndex": 2,
+    "explanation": "An adult ETT tip should rest 3-5 cm above the carina. At 1 cm, neck flexion can advance it into a mainstem bronchus, so it should be withdrawn and re-confirmed.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 17,
+    "text": "A supine trauma patient's chest film shows a deep, lucent costophrenic sulcus on the right, a sharp diaphragm outline, and increased lucency over the right upper abdomen, without a visible visceral pleural line. These findings suggest:",
+    "options": [
+      "Right lower lobe pneumonia",
+      "A skin fold artifact only",
+      "Right pleural effusion layering posteriorly",
+      "An anterior pneumothorax in a supine patient, shown by the deep sulcus sign"
+    ],
+    "correctIndex": 3,
+    "explanation": "In supine patients, pneumothorax air collects anteriorly and basally rather than apically, producing the deep sulcus sign and unusual lucency. An upright or decubitus view or CT can confirm it.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 17,
+    "text": "A chest film shows opacification of the right upper lung zone, elevation of the minor fissure, and tracheal deviation toward the right. The most likely diagnosis is:",
+    "options": [
+      "Right upper lobe collapse",
+      "Right upper lobe pneumonia without volume loss",
+      "Right pneumothorax",
+      "Right pleural effusion"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fissure elevation and ipsilateral tracheal shift are signs of volume loss, indicating right upper lobe collapse, often from a mucus plug or endobronchial lesion. Consolidation alone does not shift structures toward the opacity.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 17,
+    "text": "An upright chest film shows blunting of the left costophrenic angle with a concave upward meniscus that is higher laterally than medially. Approximately how much pleural fluid is typically needed to blunt the costophrenic angle on a PA film?",
+    "options": [
+      "About 25 mL",
+      "About 200 to 300 mL",
+      "About 1,000 mL",
+      "Any amount; even 10 mL blunts the angle"
+    ],
+    "correctIndex": 1,
+    "explanation": "Roughly 200-300 mL of pleural fluid is needed to blunt the costophrenic angle on an upright PA film; a lateral view can detect about 75 mL. The meniscus shape reflects fluid tracking up the chest wall.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 17,
+    "text": "A ventilated patient develops bilateral diffuse opacities. The film shows no cardiomegaly, no pleural effusions, no Kerley B lines, and patchy peripheral infiltrates, with a wedge pressure of 12 mmHg. This most supports:",
+    "options": [
+      "Cardiogenic pulmonary edema",
+      "Fluid overload from renal failure",
+      "ARDS, with noncardiogenic edema given normal filling pressures and absent cardiac failure signs",
+      "Bilateral lobar pneumonia only"
+    ],
+    "correctIndex": 2,
+    "explanation": "ARDS produces bilateral opacities not fully explained by cardiac failure, typically without cardiomegaly, large effusions, or elevated wedge pressure. Cardiogenic edema more often shows an enlarged heart, Kerley lines, and perihilar bat-wing opacities.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 17,
+    "text": "On a chest film, an opacity obscures the right heart border while the right hemidiaphragm outline remains sharp. Using the silhouette sign, the opacity is located in the:",
+    "options": [
+      "Right lower lobe",
+      "Right upper lobe",
+      "Lingula",
+      "Right middle lobe"
+    ],
+    "correctIndex": 3,
+    "explanation": "The right middle lobe lies against the right heart border, so disease there silhouettes that border. Right lower lobe disease instead obscures the right hemidiaphragm.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 17,
+    "text": "A chest CT in a dyspneic patient shows bilateral ground-glass opacities with interlobular septal thickening producing a 'crazy-paving' pattern and no lobar consolidation. Ground-glass opacity on CT means:",
+    "options": [
+      "Hazy increased lung attenuation that does not obscure underlying vessels, reflecting partial alveolar filling or interstitial thickening",
+      "Complete alveolar filling that obscures all vessels",
+      "Air trapping visible only on expiratory images",
+      "Calcification of the alveolar walls"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ground-glass is hazy increased attenuation through which vessels remain visible, indicating partial filling of airspaces or interstitial disease. When vessels are obscured, the finding is consolidation instead.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 17,
+    "text": "After a high-speed collision, a portable chest film shows a widened mediastinum of 9.5 cm, loss of the aortic knob contour, and a left apical cap. The therapist should anticipate urgent evaluation for:",
+    "options": [
+      "Tension pneumothorax",
+      "Traumatic aortic injury, requiring CT angiography",
+      "Pericardial tamponade confirmed by this film alone",
+      "Esophageal perforation as the only concern"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mediastinal widening over about 8 cm with loss of aortic contour after blunt trauma raises concern for aortic injury. CT angiography is the usual next step in a stable patient.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 17,
+    "text": "A COPD patient's film shows flattened hemidiaphragms at the level of the 11th posterior rib, increased AP diameter, and a narrow vertical heart. These findings indicate:",
+    "options": [
+      "Pulmonary fibrosis with retraction",
+      "Bilateral pleural effusions",
+      "Severe hyperinflation from air trapping",
+      "Atelectasis of both lower lobes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Diaphragmatic flattening below the normal dome level, increased rib count above the diaphragm, and increased AP diameter are classic radiographic signs of hyperinflation. Fibrosis and atelectasis cause volume loss, the opposite pattern.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 17,
+    "text": "After nasogastric tube placement, a chest film shows the tube crossing the midline at the carina, entering the right lower lobe, with a new right pleural effusion after feeding was started. The correct action is:",
+    "options": [
+      "Continue feeding; the tube follows the esophagus normally",
+      "Flush the tube and recheck in 4 hours",
+      "Advance the tube 10 cm and restart feeding",
+      "Stop the feeding immediately; the tube is bronchopulmonary and has likely delivered feed into the pleural space"
+    ],
+    "correctIndex": 3,
+    "explanation": "A tube that follows a bronchus into lung parenchyma and is associated with effusion after feeding indicates bronchopulmonary placement with feed instillation. Feeding must stop at once and the tube removed, with urgent provider notification.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 18,
+    "text": "During polysomnography, a patient shows high-amplitude delta waves occupying more than 20% of an epoch, with sleep spindles absent and very low muscle tone responsiveness. This epoch is scored as:",
+    "options": [
+      "Stage N3 (slow-wave) sleep",
+      "Stage N1 sleep",
+      "Stage N2 sleep",
+      "REM sleep"
+    ],
+    "correctIndex": 0,
+    "explanation": "Stage N3 is defined by high-amplitude, low-frequency delta activity in at least 20% of the epoch. It is the deepest NREM stage, concentrated in the first third of the night.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 18,
+    "text": "A sleep study reports 42 apneas and 78 hypopneas over 6 hours of sleep, giving an AHI of 20 events per hour. This patient's sleep apnea severity is:",
+    "options": [
+      "Normal",
+      "Moderate, since an AHI of 15 to 30 is moderate (mild 5-15, severe over 30)",
+      "Severe",
+      "Mild"
+    ],
+    "correctIndex": 1,
+    "explanation": "AHI severity: 5-15 mild, 15-30 moderate, and over 30 severe. An AHI of 20 with symptoms or comorbidities generally warrants positive airway pressure therapy.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 18,
+    "text": "On polysomnography, a 40-second episode shows absent airflow with continued and increasing thoracoabdominal effort throughout the event. This event is classified as:",
+    "options": [
+      "Central apnea",
+      "Hypopnea",
+      "Obstructive apnea, because respiratory effort persists against a closed upper airway",
+      "Mixed apnea, which requires an initial effort-free period"
+    ],
+    "correctIndex": 2,
+    "explanation": "Obstructive apneas show absent airflow despite ongoing respiratory effort. Central apneas show absent effort, and mixed apneas begin without effort and end with effort.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 18,
+    "text": "During a CPAP titration, obstructive apneas persist at 8 cmH2O but are eliminated at 11 cmH2O, while frequent central apneas then emerge at higher pressures during supine REM. The best next step is:",
+    "options": [
+      "Increase CPAP to 18 cmH2O to eliminate all events",
+      "Switch immediately to nocturnal oxygen alone",
+      "Stop the study; titration has failed",
+      "Use the lowest pressure that controls obstructive events (about 11 cmH2O) and consider BiPAP or adaptive servo-ventilation evaluation if treatment-emergent central apnea persists"
+    ],
+    "correctIndex": 3,
+    "explanation": "Titration seeks the lowest pressure abolishing obstructive events in all positions and stages, especially supine REM. Excess pressure can provoke treatment-emergent central apneas, which may need BiPAP or ASV assessment rather than more CPAP.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 18,
+    "text": "A patient with systolic heart failure shows crescendo-decrescendo tidal volumes separated by central apneas lasting 20 seconds, with a cycle length of about 60 seconds. This breathing pattern is:",
+    "options": [
+      "Cheyne-Stokes respiration, a form of central sleep apnea associated with heart failure and prolonged circulation time",
+      "Obstructive sleep apnea with snoring",
+      "Biot's breathing from opioid use",
+      "Normal periodic breathing of infancy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cheyne-Stokes respiration is crescendo-decrescendo breathing with central apneas, typical of heart failure, with long cycle lengths reflecting delayed circulatory feedback to the chemoreceptors. It is scored as central sleep apnea.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 19,
+    "text": "During a 6-minute walk test, a pulmonary rehab patient walks 290 m, desaturates from 94% to 84% on room air, and stops twice. The most appropriate response for the exercise prescription is:",
+    "options": [
+      "Discharge the patient from rehab for poor performance",
+      "Provide supplemental oxygen during training to keep SpO2 at or above about 88-90% and set initial training intensity from the walk-test response",
+      "Train only at maximal intensity to force adaptation",
+      "Repeat the test on 100% oxygen to obtain a normal distance"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 6MWT guides exercise intensity, documents exertional desaturation, and supports oxygen titration for training. Exertional desaturation to the mid-80s warrants supplemental oxygen during exercise sessions.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 19,
+    "text": "Which patient qualifies for home oxygen under standard Medicare criteria at rest, awake, on room air?",
+    "options": [
+      "PaO2 62 mmHg and SpO2 91% with dyspnea",
+      "PaO2 58 mmHg and SpO2 90% with cor pulmonale absent",
+      "PaO2 52 mmHg or SpO2 87% at rest, meeting Group I criteria (PaO2 ≤55 mmHg or SpO2 ≤88%)",
+      "Any patient who desaturates only during sleep to 89%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Group I qualification requires resting PaO2 ≤55 mmHg or SpO2 ≤88% on room air. PaO2 56-59 mmHg qualifies only with evidence such as cor pulmonale, edema, or polycythemia.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 19,
+    "text": "A patient with severe COPD and chronic hypercapnia (PaCO2 58 mmHg) is discharged on nocturnal home noninvasive ventilation via a volume-assured pressure support device. The primary therapeutic goal of nocturnal NIV here is to:",
+    "options": [
+      "Replace the need for all daytime oxygen",
+      "Cure the underlying airflow obstruction",
+      "Increase minute ventilation requirements during the day",
+      "Rest respiratory muscles and improve nocturnal gas exchange, lowering daytime PaCO2 and reducing exacerbation risk"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nocturnal NIV in stable hypercapnic COPD unloads fatigued respiratory muscles and corrects nocturnal hypoventilation. Benefits can carry into daytime gas exchange and outcomes; it does not reverse obstruction.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 19,
+    "text": "A rehab patient who smokes is ready to quit. He has a history of seizures. Which pharmacotherapy choice requires caution or avoidance, and what is a preferred alternative?",
+    "options": [
+      "Bupropion should be avoided because it lowers seizure threshold; varenicline or nicotine replacement is preferred",
+      "Varenicline must be avoided in all patients with any medical history",
+      "Nicotine patches are contraindicated by a seizure history",
+      "No pharmacotherapy can be used, so counseling alone is required"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bupropion lowers the seizure threshold and is contraindicated with seizure disorders. Varenicline, combination nicotine replacement, and counseling are appropriate alternatives for this patient.",
+    "difficulty": "hard"
+  },
+  {
+    "topicId": 19,
+    "text": "A COPD patient reports severe dyspnea dressing and bathing. Which energy-conservation and ADL strategy set is most appropriate to teach?",
+    "options": [
+      "Hold the breath during exertion and work quickly to finish sooner",
+      "Sit for dressing and grooming, organize items within reach, use pursed-lip breathing with exhalation on exertion, and pace tasks with rest breaks",
+      "Avoid all upper-extremity activity permanently",
+      "Perform ADLs only in the early morning before any bronchodilator use"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sitting, keeping supplies within reach, pacing with planned rests, and exhaling on effort with pursed-lip breathing reduce oxygen cost and dyspnea during ADLs. Breath-holding and rushing increase work of breathing.",
+    "difficulty": "hard"
   }
 ];
 
